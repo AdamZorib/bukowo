@@ -234,7 +234,7 @@ W czasie wojny z kościoła zabrano dzwon. Polskie opracowania piszą, że odn
 
 Alfred Wolf, gospodarz z Bukowa, zapamiętał dwa wyjazdy. W styczniu 1945 roku rodzina ruszyła czterema wozami przez mróz i śnieg do [Gwieździna](https://adamzorib.github.io/gwiezdzin/). Domu pilnowali francuscy jeńcy. Po około tygodniu kazano wracać. „Zwierzęta były obrządzone, a w pokojach posprzątane i napalone. Działały nawet telefony”. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
-Jeńców przysłał najpewniej [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Powojenny wykaz miejsc, w których pracowali jego ludzie, wymienia też Bukowo. [86](http://stalag2b.free.fr/Kommandos1%20STALAG%20IIB%20Caen.jpg)
+Jeńców przysłał najpewniej [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Powojenny wykaz miejsc, w których pracowali jego ludzie, wymienia też Bukowo. [87](http://stalag2b.free.fr/Kommandos1%20STALAG%20IIB%20Caen.jpg) Jednym z jeńców był najpewniej Maurice Lecarpentier, księgowy z Cherbourga. Na stronie rodzin jeńców jego oddział, „Buchholz I”, zaznaczono właśnie tutaj. Wsi o nazwie Buchholz było jednak więcej. Lecarpentier wracał ponad cztery miesiące. Do Paryża dojechał 9 czerwca 1945 roku. [86](http://stalag2b.free.fr/Lecarpentier.html)
 
 Drugi rozkaz przyszedł nagle. W dwadzieścia minut siedzieli na wozach. Następnego dnia zobaczyli z daleka łunę. „Bukowo się pali”, powiedział dziadek. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
@@ -827,7 +827,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 85. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-86. [Powojenny wykaz oddziałów roboczych Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/Kommandos1%20STALAG%20IIB%20Caen.jpg) · EN  
+86. [Maurice Lecarpentier, dziennik powrotu ze Stalagu II B, 1945](http://stalag2b.free.fr/Lecarpentier.html) · FR  
+   Oddział 560 „Buchholz I”, z odsyłaczem do mapy Bukowa. Karty jeńca (skany) z datą urodzenia i zawodem. Dziennik przepisał w 2019 roku syn Yves. — Odczyt ze strony rodzin jeńców · XII 2026
+
+87. [Powojenny wykaz oddziałów roboczych Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/Kommandos1%20STALAG%20IIB%20Caen.jpg) · EN  
    „Buchholz, form. Krs. Schlochau”. Numer oddziału nieczytelny (1317 albo 1517). Wykaz miewa pomyłki w nazwach miejsc. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
