@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Obietnica zmarłego i pięć łanów więcej
 
-Bukowo leży na południe od Człuchowa. Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+Bukowo leży na południe od Człuchowa. Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 ### Komtur dotrzymuje słowa za kogoś innego
 
@@ -42,261 +42,263 @@ Komtur Konrad von Wallenrode zapisuje wsi pięć łanów, które wyszły przy po
 
 Komtur dał je wsi, „żeby tym lepiej mogli płacić swój czynsz”. Sprzedał jej też sześć łanów zamkowego folwarku. Za jedno i drugie wieś miała płacić siedem [grzywien](https://adamzorib.github.io/czarne/slownik.html#grzywna) rocznie na Boże Narodzenie. Na koniec zapisał zasadę. Jeśli ktoś kiedyś znów zmierzy i wyjdzie więcej, ziemia zostanie u nich. Jeśli mniej, nikt im brakującej ziemi nie dołoży. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Podobnie potraktował [Barkowo](https://adamzorib.github.io/barkowo/) i [Chrząstowo](https://adamzorib.github.io/chrzastowo/). Tam też zostawił chłopom ziemię, której nie było w papierach. [79](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [80](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dziesięć lat później był już wielkim mistrzem zakonu. [81](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) Jego nazwisko dał Mickiewicz bohaterowi poematu.
+Podobnie potraktował [Barkowo](https://adamzorib.github.io/barkowo/) i [Chrząstowo](https://adamzorib.github.io/chrzastowo/). Tam też zostawił chłopom ziemię, której nie było w papierach. [80](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [81](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dziesięć lat później był już wielkim mistrzem zakonu. [82](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) Jego nazwisko dał Mickiewicz bohaterowi poematu.
 
 ## 1454–1772 · „Teraz tylko trzech”
 
 ### Sołtys Bucholcz z Buchholz
 
-Według opracowań wieś złupiono 1 grudnia 1435 roku i wtedy przepadł jej dokument. [21](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Źródła z tamtych czasów nie znaleźliśmy. Wiemy za to, że 6 lipca 1526 roku król Zygmunt Stary odnowił przywilej na sołectwo. Dostał go sołtys Jan, który nazywał się tak jak wieś, Bucholcz. Dokument mówi, że mieli go już jego przodkowie. Dawne liczby zostały: 74 łany, siedem dla sołtysa, cztery dla plebana. Został też połów ryb. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W niektórych opracowaniach jest rok 1524. W druku dokumentu jest wyraźnie 1526.
+Według opracowań wieś złupiono 1 grudnia 1435 roku i wtedy przepadł jej dokument. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Źródła z tamtych czasów nie znaleźliśmy. Wiemy za to, że 6 lipca 1526 roku król Zygmunt Stary odnowił przywilej na sołectwo. Dostał go sołtys Jan, który nazywał się tak jak wieś, Bucholcz. Dokument mówi, że mieli go już jego przodkowie. Dawne liczby zostały: 74 łany, siedem dla sołtysa, cztery dla plebana. Został też połów ryb. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W niektórych opracowaniach jest rok 1524. W druku dokumentu jest wyraźnie 1526.
 
-W 1570 roku pisarz podatkowy zapisał kościół, 74 łany, sześciu zagrodników, czterech rzemieślników i dwie karczmy. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n236/mode/1up)
+W 1570 roku pisarz podatkowy zapisał kościół, 74 łany, sześciu zagrodników, czterech rzemieślników i dwie karczmy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n236/mode/1up)
 
 ### Chłopak stąd albo z Chojnic
 
-W 1546 roku, w dzień świętego Burcharda, urodził się Burchard Harbart. Jeden biograf pisze, że „jak się zwykle sądzi”, przyszedł na świat w królewskim majątku Bukowo. Drugi podaje Chojnice. [10](https://www.digitale-sammlungen.de/de/view/bsb10351998?page=254) Kto ma rację, nie wiemy. Rodzice przenieśli się do Chojnic, bo we wsi nie widzieli szans na nową, luterańską wiarę. We wrześniu 1553 roku ojciec został tam obywatelem. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html)
+W 1546 roku, w dzień świętego Burcharda, urodził się Burchard Harbart. Jeden biograf pisze, że „jak się zwykle sądzi”, przyszedł na świat w królewskim majątku Bukowo. Drugi podaje Chojnice. [11](https://www.digitale-sammlungen.de/de/view/bsb10351998?page=254) Kto ma rację, nie wiemy. Rodzice przenieśli się do Chojnic, bo we wsi nie widzieli szans na nową, luterańską wiarę. We wrześniu 1553 roku ojciec został tam obywatelem. [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html)
 
-Harbart uczył się w Chojnicach, Gdańsku i Królewcu. Potem został w Lipsku i wykładał tam prawie codziennie po sześć godzin. W 1580 roku był już profesorem teologii. [10](https://www.digitale-sammlungen.de/de/view/bsb10351998?page=254)
+Harbart uczył się w Chojnicach, Gdańsku i Królewcu. Potem został w Lipsku i wykładał tam prawie codziennie po sześć godzin. W 1580 roku był już profesorem teologii. [11](https://www.digitale-sammlungen.de/de/view/bsb10351998?page=254)
 
 ### Młyn na dwóch brzegach
 
-23 czerwca 1600 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Bartłomiej Tylicki pozwolił pracowitemu Szymonowi Jesce zbudować nowy młyn. Ale rzeka miała dwa brzegi i dwóch panów. Jeden brzeg był królewski, drugi szlachecki. Młynarz płacił więc jednemu i drugiemu. Łaszt żyta albo mąki szedł do zamku, drugi łaszt do dziedziców Blumfeldtu. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1474 roku Bukowo i pięć innych wsi miało obowiązek mleć zboże w Blumfelde. Młynarz Hans Schofus płacił rocznie półtora łaszta mąki. Połowę brał zamek, połowę dziedzice Blumfelde. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+23 czerwca 1600 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Bartłomiej Tylicki pozwolił pracowitemu Szymonowi Jesce zbudować nowy młyn. Ale rzeka miała dwa brzegi i dwóch panów. Jeden brzeg był królewski, drugi szlachecki. Młynarz płacił więc jednemu i drugiemu. Łaszt żyta albo mąki szedł do zamku, drugi łaszt do dziedziców Blumfeldtu. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Zgoda na nowy młyn](assets/mlyn1600.webp)
 
-Starosta Bartłomiej Tylicki i młynarz Szymon Jeska. Druk z 1935 roku. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Starosta Bartłomiej Tylicki i młynarz Szymon Jeska. Druk z 1935 roku. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-Do tego dochodziły zwykłe obowiązki młynarzy: karmić psy myśliwskie i utuczyć wieprza. Jeska miał jednak zabezpieczenie. Na budowę zapisano mu 200 florenów i dopóki ktoś mu ich nie odda, nie wolno mu zabrać młyna. Rok później potwierdził to w Wilnie król Zygmunt III. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Tak zaczął się Nowy Młyn, po niemiecku Neumühl. Najpewniej to on spłonął w latach dwudziestych XVIII wieku, a stał już w nim także folusz, czyli maszyna do ubijania sukna. [14](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
+Do tego dochodziły zwykłe obowiązki młynarzy: karmić psy myśliwskie i utuczyć wieprza. Jeska miał jednak zabezpieczenie. Na budowę zapisano mu 200 florenów i dopóki ktoś mu ich nie odda, nie wolno mu zabrać młyna. Rok później potwierdził to w Wilnie król Zygmunt III. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Tak zaczął się Nowy Młyn, po niemiecku Neumühl. Najpewniej to on spłonął w latach dwudziestych XVIII wieku, a stał już w nim także folusz, czyli maszyna do ubijania sukna. [15](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
 ### Trzech z osiemnastu
 
-W 1664 roku, po wojnie ze Szwedami, urzędnicy zapisali: „Gburow w tej wsi bywało 18, teraz tylko 3”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. Pozostałe gospodarstwa „pusto leżą”. W pustych chłopskich domach zamieszkało sześciu ogrodników. Z trzech karczem dwie stały puste. Był też kowal, „przychodzień”, który płacił zamkowi za węgiel. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku, po wojnie ze Szwedami, urzędnicy zapisali: „Gburow w tej wsi bywało 18, teraz tylko 3”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. Pozostałe gospodarstwa „pusto leżą”. W pustych chłopskich domach zamieszkało sześciu ogrodników. Z trzech karczem dwie stały puste. Był też kowal, „przychodzień”, który płacił zamkowi za węgiel. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Bywało 18, teraz tylko 3”](assets/lustracja1664.webp)
 
-Wieś „Bucholt” w spisie dóbr królewskich. Druk z 1938 roku. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Wieś „Bucholt” w spisie dóbr królewskich. Druk z 1938 roku. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Jedna noc
 
-8 stycznia 1679 roku w Bukowie nocował Fryderyk Wilhelm, Wielki Elektor, władca Brandenburgii i Prus. Poprzednią noc spędził w Szczecinku, następną w Tucholi. [12](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25) Jechał więc szybko na wschód. W czyjej izbie spał, nikt nie zapisał.
+8 stycznia 1679 roku w Bukowie nocował Fryderyk Wilhelm, Wielki Elektor, władca Brandenburgii i Prus. Poprzednią noc spędził w Szczecinku, następną w Tucholi. [13](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25) Jechał więc szybko na wschód. W czyjej izbie spał, nikt nie zapisał.
 
 ### Zagroda po Jeskem
 
-Trwała długa wojna i zamek nie miał za co obsadzić pustych gospodarstw. Zagroda Michela Jeskego stała pusta od wielu lat. 19 maja 1714 roku wziął ją na trzy lata Michel Bohnin. Płacił dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) rocznie, podatki i mesne dla księdza. Raz w roku musiał też pojechać dla zamku do Gdańska. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Trwała długa wojna i zamek nie miał za co obsadzić pustych gospodarstw. Zagroda Michela Jeskego stała pusta od wielu lat. 19 maja 1714 roku wziął ją na trzy lata Michel Bohnin. Płacił dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) rocznie, podatki i mesne dla księdza. Raz w roku musiał też pojechać dla zamku do Gdańska. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Zagroda po Michelu Jeskem](assets/dzierzawa1714.webp)
 
-Umowa dla Michela Bohnina na trzy lata. Druk z 1935 roku. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Umowa dla Michela Bohnina na trzy lata. Druk z 1935 roku. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Suplika Jana i Ewy
 
-W 1762 roku Jan i Ewa Prybowie mieli półtora gospodarstwa. Napisali prośbę do Anny Radziwiłłowej, która trzymała wtedy starostwo. Odpowiedź przyszła aż z Drezna, z datą 2 grudnia. Księżna „skłoniła się do pokornej supliki” i uwolniła ich od szarwarków, czyli przymusowych robót. Czynsz mieli płacić dalej. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1762 roku Jan i Ewa Prybowie mieli półtora gospodarstwa. Napisali prośbę do Anny Radziwiłłowej, która trzymała wtedy starostwo. Odpowiedź przyszła aż z Drezna, z datą 2 grudnia. Księżna „skłoniła się do pokornej supliki” i uwolniła ich od szarwarków, czyli przymusowych robót. Czynsz mieli płacić dalej. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Odpowiedź z Drezna](assets/szarwark1762.webp)
 
-Anna Radziwiłłowa uwalnia Jana i Ewę Prybów od szarwarków. Druk z 1935 roku. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Anna Radziwiłłowa uwalnia Jana i Ewę Prybów od szarwarków. Druk z 1935 roku. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ## 1772–1871 · Lekcje dla dorosłych
 
 ### Nowy pan, nowy spis
 
-W 1772 roku wieś przeszła pod panowanie Prus. Spisano 226 mieszkańców. Większość była luteranami, katolickich gospodarzy było czterech. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) Działał jeszcze królewski [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Zlikwidowano go w 1791 roku. [21](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
+W 1772 roku wieś przeszła pod panowanie Prus. Spisano 226 mieszkańców. Większość była luteranami, katolickich gospodarzy było czterech. [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) Działał jeszcze królewski [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Zlikwidowano go w 1791 roku. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
 
-W 1789 roku urzędowy opis podaje 22 domy z kominami, kościół katolicki i osobno Nowy Młyn z tartakiem. [25](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168)
+W 1789 roku urzędowy opis podaje 22 domy z kominami, kościół katolicki i osobno Nowy Młyn z tartakiem. [26](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168)
 
 ![Wieś przy trakcie do Wierzchowa](assets/mapa1800.webp)
 
-Na mapie jest „Buchholtz”, z lewej Mossin, czyli Mosiny, z prawej Firchau, czyli Wierzchowo. Na dole Neumühl nad Kamionką. [26](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Na mapie jest „Buchholtz”, z lewej Mossin, czyli Mosiny, z prawej Firchau, czyli Wierzchowo. Na dole Neumühl nad Kamionką. [27](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Osiemnastu nauczycieli w jednej szkole
 
-Od 1805 roku w ewangelickiej szkole uczył Martin Müller, wychowanek gimnazjum w Królewcu. Miał 38 dzieci, więcej dziewczynek niż chłopców. Dostawał trzydzieści [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), zboże, drewno, morgę pola i drobne opłaty od rodziców. [28](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
+Od 1805 roku w ewangelickiej szkole uczył Martin Müller, wychowanek gimnazjum w Królewcu. Miał 38 dzieci, więcej dziewczynek niż chłopców. Dostawał trzydzieści [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), zboże, drewno, morgę pola i drobne opłaty od rodziców. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
-W 1814 roku do Müllera przyjechali uczyć się dorośli. Pod jego kierunkiem odbył się w Bukowie kurs dla osiemnastu nauczycieli, ewangelików i katolików razem. Pomagali pastorzy z Chojnic i ze Starego Gronowa. W całej rejencji były w tym roku tylko trzy takie kursy. [29](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
+W 1814 roku do Müllera przyjechali uczyć się dorośli. Pod jego kierunkiem odbył się w Bukowie kurs dla osiemnastu nauczycieli, ewangelików i katolików razem. Pomagali pastorzy z Chojnic i ze Starego Gronowa. W całej rejencji były w tym roku tylko trzy takie kursy. [30](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
 
 ![„Pod kierunkiem nauczyciela Müllera”](assets/kurs1814.webp)
 
-Kurs w Bukowie w późniejszej książce o szkołach. [29](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
+Kurs w Bukowie w późniejszej książce o szkołach. [30](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
 
 ### Nauczyciel, który uciekł
 
-29 lat później landrat w Chojnicach szukał człowieka o tym samym nazwisku. August Müller, 36 lat, urodzony w Bukowie, był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [36](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
+29 lat później landrat w Chojnicach szukał człowieka o tym samym nazwisku. August Müller, 36 lat, urodzony w Bukowie, był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
-List gończy opisuje jego ubranie. Stary surdut, podarte płócienne spodnie, stara kamizelka, stare długie buty, stara czapka z daszkiem. I dwie nowe koszule. [36](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
+List gończy opisuje jego ubranie. Stary surdut, podarte płócienne spodnie, stara kamizelka, stare długie buty, stara czapka z daszkiem. I dwie nowe koszule. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
 August urodził się około 1807 roku, kiedy w Bukowie uczył Martin Müller. Mógł być jego synem. Dokumentu, który by to potwierdził, nie mamy.
 
 ### Ogień i nowe pola
 
-Według opracowań w 1837 roku spłonęła duża część wsi razem z kościołem. Nowy zbudowano z belek i cegły. Jedno opracowanie podaje rok 1842, drugie 1860. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [19](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [16](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Zniszczony kościół rozebrano w 1949 roku. [16](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [33](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58)
+Według opracowań w 1837 roku spłonęła duża część wsi razem z kościołem. Nowy zbudowano z belek i cegły. Jedno opracowanie podaje rok 1842, drugie 1860. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Zniszczony kościół rozebrano w 1949 roku. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [34](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58)
 
-W tych samych latach dzielono wspólne grunty, żeby każdy miał swoje pole osobno. [31](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) W 1841 roku właściciel Keilpflug wystawił na sprzedaż wolny majątek: 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga), nowe budynki, dom z sześcioma pokojami i ogrody. Pół roku później wciąż szukał kupca. [34](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) [35](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179)
+W tych samych latach dzielono wspólne grunty, żeby każdy miał swoje pole osobno. [32](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) W 1841 roku właściciel Keilpflug wystawił na sprzedaż wolny majątek: 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga), nowe budynki, dom z sześcioma pokojami i ogrody. Pół roku później wciąż szukał kupca. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) [36](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179)
 
 ### Kto widział Antona Schulza?
 
-W listopadzie 1868 roku właściciel dóbr J. M. Sieg dał ogłoszenie do dziennika urzędowego we Frankfurcie nad Odrą. Szukał Antona Schulza, zarządcy gorzelni. Wiedział, że Schulz przeniósł się w 1863 roku do Letschin, a w 1867 do miasta Forst. Dalej ślad się urywał. Tym razem nie chodziło o dług ani o kradzież. Schulz miał udział w spadku. [38](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676) Czy się znalazł, nie wiemy.
+W listopadzie 1868 roku właściciel dóbr J. M. Sieg dał ogłoszenie do dziennika urzędowego we Frankfurcie nad Odrą. Szukał Antona Schulza, zarządcy gorzelni. Wiedział, że Schulz przeniósł się w 1863 roku do Letschin, a w 1867 do miasta Forst. Dalej ślad się urywał. Tym razem nie chodziło o dług ani o kradzież. Schulz miał udział w spadku. [39](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676) Czy się znalazł, nie wiemy.
 
 ### Karczma z widokiem na kolej
 
-30 listopada 1869 roku emerytowany sekretarz sądu Fuhrmann sprzedawał w Bukowie karczmę. Napisał, że stoi „całkiem blisko planowanego przystanku” kolei, którą właśnie budowano. [40](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up) Na przystanek trzeba było poczekać jeszcze prawie osiem lat.
+30 listopada 1869 roku emerytowany sekretarz sądu Fuhrmann sprzedawał w Bukowie karczmę. Napisał, że stoi „całkiem blisko planowanego przystanku” kolei, którą właśnie budowano. [41](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up) Na przystanek trzeba było poczekać jeszcze prawie osiem lat.
 
 ### Ostatni wieczór
 
-Na początku stycznia 1870 roku gazeta z Torunia opisała śmierć siedemnastoletniej córki właściciela dóbr z Bukowa. Wieczorem zaprosiła przyjaciółki i bawiły się przez kilka godzin. Rano znaleziono ją martwą. Zabił ją czad. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up) Nazwiska gazeta nie podała.
+Na początku stycznia 1870 roku gazeta z Torunia opisała śmierć siedemnastoletniej córki właściciela dóbr z Bukowa. Wieczorem zaprosiła przyjaciółki i bawiły się przez kilka godzin. Rano znaleziono ją martwą. Zabił ją czad. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up) Nazwiska gazeta nie podała.
 
 ## 1871–1918 · Dzwon na trwogę o wpół do trzeciej
 
 ### 614 osób
 
-Spis z 1871 roku podaje 614 mieszkańców i 60 domów. Ewangelików było 348, katolików 262, Żydów czterech. [42](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Czternaście lat później mieszkało tu już 773 ludzi. [47](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
+Spis z 1871 roku podaje 614 mieszkańców i 60 domów. Ewangelików było 348, katolików 262, Żydów czterech. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Czternaście lat później mieszkało tu już 773 ludzi. [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
 ### Przystanek
 
-15 maja 1877 roku otwarto przystanek Buchholz, między Lipką a [Wierzchowem](https://adamzorib.github.io/wierzchowo/). Zatrzymywały się tu pociągi osobowe. Towar można było nadać tylko całymi wagonami. [43](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
+15 maja 1877 roku otwarto przystanek Buchholz, między Lipką a [Wierzchowem](https://adamzorib.github.io/wierzchowo/). Zatrzymywały się tu pociągi osobowe. Towar można było nadać tylko całymi wagonami. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
 ![Trzy wiersze o kolei](assets/przystanek1877.webp)
 
-Urząd kolejowy Rzeszy ogłasza otwarcie przystanku Buchholz. [43](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
+Urząd kolejowy Rzeszy ogłasza otwarcie przystanku Buchholz. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
-Rok później przy torach mieszkało szesnaście osób, sami kolejarze z rodzinami. Pocztowy podręcznik dodaje, że ziemia jest tam ciężka i zimna. [44](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914) W 1886 roku na poczcie przy przystanku założono telegraf. [48](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426) Rok wcześniej powiat dostał dopłatę na szosę z Mosin do stacji. Miała 3519 metrów, a dopłata wynosiła pięć marek za metr. [53](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
+Rok później przy torach mieszkało szesnaście osób, sami kolejarze z rodzinami. Pocztowy podręcznik dodaje, że ziemia jest tam ciężka i zimna. [45](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914) W 1886 roku na poczcie przy przystanku założono telegraf. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426) Rok wcześniej powiat dostał dopłatę na szosę z Mosin do stacji. Miała 3519 metrów, a dopłata wynosiła pięć marek za metr. [54](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
 
 ### Dwie szkoły, dwaj nauczyciele
 
-Około 1887 roku wieś miała dwie szkoły. W ewangelickiej Friedrich Girod uczył sam 73 dzieci. W katolickiej Joseph Klopitzki uczył sam 88. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
+Około 1887 roku wieś miała dwie szkoły. W ewangelickiej Friedrich Girod uczył sam 73 dzieci. W katolickiej Joseph Klopitzki uczył sam 88. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
 
 ### Podziękowanie z pieczęcią
 
-W maju 1887 roku czytelnicy „Danziger Zeitung” znaleźli ogłoszenie „Mein Dank!”, moje podziękowanie. Gospodarz J. Hoppe z Bukowa zachwalał szwajcarskie pigułki aptekarza Brandta. Pomogły mu na hemoroidy, o czym teraz mogło przeczytać całe Pomorze. Prawdziwość podziękowania potwierdził przewodniczący gminy Abraham, jak należy, z miejscem na pieczęć. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
+W maju 1887 roku czytelnicy „Danziger Zeitung” znaleźli ogłoszenie „Mein Dank!”, moje podziękowanie. Gospodarz J. Hoppe z Bukowa zachwalał szwajcarskie pigułki aptekarza Brandta. Pomogły mu na hemoroidy, o czym teraz mogło przeczytać całe Pomorze. Prawdziwość podziękowania potwierdził przewodniczący gminy Abraham, jak należy, z miejscem na pieczęć. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
 
 ![„Mein Dank!”](assets/pigulki1887.webp)
 
-Ogłoszenie z podpisem gospodarza Hoppego w gdańskiej gazecie. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
+Ogłoszenie z podpisem gospodarza Hoppego w gdańskiej gazecie. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
 
 ### 2 lipca 1891 roku
 
-„Wczoraj po południu o wpół do trzeciej odezwał się nagle dzwon na trwogę”. Zapalił się dom gospodarza Nesta. Dlaczego, nie wiedziano. Wiatr przeniósł ogień na sąsiednie zabudowania i w krótkim czasie spłonęło sześć domów i kilka budynków gospodarczych. Nikt nie zginął, ale jedna kobieta była ciężko poparzona. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
+„Wczoraj po południu o wpół do trzeciej odezwał się nagle dzwon na trwogę”. Zapalił się dom gospodarza Nesta. Dlaczego, nie wiedziano. Wiatr przeniósł ogień na sąsiednie zabudowania i w krótkim czasie spłonęło sześć domów i kilka budynków gospodarczych. Nikt nie zginął, ale jedna kobieta była ciężko poparzona. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
 ![„Wczoraj po południu o wpół do trzeciej”](assets/pozar1891.webp)
 
-Wiadomość o pożarze w gazecie z Elbląga. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
+Wiadomość o pożarze w gazecie z Elbląga. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
-Według opracowań po tym pożarze zaczęto budować z cegły. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+Według opracowań po tym pożarze zaczęto budować z cegły. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 ### Grad w upale
 
-W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem. Zboże było prawie dojrzałe. Grad położył je całkowicie. Kule wielkości gołębich jaj leżały godzinami i nie topniały, chociaż po burzy dalej było gorąco. [52](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem. Zboże było prawie dojrzałe. Grad położył je całkowicie. Kule wielkości gołębich jaj leżały godzinami i nie topniały, chociaż po burzy dalej było gorąco. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 ![Grad jak gołębie jaja](assets/grad1899.webp)
 
-Wiadomość z Człuchowa w gazecie „Der Gesellige”. [52](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+Wiadomość z Człuchowa w gazecie „Der Gesellige”. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 ### Numer 13 u Otta Jankego
 
-W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna centrala. We wsi i na jej polach aparat mieli między innymi Adolphi, Paul Ellers i dwaj Jankowie, Karl i Otto. Otto miał numer 13. W Nowym Młynie dzwonił Rehbein. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna centrala. We wsi i na jej polach aparat mieli między innymi Adolphi, Paul Ellers i dwaj Jankowie, Karl i Otto. Otto miał numer 13. W Nowym Młynie dzwonił Rehbein. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
 ![Cała centrala Bukowo](assets/telefon1914.webp)
 
-Na jednej liście są też telefony z Mosin i Starego Gronowa. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
 ### Wojna
 
-Pierwszym ze wsi na listach strat był Hermann Doepke, ranny już w pierwszych tygodniach wojny. Lista ukazała się 15 września 1914 roku. Nazwisko Otto Milbrandt jest w 1915 roku na listach rannych trzy razy. Na liście z 4 października 1916 roku jest wśród poległych. Podano trzy różne pułki, więc nie wiemy, czy to zawsze ten sam człowiek. [58](https://doi.org/10.5281/zenodo.18330751) Według opracowań na wojnie zginęło 23 mieszkańców. W latach dwudziestych postawiono im pomnik, dziś jest to kapliczka. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [21](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
+Pierwszym ze wsi na listach strat był Hermann Doepke, ranny już w pierwszych tygodniach wojny. Lista ukazała się 15 września 1914 roku. Nazwisko Otto Milbrandt jest w 1915 roku na listach rannych trzy razy. Na liście z 4 października 1916 roku jest wśród poległych. Podano trzy różne pułki, więc nie wiemy, czy to zawsze ten sam człowiek. [59](https://doi.org/10.5281/zenodo.18330751) Według opracowań na wojnie zginęło 23 mieszkańców. W latach dwudziestych postawiono im pomnik, dziś jest to kapliczka. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
 
-W domu też było ciężko. Zboża na chleb nie wolno było dawać zwierzętom. Emil Bohn, właściciel dóbr z Bukowa, zrobił to i sąd w Chojnicach skazał go na tysiąc marek grzywny. [57](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78)
+W domu też było ciężko. Zboża na chleb nie wolno było dawać zwierzętom. Emil Bohn, właściciel dóbr z Bukowa, zrobił to i sąd w Chojnicach skazał go na tysiąc marek grzywny. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78)
 
 ## 1918–1945 · Dom celny i napalone pokoje
 
 ### Rzeka staje się granicą
 
-Po 1920 roku za wschodnimi polami wsi zaczynała się Polska. Granica szła rzeką Kamionką. Przy torach pojawił się dom celny. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Po 1920 roku za wschodnimi polami wsi zaczynała się Polska. Granica szła rzeką Kamionką. Przy torach pojawił się dom celny. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ![Dom celny przy torach](assets/mapa1936.webp)
 
-Skrót „Zollhs.” oznacza dom celny. Granica z Polską biegła rzeką po prawej stronie. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Skrót „Zollhs.” oznacza dom celny. Granica z Polską biegła rzeką po prawej stronie. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-W 1925 roku Bukowo miało 812 mieszkańców i 80 domów. W żadnym innym znanym nam spisie nie było ich więcej. [62](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) Do 1930 roku wieś szybko się rozwijała. Działały tu mleczarnia, sklep, restauracja, rymarz, kowal, krawiec, kołodziej i dwaj szewcy. [21](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Gminą kierował Otto Janke, ten od numeru 13 albo ktoś z jego rodziny. [59](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [60](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/)
+W 1925 roku Bukowo miało 812 mieszkańców i 80 domów. W żadnym innym znanym nam spisie nie było ich więcej. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) Do 1930 roku wieś szybko się rozwijała. Działały tu mleczarnia, sklep, restauracja, rymarz, kowal, krawiec, kołodziej i dwaj szewcy. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Gminą kierował Otto Janke, ten od numeru 13 albo ktoś z jego rodziny. [60](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [61](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/)
 
 ### Jedna szkoła zamiast dwóch
 
-W 1927 roku szkoła była już wspólna. Uczyło się w niej 109 dzieci, 66 ewangelickich i 43 katolickich. Nauczycieli było trzech, jeden ewangelik i dwaj katolicy. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1927 roku szkoła była już wspólna. Uczyło się w niej 109 dzieci, 66 ewangelickich i 43 katolickich. Nauczycieli było trzech, jeden ewangelik i dwaj katolicy. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ![Jedna szkoła dla wszystkich](assets/szkola1927.webp)
 
-Bukowo ma w tej tabeli numer 57: 109 dzieci i trzech nauczycieli. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+Bukowo ma w tej tabeli numer 57: 109 dzieci i trzech nauczycieli. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ### Dzwon, który pojechał daleko
 
-W czasie wojny z kościoła zabrano dzwon. Polskie opracowania piszą, że odnalazł się w porcie w Hamburgu, na „cmentarzysku dzwonów”. [21](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) Dziś ma wisieć na wieży kościoła w Dransfeld koło Getyngi. To samo podaje opracowanie niemieckie. [21](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [19](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Niemiecka Wikipedia zna w Dransfeld tylko dzwon z innej wsi, Schönfeld w powiecie złotowskim. [20](https://de.wikipedia.org/wiki/Dransfeld) Rozstrzygnąć mogłaby tylko tamtejsza parafia.
+W czasie wojny z kościoła zabrano dzwon. Polskie opracowania piszą, że odnalazł się w porcie w Hamburgu, na „cmentarzysku dzwonów”. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) Dziś ma wisieć na wieży kościoła w Dransfeld koło Getyngi. To samo podaje opracowanie niemieckie. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Niemiecka Wikipedia zna w Dransfeld tylko dzwon z innej wsi, Schönfeld w powiecie złotowskim. [21](https://de.wikipedia.org/wiki/Dransfeld) Rozstrzygnąć mogłaby tylko tamtejsza parafia.
 
 ### Cztery wozy Wolfów
 
-Alfred Wolf, gospodarz z Bukowa, zapamiętał dwa wyjazdy. W styczniu 1945 roku rodzina ruszyła czterema wozami przez mróz i śnieg do [Gwieździna](https://adamzorib.github.io/gwiezdzin/). Domu pilnowali francuscy jeńcy. Po około tygodniu kazano wracać. „Zwierzęta były obrządzone, a w pokojach posprzątane i napalone. Działały nawet telefony”. [22](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
+Alfred Wolf, gospodarz z Bukowa, zapamiętał dwa wyjazdy. W styczniu 1945 roku rodzina ruszyła czterema wozami przez mróz i śnieg do [Gwieździna](https://adamzorib.github.io/gwiezdzin/). Domu pilnowali francuscy jeńcy. Po około tygodniu kazano wracać. „Zwierzęta były obrządzone, a w pokojach posprzątane i napalone. Działały nawet telefony”. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
-Drugi rozkaz przyszedł nagle. W dwadzieścia minut siedzieli na wozach. Następnego dnia zobaczyli z daleka łunę. „Bukowo się pali”, powiedział dziadek. [22](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
+Drugi rozkaz przyszedł nagle. W dwadzieścia minut siedzieli na wozach. Następnego dnia zobaczyli z daleka łunę. „Bukowo się pali”, powiedział dziadek. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
 ### 24 lutego 1945 roku
 
-20 lutego radziecka dywizja stanęła na linii Wierzchowo–Bukowo–Debrzno. Czwartego dnia, po prawie godzinie ostrzału, ruszył szturm. Generał Chariton Chudałow zapamiętał, że domy były tu murowane, o grubych ścianach, i przygotowane do obrony. Kazał więc podciągnąć ciężkie haubice. W czasie walki zaczął padać gęsty mokry śnieg. [64](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemcy okopali się wzdłuż torów. Według artykułu na stronie wsi zginęło tu około 28 żołnierzy radzieckich, a rannych Niemców dobijano. [22](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
+20 lutego radziecka dywizja stanęła na linii Wierzchowo–Bukowo–Debrzno. Czwartego dnia, po prawie godzinie ostrzału, ruszył szturm. Generał Chariton Chudałow zapamiętał, że domy były tu murowane, o grubych ścianach, i przygotowane do obrony. Kazał więc podciągnąć ciężkie haubice. W czasie walki zaczął padać gęsty mokry śnieg. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemcy okopali się wzdłuż torów. Według artykułu na stronie wsi zginęło tu około 28 żołnierzy radzieckich, a rannych Niemców dobijano. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
-Wieś zajęto 24 lutego. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wsi byli jeszcze francuscy jeńcy, robotnice przymusowe i nieliczni mieszkańcy. [22](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/) Niektóre opracowania podają 26 lutego, ale relacja dowódcy i polskie kalendarium są zgodne co do daty wcześniejszej.
+Wieś zajęto 24 lutego. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wsi byli jeszcze francuscy jeńcy, robotnice przymusowe i nieliczni mieszkańcy. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/) Niektóre opracowania podają 26 lutego, ale relacja dowódcy i polskie kalendarium są zgodne co do daty wcześniejszej.
 
 ## Od 1945 · Siódmy dyrektor i karuzela
 
 ### Pięćdziesiąt siedem rodzin
 
-We wrześniu 1947 roku mieszkały tu 53 rodziny polskie i cztery ukraińskie. [67](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Nazwa Bukowo nie była wymyślona po wojnie. Podawał ją już polski skorowidz z 1920 roku, obok formy Bukolc. [66](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+We wrześniu 1947 roku mieszkały tu 53 rodziny polskie i cztery ukraińskie. [68](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Nazwa Bukowo nie była wymyślona po wojnie. Podawał ją już polski skorowidz z 1920 roku, obok formy Bukolc. [67](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
 
 ### Kafle w dziecięcym wózku
 
-W drugiej połowie grudnia 1947 roku drogą ze Starego Gronowa szedł starszy człowiek. Pchał dziecięcy wózek z walizką. Witold Wojtkiewicz wiózł na stację w Bukowie pierwsze kafle ze swojej kaflarni. Miał do przejścia około pięciu kilometrów. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) Wózek zostawił przy stacji. Całą tę historię opowiada [kronika Starego Gronowa](https://adamzorib.github.io/stare-gronowo/).
+W drugiej połowie grudnia 1947 roku drogą ze Starego Gronowa szedł starszy człowiek. Pchał dziecięcy wózek z walizką. Witold Wojtkiewicz wiózł na stację w Bukowie pierwsze kafle ze swojej kaflarni. Miał do przejścia około pięciu kilometrów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) Wózek zostawił przy stacji. Całą tę historię opowiada [kronika Starego Gronowa](https://adamzorib.github.io/stare-gronowo/).
 
 ![Stacja, na którą dojechał wózek z kaflami](assets/dworzec.webp)
 
-Budynek stacji Bukowo Człuchowskie w lipcu 2009 roku. Zdjęcie: Marcinekk2, CC BY-SA 4.0, Wikimedia Commons, pomniejszone. [82](https://commons.wikimedia.org/wiki/File:Bukowo_Cz%C5%82uchowkie_pkp.JPG)
+Budynek stacji Bukowo Człuchowskie w lipcu 2009 roku. Zdjęcie: Marcinekk2, CC BY-SA 4.0, Wikimedia Commons, pomniejszone. [83](https://commons.wikimedia.org/wiki/File:Bukowo_Cz%C5%82uchowkie_pkp.JPG)
 
 ### Najpierw węgiel, potem reszta
 
-Przy torach, tuż koło stacji, leżał PGR Bukowo Człuchowskie. W roku 1964/65 stracił 670 tysięcy złotych. W grudniu 1964 roku kierownictwo objął Franciszek Skajewski. „Dyrektor ledwie przyszedł, już się zaczął starać o węgiel dla nas”, mówili w oborze robotnicy. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
+Przy torach, tuż koło stacji, leżał PGR Bukowo Człuchowskie. W roku 1964/65 stracił 670 tysięcy złotych. W grudniu 1964 roku kierownictwo objął Franciszek Skajewski. „Dyrektor ledwie przyszedł, już się zaczął starać o węgiel dla nas”, mówili w oborze robotnicy. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
-Ułożono drogę, wyremontowano mieszkania, posadzono topole, żeby chroniły domy przed iskrami z parowozów. Dyrektor nie miał rolniczego wykształcenia. „Pracownika można przekonać tylko w polu i na podwórzu”, tłumaczył. A w oborze powiedziano o nim: „Jak dyrektor zwróci się do pracownika po ludzku, to pracownik tak samo”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
+Ułożono drogę, wyremontowano mieszkania, posadzono topole, żeby chroniły domy przed iskrami z parowozów. Dyrektor nie miał rolniczego wykształcenia. „Pracownika można przekonać tylko w polu i na podwórzu”, tłumaczył. A w oborze powiedziano o nim: „Jak dyrektor zwróci się do pracownika po ludzku, to pracownik tak samo”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
 ### „Kiedy będzie huśtawka?”
 
-W marcu 1967 roku był już zysk, 488 tysięcy złotych. I nagroda dla jednego z trzech najlepszych gospodarstw w województwie. Ludzie pytali, po ile wypadnie na kieszeń. „Człowieku, co ci do głowy przychodzi? Ani grosza. Kupimy sprzęt do gabinetów”, odpowiadał mechanik Stefan Guzik. Chodziło o gabinety lekarskie. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
+W marcu 1967 roku był już zysk, 488 tysięcy złotych. I nagroda dla jednego z trzech najlepszych gospodarstw w województwie. Ludzie pytali, po ile wypadnie na kieszeń. „Człowieku, co ci do głowy przychodzi? Ani grosza. Kupimy sprzęt do gabinetów”, odpowiadał mechanik Stefan Guzik. Chodziło o gabinety lekarskie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
-Łaźnię urządzono w starym chlewie. W baraku były klub, salka teatralna i biblioteka ze 175 książkami. Dzieci miały jedno zmartwienie i pytały o nie Jana Górnowicza. Huśtawka i karuzela leżały w magazynie, żeby im śnieg nie zaszkodził. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
+Łaźnię urządzono w starym chlewie. W baraku były klub, salka teatralna i biblioteka ze 175 książkami. Dzieci miały jedno zmartwienie i pytały o nie Jana Górnowicza. Huśtawka i karuzela leżały w magazynie, żeby im śnieg nie zaszkodził. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
-Nie wszystko szło dobrze. Zepsuty czerwony traktor „sterczał pod oborą jak wyrzut sumienia”, bo brakowało części. Guzik mieszkał tu od 1949 roku i liczył na palcach dyrektorów. Skajewski był siódmy. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
+Nie wszystko szło dobrze. Zepsuty czerwony traktor „sterczał pod oborą jak wyrzut sumienia”, bo brakowało części. Guzik mieszkał tu od 1949 roku i liczył na palcach dyrektorów. Skajewski był siódmy. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
-Oborowy Leks przyjechał do Płonicy w 1954 roku aż z Nowej Huty. Inni z tego zaciągu uciekli, gdy złote góry okazały się górą gnoju. On został. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
+Oborowy Leks przyjechał do Płonicy w 1954 roku aż z Nowej Huty. Inni z tego zaciągu uciekli, gdy złote góry okazały się górą gnoju. On został. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
 ### Dyliżans
 
-Zimą 1969 roku dzieci z PGR w Płonicy jeździły do szkoły krytym wozem, który chronił od deszczu i śniegu. Wszyscy uczniowie w Bukowie nazywali go dyliżansem. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
+Zimą 1969 roku dzieci z PGR w Płonicy jeździły do szkoły krytym wozem, który chronił od deszczu i śniegu. Wszyscy uczniowie w Bukowie nazywali go dyliżansem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
-Szkoła miała wtedy nowy budynek, z grudnia 1966 roku. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) W sierpniu 1970 roku skończono w nim malowanie. Reporter zapisał: „Wnętrze szkoły schludne, ale… dachy przeciekają”. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577)
+Szkoła miała wtedy nowy budynek, z grudnia 1966 roku. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) W sierpniu 1970 roku skończono w nim malowanie. Reporter zapisał: „Wnętrze szkoły schludne, ale… dachy przeciekają”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577)
 
 ### Owies pana Zubki
 
-W niedzielę 15 sierpnia 1971 roku młodzież z ZMW poszła w pole. Ustawiała snopki owsa u Michała Zubki, który miał 75 lat. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+W niedzielę 15 sierpnia 1971 roku młodzież z ZMW poszła w pole. Ustawiała snopki owsa u Michała Zubki, który miał 75 lat. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
 ### Kościół, remiza, kapela
 
-Strażacy jeździli najpierw do pożarów samochodem marki Dodge. Remizę otwarto w 1959 roku. W 1980 roku miejscowi strażacy dostali sztandar dla najlepszej jednostki w województwie słupskim. We wsi grała też Kapela Olszaków. Dzisiejszy kościół budowano od 1983 roku i poświęcono w czerwcu 1986 roku. [21](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+Strażacy jeździli najpierw do pożarów samochodem marki Dodge. Remizę otwarto w 1959 roku. W 1980 roku miejscowi strażacy dostali sztandar dla najlepszej jednostki w województwie słupskim. We wsi grała też Kapela Olszaków. Dzisiejszy kościół budowano od 1983 roku i poświęcono w czerwcu 1986 roku. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 ### 650 lat
 
-W czerwcu 2002 roku wieś obchodziła rocznicę dokumentu Goswina. Prawie stu ludzi pobiegło na dwa kilometry, był pokaz karate i pokaz strażaków. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402) Marian Fryda napisał na tę okazję książkę o Bukowie i Mosinach. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
+W czerwcu 2002 roku wieś obchodziła rocznicę dokumentu Goswina. Prawie stu ludzi pobiegło na dwa kilometry, był pokaz karate i pokaz strażaków. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402) Marian Fryda napisał na tę okazję książkę o Bukowie i Mosinach. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
 
 ### Pościg po śladach
 
-W grudniu tego samego roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. Był wart pół miliona złotych. Policjanci pojechali po śladach na śniegu, a radio podawało komunikaty. Słuchacze dzwonili i mówili, którędy jedzie. Blokada stanęła dopiero koło Zapcenia, w powiecie bytowskim. Traktorzysta skręcił w pole, przejechał jeszcze dwa albo trzy kilometry i uciekł pieszo. Ciągnik wrócił. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
+W grudniu tego samego roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. Był wart pół miliona złotych. Policjanci pojechali po śladach na śniegu, a radio podawało komunikaty. Słuchacze dzwonili i mówili, którędy jedzie. Blokada stanęła dopiero koło Zapcenia, w powiecie bytowskim. Traktorzysta skręcił w pole, przejechał jeszcze dwa albo trzy kilometry i uciekł pieszo. Ciągnik wrócił. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
 
 ### Wieś dziś
 
-W 2010 roku szkoła dostała ogrzewanie z wnętrza ziemi. Wywiercono dziewięć otworów, każdy na 116 metrów. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) W 2021 roku w samym Bukowie mieszkało 173 ludzi. Osadę przy stacji liczy się osobno. [24](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+W 2010 roku szkoła dostała ogrzewanie z wnętrza ziemi. Wywiercono dziewięć otworów, każdy na 116 metrów. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) W 2021 roku w samym Bukowie mieszkało 173 ludzi. Osadę przy stacji liczy się osobno. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
-Jest tu też legenda o studni. Po wielkim pożarze miano ją obłożyć kamieniami ze spalonych domów. Wodę trzeba było czerpać z zamkniętymi oczami. To legenda, nie fakt, ale jej początek, pożar z 1837 roku, znają też opracowania. [23](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/)
+Jest tu też legenda o studni. Po wielkim pożarze miano ją obłożyć kamieniami ze spalonych domów. Wodę trzeba było czerpać z zamkniętymi oczami. To legenda, nie fakt, ale jej początek, pożar z 1837 roku, znają też opracowania. [24](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/)
 
 ## Kalendarium
 
@@ -310,79 +312,79 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 VII 1381** — Pomiar daje wsi pięć łanów więcej. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**6 VII 1526** — Król Zygmunt odnawia przywilej sołtysa Jana Bucholcza. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**6 VII 1526** — Król Zygmunt odnawia przywilej sołtysa Jana Bucholcza. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**1570** — Kościół, 74 łany, dwie karczmy. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n236/mode/1up)
+**1570** — Kościół, 74 łany, dwie karczmy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n236/mode/1up)
 
-**23 VI 1600** — Szymon Jeska może zbudować młyn. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**23 VI 1600** — Szymon Jeska może zbudować młyn. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**1664** — Zostało trzech gburów z osiemnastu. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+**1664** — Zostało trzech gburów z osiemnastu. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-**8 I 1679** — We wsi nocuje Wielki Elektor. [12](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25)
+**8 I 1679** — We wsi nocuje Wielki Elektor. [13](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25)
 
-**19 V 1714** — Michel Bohnin bierze pustą zagrodę na trzy lata. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**19 V 1714** — Michel Bohnin bierze pustą zagrodę na trzy lata. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**2 XII 1762** — Jan i Ewa Prybowie nie muszą już chodzić na szarwark. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+**2 XII 1762** — Jan i Ewa Prybowie nie muszą już chodzić na szarwark. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-**1789** — 22 domy z kominami, folwark i kościół. [25](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168)
+**1789** — 22 domy z kominami, folwark i kościół. [26](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168)
 
-**1805** — Szkołę obejmuje Martin Müller. [28](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
+**1805** — Szkołę obejmuje Martin Müller. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
-**1814** — Kurs dla osiemnastu nauczycieli. [29](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
+**1814** — Kurs dla osiemnastu nauczycieli. [30](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
 
-**1831** — Wygasa epidemia „gorączki nerwowej”. [30](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705)
+**1831** — Wygasa epidemia „gorączki nerwowej”. [31](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705)
 
-**18 VII 1841** — Keilpflug wystawia na sprzedaż wolny majątek. [34](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381)
+**18 VII 1841** — Keilpflug wystawia na sprzedaż wolny majątek. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381)
 
-**7 IX 1843** — List gończy za Augustem Müllerem. [36](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
+**7 IX 1843** — List gończy za Augustem Müllerem. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
-**14 XI 1868** — Sieg szuka Antona Schulza przez gazetę. [38](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676)
+**14 XI 1868** — Sieg szuka Antona Schulza przez gazetę. [39](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676)
 
-**30 XI 1869** — Na sprzedaż karczma przy planowanym przystanku. [40](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up)
+**30 XI 1869** — Na sprzedaż karczma przy planowanym przystanku. [41](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up)
 
-**I 1870** — Gazeta opisuje śmierć siedemnastolatki od czadu. [41](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up)
+**I 1870** — Gazeta opisuje śmierć siedemnastolatki od czadu. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up)
 
-**1 XII 1871** — Spis: 614 osób i 60 domów. [42](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+**1 XII 1871** — Spis: 614 osób i 60 domów. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
-**15 V 1877** — Otwarcie przystanku kolejowego. [43](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
+**15 V 1877** — Otwarcie przystanku kolejowego. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
-**8 VIII 1886** — Otwarcie telegrafu na poczcie. [48](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426)
+**8 VIII 1886** — Otwarcie telegrafu na poczcie. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426)
 
-**15 V 1887** — Hoppe dziękuje w gazecie za pigułki. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
+**15 V 1887** — Hoppe dziękuje w gazecie za pigułki. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
 
-**2 VII 1891** — Płonie sześć domów. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
+**2 VII 1891** — Płonie sześć domów. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
-**VII 1899** — Grad niszczy prawie dojrzałe zboże. [52](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+**VII 1899** — Grad niszczy prawie dojrzałe zboże. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
-**15 IX 1914** — Pierwszy ranny ze wsi na liście strat. [58](https://doi.org/10.5281/zenodo.18330751)
+**15 IX 1914** — Pierwszy ranny ze wsi na liście strat. [59](https://doi.org/10.5281/zenodo.18330751)
 
-**1917** — Druk podaje karę dla Emila Bohna za karmienie zwierząt zbożem. [57](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78)
+**1917** — Druk podaje karę dla Emila Bohna za karmienie zwierząt zbożem. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78)
 
-**1925** — 812 mieszkańców, najwięcej ze znanych nam spisów. [62](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/)
+**1925** — 812 mieszkańców, najwięcej ze znanych nam spisów. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/)
 
-**1927** — Wspólna szkoła ma 109 dzieci. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+**1927** — Wspólna szkoła ma 109 dzieci. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
-**24 II 1945** — Wojska radzieckie zajmują wieś. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**24 II 1945** — Wojska radzieckie zajmują wieś. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**14 IX 1947** — 53 rodziny polskie i cztery ukraińskie. [67](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 53 rodziny polskie i cztery ukraińskie. [68](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**XII 1947** — Pierwsze kafle ze Starego Gronowa jadą na stację. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+**XII 1947** — Pierwsze kafle ze Starego Gronowa jadą na stację. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
-**XII 1964** — PGR przejmuje Franciszek Skajewski. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
+**XII 1964** — PGR przejmuje Franciszek Skajewski. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
-**III 1967** — Gazeta opisuje łaźnię, klub i karuzelę. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
+**III 1967** — Gazeta opisuje łaźnię, klub i karuzelę. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
-**II 1969** — Dzieci z Płonicy jeżdżą „dyliżansem”. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
+**II 1969** — Dzieci z Płonicy jeżdżą „dyliżansem”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
-**15 VIII 1971** — Młodzież ustawia owies u Michała Zubki. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+**15 VIII 1971** — Młodzież ustawia owies u Michała Zubki. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
-**24 VI 1986** — Poświęcenie nowego kościoła. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+**24 VI 1986** — Poświęcenie nowego kościoła. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
-**VI 2002** — Wieś świętuje 650 lat. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402)
+**VI 2002** — Wieś świętuje 650 lat. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402)
 
-**XII 2002** — Pościg za skradzionym ciągnikiem. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
+**XII 2002** — Pościg za skradzionym ciągnikiem. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
 
-**2010** — Szkoła dostaje pompę ciepła. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
+**2010** — Szkoła dostaje pompę ciepła. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
 ## Liczby, nazwy, osoby
 
@@ -392,21 +394,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1773 | 226 | Pierwszy pruski spis. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) |
-| 1818 | 275 | 43 domy z kominami. [27](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=209) [18](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) |
-| przed 1867 | 524 | 53 domy. 279 ewangelików, 235 katolików. Druk z 1868 roku. [39](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
-| 1867 | 575 | Spis powszechny. [42](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1871 | 614 | 60 domów. 348 ewangelików, 262 katolików, 4 Żydów. [42](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1885 | 773 | 69 domów. 409 ewangelików, 364 katolików. [47](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
-| 1895 | 715 | 398 ewangelików, 310 katolików, 7 Żydów. W tym 51 osób w Adolfshofie, 23 w Nowym Młynie i 21 na stacji. [51](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
-| 1905 | 709 | 67 domów. 393 ewangelików, 310 katolików, 6 Żydów. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
-| 1910 | 721 | 72 domy. [55](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
-| 1925 | 812 | 80 domów. 429 ewangelików, 382 katolików. [62](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) |
-| 1933 | 750 | Spis powszechny. Cała gmina. [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 690 | 153 gospodarstwa domowe. [19](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2002 | 210 | Sama wieś, bez osady przy stacji. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) |
-| 2011 | 205 | Sama wieś. [24](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
-| 2021 | 173 | Sama wieś. [24](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
+| 1773 | 226 | Pierwszy pruski spis. [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) |
+| 1818 | 275 | 43 domy z kominami. [28](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=209) [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) |
+| przed 1867 | 524 | 53 domy. 279 ewangelików, 235 katolików. Druk z 1868 roku. [40](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1867 | 575 | Spis powszechny. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 614 | 60 domów. 348 ewangelików, 262 katolików, 4 Żydów. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1885 | 773 | 69 domów. 409 ewangelików, 364 katolików. [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1895 | 715 | 398 ewangelików, 310 katolików, 7 Żydów. W tym 51 osób w Adolfshofie, 23 w Nowym Młynie i 21 na stacji. [52](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 709 | 67 domów. 393 ewangelików, 310 katolików, 6 Żydów. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
+| 1910 | 721 | 72 domy. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
+| 1925 | 812 | 80 domów. 429 ewangelików, 382 katolików. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) |
+| 1933 | 750 | Spis powszechny. Cała gmina. [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 690 | 153 gospodarstwa domowe. [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [84](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2002 | 210 | Sama wieś, bez osady przy stacji. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) |
+| 2011 | 205 | Sama wieś. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
+| 2021 | 173 | Sama wieś. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
 
 ### Imiona i nazwiska
 
@@ -462,11 +464,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Buchholz to jedna z najczęstszych niemieckich nazw wsi. Szukaj zawsze zestawu *Buchholz, Kreis Schlochau* albo *Buchholz in Westpreußen*. W dawnych papierach spotkasz też Bucholcz, Bucholt i Bucholc. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [14](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Osobno zapisywano Adolfshof i Neumühl. [51](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+Buchholz to jedna z najczęstszych niemieckich nazw wsi. Szukaj zawsze zestawu *Buchholz, Kreis Schlochau* albo *Buchholz in Westpreußen*. W dawnych papierach spotkasz też Bucholcz, Bucholt i Bucholc. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) [15](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) Osobno zapisywano Adolfshof i Neumühl. [52](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
-Urząd stanu cywilnego był w Wierzchowie, po niemiecku Firchau. Ewangelicy należeli do parafii w Starym Gronowie, katolicy do Debrzna. [55](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelików z Bukowa i Nowego Młyna przypisano do Gronowa dekretem z 1847 roku. [37](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=522)
+Urząd stanu cywilnego był w Wierzchowie, po niemiecku Firchau. Ewangelicy należeli do parafii w Starym Gronowie, katolicy do Debrzna. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelików z Bukowa i Nowego Młyna przypisano do Gronowa dekretem z 1847 roku. [38](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=522)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [84](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [85](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -478,27 +480,27 @@ Dotknij punktu na mapie, aby poznać jego związek z Bukowem. Możesz przełąc
 
 ### Bukowo (Buchholz)
 
-Wieś leży kawałek od torów, które omijają ją od wschodu. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Wieś leży kawałek od torów, które omijają ją od wschodu. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Stacja Bukowo (Bahnhof Buchholz)
 
-Przystanek z 1877 roku. Rok później mieszkało tu szesnastu ludzi. [43](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) [44](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914)
+Przystanek z 1877 roku. Rok później mieszkało tu szesnastu ludzi. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) [45](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914)
 
 ### Bukowo Majątek (Adolfshof)
 
-W 1895 roku trzy domy i 51 osób. [51](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+W 1895 roku trzy domy i 51 osób. [52](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
 
 ### Nowy Młyn (Neumühl)
 
-Tu gospodarzył Szymon Jeska i jego następcy. [9](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [14](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W 1914 roku telefon miał Rehbein. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+Tu gospodarzył Szymon Jeska i jego następcy. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [15](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) W 1914 roku telefon miał Rehbein. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
 ### Mosiny (Mossin)
 
-W 1914 roku ich telefony łączyła centrala w Bukowie. W 1954 roku obie wsie trafiły do jednej gromady. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) [69](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+W 1914 roku ich telefony łączyła centrala w Bukowie. W 1954 roku obie wsie trafiły do jednej gromady. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) [70](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 ### Płonica (Platendienst)
 
-Tu zaczynał się połów Goswina. Stąd jechał „dyliżans”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
+Tu zaczynał się połów Goswina. Stąd jechał „dyliżans”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
 ### Dębnica (Damnitz)
 
@@ -506,17 +508,17 @@ Od niej nazywał się staw z kopcem. [1](https://polona.pl/preview/f9313b11-f6a
 
 ### Wierzchowo (Firchau)
 
-W 1874 roku urząd stanu cywilnego objął obie wsie. [45](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+W 1874 roku urząd stanu cywilnego objął obie wsie. [46](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 ### Stare Gronowo (Grunau)
 
-Engilke stracił tu sąd. Stąd szedł też wózek z kaflami. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
+Engilke stracił tu sąd. Stąd szedł też wózek z kaflami. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
 ### Słupia (Steinborn)
 
-Zanim Martin Müller przyszedł do Bukowa, uczył tu cztery lata. [28](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
+Zanim Martin Müller przyszedł do Bukowa, uczył tu cztery lata. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Bukowie z mapy
 
@@ -524,45 +526,45 @@ Mapa z 1936 roku. Zaczynamy na szosie z Mosin, mijamy stację i idziemy wzd�
 
 ### Szosa z Mosin (Chaussee nach Mossin)
 
-3519 metrów do stacji, po pięć marek dopłaty za metr. [53](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
+3519 metrów do stacji, po pięć marek dopłaty za metr. [54](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
 
 ### Stacja (Bahnhof Buchholz)
 
-Pociągi stają tu od 15 maja 1877 roku. [43](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) Był tu też telegraf. [48](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426)
+Pociągi stają tu od 15 maja 1877 roku. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) Był tu też telegraf. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426)
 
 ### Majątek przy torach (Gut)
 
-Najpewniej w tym miejscu był potem PGR z karuzelą. Gazeta pisała, że leży „tuż przy torach”. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
+Najpewniej w tym miejscu był potem PGR z karuzelą. Gazeta pisała, że leży „tuż przy torach”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
 ### Dom celny (Zollhaus)
 
-Na mapie skrót „Zollhs.”. Do granicy były stąd około dwa kilometry. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Na mapie skrót „Zollhs.”. Do granicy były stąd około dwa kilometry. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Wzniesienie (Höhe 170,8)
 
-170,8 metra nad poziomem morza. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+170,8 metra nad poziomem morza. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Kościół (Kirche)
 
-Zbudowany z belek i cegły w 1842 albo 1860 roku. [19](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [16](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Rozebrany w 1949 roku. [16](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Dzisiejszy jest z lat osiemdziesiątych XX wieku. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+Zbudowany z belek i cegły w 1842 albo 1860 roku. [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Rozebrany w 1949 roku. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Dzisiejszy jest z lat osiemdziesiątych XX wieku. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 ### Cmentarz (Friedhof)
 
-Na mapie krzyż wśród drzew, przy drodze do Wierzchowa. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Na mapie krzyż wśród drzew, przy drodze do Wierzchowa. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Staw (Teich)
 
-Na północnym końcu wsi. Goswin łowił gdzie indziej, bliżej Dębnicy. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Na północnym końcu wsi. Goswin łowił gdzie indziej, bliżej Dębnicy. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## Buchholz im Kreis Schlochau
 
 Bukowo, bis 1945 Buchholz, erhielt am 21. April 1352 seine Handfeste. Der Komtur Ludolf Hake löste damit das Versprechen seines verstorbenen Vorgängers Günther Snöze ein. Der Schulze hieß Goswin, das Dorf hatte 74 Hufen. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1381 ließ Konrad von Wallenrode nachmessen und überließ den Bauern fünf überzählige Hufen. Für sie und für sechs Hufen vom Vorwerk zahlten sie sieben Mark im Jahr. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1664 waren von achtzehn Bauern nur drei übrig. [11](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Am 8. Januar 1679 übernachtete der Große Kurfürst im Dorf. [12](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25) 1814 fand hier ein Lehrerkursus für 18 evangelische und katholische Lehrer statt. [29](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) Die Haltestelle wurde am 15. Mai 1877 eröffnet. [43](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) Am 2. Juli 1891 brannten sechs Wohnhäuser ab. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
+1664 waren von achtzehn Bauern nur drei übrig. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Am 8. Januar 1679 übernachtete der Große Kurfürst im Dorf. [13](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25) 1814 fand hier ein Lehrerkursus für 18 evangelische und katholische Lehrer statt. [30](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) Die Haltestelle wurde am 15. Mai 1877 eröffnet. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) Am 2. Juli 1891 brannten sechs Wohnhäuser ab. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
-Einwohner: 614 im Jahr 1871, 773 im Jahr 1885, 715 im Jahr 1895, 721 im Jahr 1910, 812 im Jahr 1925. [42](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [47](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [51](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [55](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [62](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/)
+Einwohner: 614 im Jahr 1871, 773 im Jahr 1885, 715 im Jahr 1895, 721 im Jahr 1910, 812 im Jahr 1925. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) [52](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/)
 
-Zur Familienforschung: Standesamt Firchau, evangelische Pfarrei Grunau, katholische Pfarrei Preußisch Friedland. [55](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Zur Gemeinde gehörten Adolfshof und Neumühl.
+Zur Familienforschung: Standesamt Firchau, evangelische Pfarrei Grunau, katholische Pfarrei Preußisch Friedland. [56](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Zur Gemeinde gehörten Adolfshof und Neumühl.
 
 ## Źródła i opracowania
 
@@ -586,238 +588,241 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 6. [Zeitschrift für Ostforschung, 1956](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) · DE  
    Komtur Günther Snöze (1332) założył wsie Paglau, Jenznick, Buchholz i Mossin. — Odczyt ze skanu · XII 2026
 
-7. [Zygmunt I nadaje sołectwo w Buchholz, Gdańsk 6 VII 1526 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+7. [Młyn Blumfeldt, 29 IX 1474 (Documenta Capitaneatus Slochoviensis, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   Nr 2, S. 2 (obraz 24). Bucholtz wśród wsi, które mają tam mleć. — Odczyt ze skanu · XII 2026
+
+8. [Zygmunt I nadaje sołectwo w Buchholz, Gdańsk 6 VII 1526 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    Nr 10, S. 13–14 (obrazy 35–36). Joannes Bucholcz dostaje sołectwo; 74 łany, karczmy, pleban, połów w Dębnicy. — Odczyt ze skanu · XII 2026
 
-8. [Rejestr poborowy powiatu człuchowskiego, 1570 (Źródła dziejowe XXIII)](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n236/mode/1up) · ŁAC  
+9. [Rejestr poborowy powiatu człuchowskiego, 1570 (Źródła dziejowe XXIII)](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n236/mode/1up) · ŁAC  
    S. 217–218 (n236–n237). „Buckoltz villa in qua templum”: 74 łany, 6 zagrodników, 4 rzemieślników, 2 karczmy. — Odczyt ze skanu · XII 2026
 
-9. [Nowy młyn Szymona Jeski, 23 VI 1600 i 3 IX 1601 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+10. [Nowy młyn Szymona Jeski, 23 VI 1600 i 3 IX 1601 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    Nr 43–44, S. 56–58 (obrazy 78–80). Czynsz dwóm panom, karmienie psów myśliwskich i wieprza; potwierdzenie Zygmunta III w Wilnie. — Odczyt ze skanu · XII 2026
 
-10. [Burchard Harbart, teolog w Lipsku (biogram)](https://www.digitale-sammlungen.de/de/view/bsb10351998?page=254) · DE  
+11. [Burchard Harbart, teolog w Lipsku (biogram)](https://www.digitale-sammlungen.de/de/view/bsb10351998?page=254) · DE  
    S. 238. Syn podskarbiego Martina, ur. 1546 „wie man gewöhnlich glaubt, auf dem königl. Gut Buchholz im Amte Schlochau”; Titius podaje Chojnice. — Odczyt ze skanu · XII 2026
 
-11. [Lustracja starostwa człuchowskiego, 1664 (Paczkowski, Opis królewszczyzn, 1938)](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+12. [Lustracja starostwa człuchowskiego, 1664 (Paczkowski, Opis królewszczyzn, 1938)](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 154 (obraz 172). „Gburow w tej wsi bywało 18, teraz tylko 3”; folwark; młyn Nowy. — Odczyt ze skanu · XII 2026
 
-12. [Itinerarium Wielkiego Elektora, noc 8 I 1679](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25) · DE  
+13. [Itinerarium Wielkiego Elektora, noc 8 I 1679](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25) · DE  
    S. 17. „Ein südwestlich von Schlochau gelegenes Dorf, in welchem der Kurfürst am 8. Jan. 1679 übernachtete”. — Odczyt ze skanu · XII 2026
 
-13. [Kontrakt Michela Bohninena na pustą zagrodę, 19 V 1714 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+14. [Kontrakt Michela Bohninena na pustą zagrodę, 19 V 1714 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
    Nr 166, S. 190–191 (obrazy 212–213). Dzierżawa na trzy lata; raz w roku podróż do Gdańska. — Odczyt ze skanu · XII 2026
 
-14. [Inwentarz starostwa człuchowskiego, 1748 (Kościński, Roczniki TNT 11, 1904)](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
+15. [Inwentarz starostwa człuchowskiego, 1748 (Kościński, Roczniki TNT 11, 1904)](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317) · PL  
    S. 207, 211, 223–224 (obrazy 217, 221, 233–234). Folwark za 1400 fl., młyn spalony przed dwudziestu kilku laty. — Odczyt ze skanu · XII 2026
 
-15. [Uwolnienie Jana i Ewy Prybów od szarwarków, Drezno 2 XII 1762 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
+16. [Uwolnienie Jana i Ewy Prybów od szarwarków, Drezno 2 XII 1762 (Documenta, 1935)](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · PL  
    Nr 184, S. 213 (obraz 235). „Skłoniwszy się do pokorney suppliki”, Anna X. Radziwiłłowa. — Odczyt ze skanu · XII 2026
 
-16. [Rys historyczny Bukowa (archiwum strony gminy Człuchów)](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) · PL  
+17. [Rys historyczny Bukowa (archiwum strony gminy Człuchów)](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) · PL  
    Zarys dziejów wsi, sołtysi Boninowie, podległość parafialna, szkoła. — Opracowanie wtórne · odczyt XII 2026
 
-17. [Bukowo (powiat człuchowski), Wikipedia](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) · PL  
+18. [Bukowo (powiat człuchowski), Wikipedia](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) · PL  
    Hasło oparte głównie na książce M. Frydy z 2002 r.: ludność, młyn, pożary, dzwon, PGR, kościół 1983–1986. — Opracowanie wtórne · odczyt XII 2026
 
-18. [Cmentarz ewangelicki w Bukowie (Po ewangelicku)](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) · PL  
+19. [Cmentarz ewangelicki w Bukowie (Po ewangelicku)](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) · PL  
    Kataster 1773, ludność 1818–1905, nauczyciel 1887, karta cmentarza z 1990 r. — Opracowanie wtórne · odczyt XII 2026
 
-19. [Buchholz (schlochau.de, za: Vollack/Lemke, Der Kreis Schlochau, 1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) · DE  
+20. [Buchholz (schlochau.de, za: Vollack/Lemke, Der Kreis Schlochau, 1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) · DE  
    Kościół katolicki z 1842 r. o konstrukcji szkieletowej, dzwon z 1594 r. w Dransfeld, 1661 ha, 690 mieszkańców, 153 gospodarstwa. — Opracowanie wtórne · odczyt XII 2026
 
-20. [Dransfeld, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Dransfeld) · DE  
+21. [Dransfeld, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Dransfeld) · DE  
    W kościele św. Marcina wisi od 1953 r. dzwon na wypożyczeniu z Schönfeld, powiat złotowski; o dzwonie z Buchholz nie ma mowy. — Opracowanie wtórne · odczyt XII 2026
 
-21. [Rys historyczny (bukowowies.pl, na podstawie książki M. Frydy)](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) · PL  
+22. [Rys historyczny (bukowowies.pl, na podstawie książki M. Frydy)](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) · PL  
    Napad z 1 XII 1435, lustracje 1565 i 1665 z nazwiskami, 1696, pożary, rzemieślnicy, OSP, kapela. — Opracowanie wtórne · odczyt XII 2026
 
-22. [Wyzwolenie Bukowa 1945 (bukowowies.pl)](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/) · PL  
+23. [Wyzwolenie Bukowa 1945 (bukowowies.pl)](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/) · PL  
    Relacja Alfreda Wolfa o dwóch wyjazdach w styczniu i lutym 1945 i opis walk 24 II. — Opracowanie wtórne · odczyt XII 2026
 
-23. [Legenda o studni w Bukowie (bukowowies.pl)](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/) · PL  
+24. [Legenda o studni w Bukowie (bukowowies.pl)](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/) · PL  
    LEGENDA, nie fakt: studnia z kamieni spalonych domów, wodę czerpie się z zamkniętymi oczami. — Opracowanie wtórne · odczyt XII 2026
 
-24. [Bukowo, spisy GUS 2011 i 2021 (citypopulation.de)](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) · PL  
+25. [Bukowo, spisy GUS 2011 i 2021 (citypopulation.de)](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) · PL  
    205 osób w 2011 r., 173 w 2021 r. (91 mężczyzn, 82 kobiety). — Opracowanie wtórne · odczyt XII 2026
 
-25. [J. F. Goldbeck, Topographie von Westpreußen, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168) · DE  
+26. [J. F. Goldbeck, Topographie von Westpreußen, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168) · DE  
    S. 20. „Königl. Dorf und Vorwerk nebst einer katholischen Filial-Kirche von Friedland”, 22 dymy; młyn Neu Mühle, 3 dymy. — Odczyt ze skanu · XII 2026
 
-26. [F. L. von Schroetter, mapa Prus, ark. XIV Schlochau, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+27. [F. L. von Schroetter, mapa Prus, ark. XIV Schlochau, 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    „Buchholtz” z kościołem, sąsiedzi: Mossin, Firchau, Platendienst. — Odczyt ze skanu · XII 2026
 
-27. [Mützell, Topographisch-statistisches Wörterbuch, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=209) · DE  
+28. [Mützell, Topographisch-statistisches Wörterbuch, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=209) · DE  
    Buchholz, wieś królewska, filia Pr. Friedland, 275 dusz. — Odczyt ze skanu · XII 2026
 
-28. [Szkoła w Buchholz za nauczyciela Martina Müllera, od 1805](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194) · DE  
+29. [Szkoła w Buchholz za nauczyciela Martina Müllera, od 1805](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194) · DE  
    S. 70, nr 33. 38 uczniów: 23 dziewczynki i 15 chłopców; 30 talarów, 16 szefli żyta, 24 fury drewna. — Odczyt ze skanu · XII 2026
 
-29. [Kurs dla nauczycieli w Buchholz, 1814](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) · DE  
+30. [Kurs dla nauczycieli w Buchholz, 1814](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23) · DE  
    S. 17. Szkoła Müllera, 18 nauczycieli ewangelickich i katolickich. — Odczyt ze skanu · XII 2026
 
-30. [Preußische Provinzial-Blätter 5, 1831](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705) · DE  
+31. [Preußische Provinzial-Blätter 5, 1831](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705) · DE  
    S. 559. „Die zu Buchholz, Kreis Schlochau, früher herrschende Nervenfieber-Epidemie hat jedoch aufgehört”. — Odczyt ze skanu · XII 2026
 
-31. [Amtsblatt Marienwerder 1837, zniesienie wspólnoty gruntów](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) · DE  
+32. [Amtsblatt Marienwerder 1837, zniesienie wspólnoty gruntów](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) · DE  
    S. 193, nr 7. Buchholz na liście separacji; prowadzi ją komisarz Köttlitz w Człuchowie. — Odczyt ze skanu · XII 2026
 
-32. [Amtsblatt Marienwerder 1836/37, odszkodowania ogniowe](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) · DE  
+33. [Amtsblatt Marienwerder 1836/37, odszkodowania ogniowe](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) · DE  
    Spis pożarów z 1835 roku. Franz Bonin z Buchholz: jeden dom i jedna stodoła, 250 talarów. — Odczyt ze skanu · XII 2026
 
-33. [Amtsblatt Marienwerder 1846, odszkodowania ogniowe](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58) · DE  
+34. [Amtsblatt Marienwerder 1846, odszkodowania ogniowe](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58) · DE  
    S. 22. Spis pożarów z 1845 roku. Johann Sieg z Buchholz: dom, stodoła i obora, 600 talarów. — Odczyt ze skanu · XII 2026
 
-34. [Sprzedaż Freigutu Buchholz, 18 VII 1841](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) · DE  
+35. [Sprzedaż Freigutu Buchholz, 18 VII 1841](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) · DE  
    S. 199, nr 741. Keilpflug sprzedaje 600 mórg „ze względów rodzinnych”; nowe budynki, torf, rybołówstwo, głos na sejmiku powiatowym. — Odczyt ze skanu · XII 2026
 
-35. [Sprzedaż majątku w Buchholz, ponowne ogłoszenie, 24 II 1842](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179) · DE  
+36. [Sprzedaż majątku w Buchholz, ponowne ogłoszenie, 24 II 1842](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179) · DE  
    Nr 293. 600 mórg, trzy czwarte gleby pszennej i jęczmiennej, dwór o 6 pokojach; podpis: Keilpflug. — Odczyt ze skanu · XII 2026
 
-36. [List gończy za Augustem Müllerem, 7 IX 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557) · DE  
+37. [List gończy za Augustem Müllerem, 7 IX 1843](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557) · DE  
    Były nauczyciel, ostatnio parobek od koni; rysopis, spis ubrania i opis kradzieży obejrzane na skanie. — Odczyt ze skanu · XII 2026
 
-37. [Dekret parafialny, 3 VII 1847 (Amtsblatt Marienwerder)](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=522) · DE  
+38. [Dekret parafialny, 3 VII 1847 (Amtsblatt Marienwerder)](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=522) · DE  
    S. 160. Ewangelicy z Buchholz i Neumühl przypisani do Grunau; mesne nadal dla kościoła katolickiego. — Odczyt ze skanu · XII 2026
 
-38. [J. M. Sieg szuka zarządcy gorzelni Antona Schulza, 14 XI 1868](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676) · DE  
+39. [J. M. Sieg szuka zarządcy gorzelni Antona Schulza, 14 XI 1868](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676) · DE  
    Nr 7628. Właściciel dóbr z Buchholz prosi o adres, bo Schulz ma udział w spadku; prosi też policję. — Odczyt ze skanu · XII 2026
 
-39. [Jacobson, Topographisch-statistisches Handbuch Rb. Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
+40. [Jacobson, Topographisch-statistisches Handbuch Rb. Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
    S. 128–129 (n209–n210), nr 36. 6468,33 morgi, 147 budynków, 53 domy, 524 osoby: 279 ewang., 235 kat. — Odczyt ze skanu · XII 2026
 
-40. [Sprzedaż karczmy w Buchholz, 30 XI 1869 (dodatek do Amtsblatt Marienwerder nr 51)](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up) · DE  
+41. [Sprzedaż karczmy w Buchholz, 30 XI 1869 (dodatek do Amtsblatt Marienwerder nr 51)](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up) · DE  
    S. 1082, nr 142. Fuhrmann, emerytowany sekretarz sądu z Człuchowa, sprzedaje karczmę „ganz in der Nähe des projectirten Anhaltepunkts”. — Odczyt ze skanu · XII 2026
 
-41. [Thorner Zeitung, 8 I 1870 (korespondencja z Złotowa, 5 I)](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up) · DE  
+42. [Thorner Zeitung, 8 I 1870 (korespondencja z Złotowa, 5 I)](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up) · DE  
    Siedemnastoletnia córka właściciela dóbr w Buchholz zmarła od czadu po wieczorze z przyjaciółkami. — Odczyt ze skanu · XII 2026
 
-42. [Gemeinden und Gutsbezirke, spis 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+43. [Gemeinden und Gutsbezirke, spis 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 15 (obrazy 498–499). 614 osób (575 w 1867), 60 domów, 110 gospodarstw. — Odczyt ze skanu · XII 2026
 
-43. [Central-Blatt für das Deutsche Reich, 1877: przystanek Buchholz](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) · DE  
+44. [Central-Blatt für das Deutsche Reich, 1877: przystanek Buchholz](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300) · DE  
    S. 276. Otwarcie 15 V 1877, ruch osobowy i ograniczony towarowy. — Odczyt ze skanu · XII 2026
 
-44. [Handbuch pocztowy, 1878: Buchholz i. Westpr.](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914) · DE  
+45. [Handbuch pocztowy, 1878: Buchholz i. Westpr.](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914) · DE  
    Przystanek 17,9 km od Chojnic, 16 mieszkańców: kolejarze z rodzinami; agencja pocztowa. — Odczyt ze skanu · XII 2026
 
-45. [Okręg stanu cywilnego nr 14 Firchau, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+46. [Okręg stanu cywilnego nr 14 Firchau, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
    Gminy Firchau i Buchholz; urzędnikiem właściciel dóbr Klettner z Buchholz, zastępcą Winkler z Firchau. — Odczyt ze skanu · XII 2026
 
-46. [Spis szkół i nauczycieli prowincji Prusy Zachodnie, ok. 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) · DE  
+47. [Spis szkół i nauczycieli prowincji Prusy Zachodnie, ok. 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) · DE  
    S. 123, nr 6 i 7. Dwie szkoły: ewangelicka (Friedrich Girod, 73 uczniów) i katolicka (Joseph Klopitzki, 88 uczniów). — Odczyt ze skanu · XII 2026
 
-47. [Gemeindelexikon Westpreußen, spis 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
+48. [Gemeindelexikon Westpreußen, spis 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) · DE  
    S. 158–159, nr 13. 773 osoby, 69 domów, 128 gospodarstw, 1652 ha. — Odczyt ze skanu · XII 2026
 
-48. [Telegraf w Buchholz (Wstpr.), 8 VIII 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426) · DE  
+49. [Telegraf w Buchholz (Wstpr.), 8 VIII 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426) · DE  
    S. 250–251 (obrazy 426–427). „eine mit der Postagentur daselbst vereinigte Telegraphenbetriebsstelle eröffnet”. — Odczyt ze skanu · XII 2026
 
-49. [Danziger Zeitung, 15 V 1887: „Mein Dank!”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up) · DE  
+50. [Danziger Zeitung, 15 V 1887: „Mein Dank!”](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up) · DE  
    Gospodarz J. Hoppe dziękuje za pigułki; podpis poświadcza przewodniczący gminy Abraham, 6 XI 1886. — Odczyt ze skanu · XII 2026
 
-50. [Altpreußische Zeitung nr 155, 7 VII 1891: pożar w Buchholz](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up) · DE  
+51. [Altpreußische Zeitung nr 155, 7 VII 1891: pożar w Buchholz](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up) · DE  
    „Gestern Nachmittags 2½ Uhr erscholl plötzlich die Feuerglocke”. Sześć domów i budynki gospodarcze spłonęły 2 VII 1891. — Odczyt ze skanu · XII 2026
 
-51. [Gemeindelexikon Westpreußen, spis 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+52. [Gemeindelexikon Westpreußen, spis 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
    S. 156–157, nr 13. 715 osób; Adolfshof 51, Bahnhof Buchholz 21, Neumühl 23. — Odczyt ze skanu · XII 2026
 
-52. [Der Gesellige, VII 1899: grad](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up) · DE  
+53. [Der Gesellige, VII 1899: grad](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up) · DE  
    Platendienst, Mossin i Buchholz; grad wielkości gołębich jaj. — Odczyt ze skanu · XII 2026
 
-53. [Sejmik prowincji Prusy Zachodnie, grudzień 1885: premie na budowę szos](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126) · DE  
+54. [Sejmik prowincji Prusy Zachodnie, grudzień 1885: premie na budowę szos](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126) · DE  
    3519 m drogi z Mossin do dworca Buchholz, „Chaussee minderer Ordnung”, po 5 marek za metr dla powiatu człuchowskiego. — Odczyt ze skanu · XII 2026
 
-54. [Gemeindelexikon Westpreußen, spis 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
+55. [Gemeindelexikon Westpreußen, spis 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) · DE  
    S. 110–111, nr 13. 709 osób, 67 domów; w tym 5 osób z polskim językiem ojczystym. — Odczyt ze skanu · XII 2026
 
-55. [Gemeindelexikon, spis 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
+56. [Gemeindelexikon, spis 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) · DE  
    S. 52–53, nr 13. 721 osób, 72 domy; 705 niemieckojęzycznych, 16 dwujęzycznych. — Odczyt ze skanu · XII 2026
 
-56. [Książka telefoniczna, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) · DE  
+57. [Książka telefoniczna, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) · DE  
    S. 25. Centrala „Buchholz, Kreis Schlochau”: Adolphi, Ellers, Janke, Prill, Rehbein. — Odczyt ze skanu · XII 2026
 
-57. [Spis skazanych za naruszenie przepisów wojennych, 1917](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78) · DE  
+58. [Spis skazanych za naruszenie przepisów wojennych, 1917](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78) · DE  
    S. 62. Właściciel dóbr Emil Bohn z Buchholz: 1000 marek grzywny z wyroku izby karnej w Chojnicach „wegen Verfütterung von Brotgetreide”. — Odczyt ze skanu · XII 2026
 
-58. [Listy strat z I wojny światowej (indeks genealogiczny, CC0)](https://doi.org/10.5281/zenodo.18330751) · DE  
+59. [Listy strat z I wojny światowej (indeks genealogiczny, CC0)](https://doi.org/10.5281/zenodo.18330751) · DE  
    108 wpisów z Buchholz, Adolfshof i Neumühl; 25 z adnotacją „tot”. Indeks, nie skan. — Opracowanie wtórne · odczyt XII 2026
 
-59. [Kreiskalender Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) · DE  
+60. [Kreiskalender Schlochau 1928](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) · DE  
    Obraz 165: 812 osób, przewodniczący Otto Janke. Obraz 169: Karl Janke urzędnikiem stanu cywilnego. — Odczyt ze skanu · XII 2026
 
-60. [Kreiskalender Schlochau 1931](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/) · DE  
+61. [Kreiskalender Schlochau 1931](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/) · DE  
    Obraz 170: 812 osób, Otto Janke. Obraz 168: Hauptlehrer Ernst Weckwerth. — Odczyt ze skanu · XII 2026
 
-61. [Spis szkół, rejencja pilska, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) · DE  
+62. [Spis szkół, rejencja pilska, 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up) · DE  
    S. 71, nr 57. Buchholz: szkoła symultanna, 3 klasy, 109 dzieci (45 chłopców, 64 dziewczynki), 66 ewang., 43 kat., 3 nauczycieli. — Odczyt ze skanu · XII 2026
 
-62. [Gmina Buchholz, spis 1925 (kreis-schlochau.de)](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) · DE  
+63. [Gmina Buchholz, spis 1925 (kreis-schlochau.de)](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) · DE  
    812 osób (384 m., 428 k.), 80 domów, 169 gospodarstw; Adolfshof, Bahnhof Buchholz, Neumühl. — Opracowanie wtórne · odczyt XII 2026
 
-63. [Mapa 1:25 000, ark. 2470 (1074) Grunau, 1936](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) · MAPA  
+64. [Mapa 1:25 000, ark. 2470 (1074) Grunau, 1936](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) · MAPA  
    Buchholz przy górnej krawędzi arkusza; Zollhs. (dom celny) przy torach, Bf. Buchholz, Adolfshof, Neumühl, Kamionka jako granica. — Odczyt ze skanu · XII 2026
 
-64. [I. Chudałow, wspomnienia, rozdz. 4](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+65. [I. Chudałow, wspomnienia, rozdz. 4](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
    S. 213–214. Linia frontu 20 II 1945 Firchau–Buchholz; 24 II szturm po godzinnym ogniu, w mokrym śniegu. — Sprawdzono ze źródłem · XII 2026
 
-65. [Głos Słupski / Głos Koszaliński nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+66. [Głos Słupski / Głos Koszaliński nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk: Bukowo zajęte 24 II 1945, 19. armia. — Tekst rozpoznany maszynowo · XII 2026
 
-66. [Skorowidz nazw niemiecko-polski, 1920](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+67. [Skorowidz nazw niemiecko-polski, 1920](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
    S. 20. „Bukolc*, Bukowo – Buchholz”. — Sprawdzono ze źródłem · XII 2026
 
-67. [Drozd, osadnictwo powiatu człuchowskiego](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+68. [Drozd, osadnictwo powiatu człuchowskiego](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 238. 14 IX 1947: 53 rodziny polskie i 4 ukraińskie. — Sprawdzono ze źródłem · XII 2026
 
-68. [Głos Koszaliński nr 8, I 1965: kaflarnia w Starym Gronowie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) · PL  
+69. [Głos Koszaliński nr 8, I 1965: kaflarnia w Starym Gronowie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) · PL  
    Mistrz z kafelkami w wózku dziecięcym na stację Bukowo, XII 1947. — Tekst rozpoznany maszynowo · XII 2026
 
-69. [Dziennik Urzędowy WRN Koszalin 1954: gromada Mosiny](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+70. [Dziennik Urzędowy WRN Koszalin 1954: gromada Mosiny](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
    S. 97, § 3 nr 13. Bukowo w gromadzie Mosiny. — Sprawdzono ze źródłem · XII 2026
 
-70. [Głos Słupski nr 177, 26 VII 1966, A. Krob: „Tajemnica Bukowa jest prosta”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196) · PL  
+71. [Głos Słupski nr 177, 26 VII 1966, A. Krob: „Tajemnica Bukowa jest prosta”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196) · PL  
    PGR Bukowo: topole przeciw iskrom, łaźnia w sobotę, dyrektor Franciszek Skajewski. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Głos Słupski nr 73, 25–27 III 1967: reportaż z PGR Bukowo](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383) · PL  
+72. [Głos Słupski nr 73, 25–27 III 1967: reportaż z PGR Bukowo](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383) · PL  
    Łaźnia z chlewni, klubokawiarnia, karuzela, biblioteka 175 tomów. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Głos Słupski nr 38, II 1969: „dyliżans”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662) · PL  
+73. [Głos Słupski nr 38, II 1969: „dyliżans”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662) · PL  
    Dzieci z PGR Płonica jeżdżą do szkoły w Bukowie krytym wozem. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [Głos Słupski nr 229, 17 VIII 1971: brygada ZMW](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105) · PL  
+74. [Głos Słupski nr 229, 17 VIII 1971: brygada ZMW](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105) · PL  
    Młodzież ustawia owies w kopki u 75-letniego Michała Zubki. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Głos Słupski nr 238, 27 VIII 1970: szkoła w Bukowie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577) · PL  
+75. [Głos Słupski nr 238, 27 VIII 1970: szkoła w Bukowie](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577) · PL  
    Malowanie przy cieknącym dachu: „Z próżnego i Salomon…”. — Tekst rozpoznany maszynowo · XII 2026
 
-75. [Dziennik Bałtycki, 17 V 2002: książka o Bukowie i Mosinach](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383) · PL  
+76. [Dziennik Bałtycki, 17 V 2002: książka o Bukowie i Mosinach](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383) · PL  
    M. Fryda, „Bukowo i Mosiny wczoraj i dziś 1352–2002”; orkiestra Olszaków. — Tekst rozpoznany maszynowo · XII 2026
 
-76. [Dziennik Bałtycki, 28 VI 2002: 650 lat Bukowa](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402) · PL  
+77. [Dziennik Bałtycki, 28 VI 2002: 650 lat Bukowa](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402) · PL  
    Bieg na 2000 m z blisko setką zawodników, karate, pokaz ognia. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [Dziennik Człuchowski, 13 XII 2002: „Pół miliona w ciągniku”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447) · PL  
+78. [Dziennik Człuchowski, 13 XII 2002: „Pół miliona w ciągniku”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447) · PL  
    Pościg za skradzionym ciągnikiem z pługiem: ślady na śniegu, pomoc słuchaczy radia. — Tekst rozpoznany maszynowo · XII 2026
 
-78. [Dziennik Bałtycki, IV 2010: pompa ciepła w szkole](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
+79. [Dziennik Bałtycki, IV 2010: pompa ciepła w szkole](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
    Dziewięć odwiertów po 116 m, 384 000 zł. — Tekst rozpoznany maszynowo · XII 2026
 
-79. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 124](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+80. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 124](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 137: komtur Konrad von Wallenrode zostawia chłopom z Barkowa nadwyżkę ziemi, 7 I 1379. — Odczyt ze skanu · XII 2026
 
-80. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 135](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+81. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 135](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 145: komtur Konrad von Wallenrode zostawia Chrząstowu 14 łanów nadwyżki, 6 I 1382. — Odczyt ze skanu · XII 2026
 
-81. [Konrad von Wallenrode, Wikipedia](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) · PL  
+82. [Konrad von Wallenrode, Wikipedia](https://pl.wikipedia.org/wiki/Konrad_von_Wallenrode) · PL  
    Komtur człuchowski od 1377 roku, wielki mistrz w latach 1391–1393. — Opracowanie wtórne · odczyt XII 2026
 
-82. [Dworzec w Bukowie Człuchowskim, zdjęcie z lipca 2009 roku](https://commons.wikimedia.org/wiki/File:Bukowo_Cz%C5%82uchowkie_pkp.JPG) · PL  
+83. [Dworzec w Bukowie Człuchowskim, zdjęcie z lipca 2009 roku](https://commons.wikimedia.org/wiki/File:Bukowo_Cz%C5%82uchowkie_pkp.JPG) · PL  
    Autor: Marcinekk2, licencja CC BY-SA 4.0, Wikimedia Commons. — Sprawdzono ze źródłem · XII 2026
 
-83. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+84. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Buchholz: 1925: 812, 1933: 750, 1939: 690. — Sprawdzono ze źródłem · XII 2026
 
-84. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+85. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
