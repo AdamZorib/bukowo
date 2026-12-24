@@ -402,7 +402,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 709 | 67 domów. 393 ewangelików, 310 katolików, 6 Żydów. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 721 | 72 domy. [55](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) |
 | 1925 | 812 | 80 domów. 429 ewangelików, 382 katolików. [62](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) |
-| 1939 | 690 | 153 gospodarstwa domowe. Rok jest naszym wnioskiem. [19](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) |
+| 1933 | 750 | Spis powszechny. Cała gmina. [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 690 | 153 gospodarstwa domowe. [19](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [83](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2002 | 210 | Sama wieś, bez osady przy stacji. [17](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) |
 | 2011 | 205 | Sama wieś. [24](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
 | 2021 | 173 | Sama wieś. [24](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
@@ -465,7 +466,7 @@ Buchholz to jedna z najczęstszych niemieckich nazw wsi. Szukaj zawsze zestawu 
 
 Urząd stanu cywilnego był w Wierzchowie, po niemiecku Firchau. Ewangelicy należeli do parafii w Starym Gronowie, katolicy do Debrzna. [55](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3_90251/page/n61/mode/1up) Ewangelików z Bukowa i Nowego Młyna przypisano do Gronowa dekretem z 1847 roku. [37](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=522)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [83](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [84](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -515,7 +516,7 @@ Engilke stracił tu sąd. Stąd szedł też wózek z kaflami. [2](https://polon
 
 Zanim Martin Müller przyszedł do Bukowa, uczył tu cztery lata. [28](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Rychnowy](https://adamzorib.github.io/rychnowy/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Bukowie z mapy
 
@@ -813,7 +814,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 82. [Dworzec w Bukowie Człuchowskim, zdjęcie z lipca 2009 roku](https://commons.wikimedia.org/wiki/File:Bukowo_Cz%C5%82uchowkie_pkp.JPG) · PL  
    Autor: Marcinekk2, licencja CC BY-SA 4.0, Wikimedia Commons. — Sprawdzono ze źródłem · XII 2026
 
-83. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+83. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Buchholz: 1925: 812, 1933: 750, 1939: 690. — Sprawdzono ze źródłem · XII 2026
+
+84. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
