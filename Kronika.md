@@ -16,7 +16,7 @@ Snöze był komturem od 1332 roku. Historyk zalicza Bukowo do czterech wsi, kt�
 
 Początek najstarszego dokumentu wsi. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Siedem z nich, bez czynszu, należało do sołtysa, cztery do plebana. Z pozostałych chłopi oddawali na świętego Marcina żyto, jęczmień i owies, a do tego dwie kury z łana. Przez trzy dni pracowali też przy sianie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Siedem z nich, bez czynszu, należało do sołtysa, cztery do plebana. Z pozostałych chłopi oddawali na świętego Marcina żyto, jęczmień i owies, a do tego dwie kury z łanu. Przez trzy dni pracowali też przy sianie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Świeży kopiec
 
@@ -60,7 +60,7 @@ Harbart uczył się w Chojnicach, Gdańsku i Królewcu. Potem został w Lipsk
 
 ### Młyn na dwóch brzegach
 
-W 1474 roku Bukowo i pięć innych wsi miało obowiązek mleć zboże w Blumfelde. Młynarz Hans Schofus płacił rocznie półtora łaszta mąki. Połowę brał zamek, połowę dziedzice Blumfelde. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W 1474 roku Bukowo i pięć innych wsi miało obowiązek mleć zboże w Blumfelde. To najpewniej dzisiejsze Niwy. Młynarz Hans Schofus płacił rocznie półtora łaszta mąki. Połowę brał zamek, połowę dziedzice Blumfelde. [7](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 23 czerwca 1600 roku [starosta](https://adamzorib.github.io/czarne/slownik.html#starosta) Bartłomiej Tylicki pozwolił pracowitemu Szymonowi Jesce zbudować nowy młyn. Ale rzeka miała dwa brzegi i dwóch panów. Jeden brzeg był królewski, drugi szlachecki. Młynarz płacił więc jednemu i drugiemu. Łaszt żyta albo mąki szedł do zamku, drugi łaszt do dziedziców Blumfeldtu. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -84,7 +84,7 @@ Wieś „Bucholt” w spisie dóbr królewskich. Druk z 1938 roku. [12](https
 
 ### Zagroda po Jeskem
 
-Trwała długa wojna i zamek nie miał za co obsadzić pustych gospodarstw. Zagroda Michela Jeskego stała pusta od wielu lat. 19 maja 1714 roku wziął ją na trzy lata Michel Bohnin. Płacił dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) rocznie, podatki i mesne dla księdza. Raz w roku musiał też pojechać dla zamku do Gdańska. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Trwała długa wojna i zamek nie miał za co obsadzić pustych gospodarstw. Zagroda Michela Jeskego stała pusta od wielu lat. 19 maja 1714 roku wziął ją na trzy lata Michel Bohnin. Płacił dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) rocznie, podatki i meszne, czyli daninę dla księdza. Raz w roku musiał też pojechać dla zamku do Gdańska. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Zagroda po Michelu Jeskem](assets/dzierzawa1714.webp)
 
@@ -102,7 +102,7 @@ Anna Radziwiłłowa uwalnia Jana i Ewę Prybów od szarwarków. Druk z 1935 r
 
 ### Nowy pan, nowy spis
 
-W 1772 roku wieś przeszła pod panowanie Prus. Spisano 226 mieszkańców. Większość była luteranami, katolickich gospodarzy było czterech. [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) Działał jeszcze królewski [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Zlikwidowano go w 1791 roku. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
+W 1772 roku wieś przeszła pod panowanie Prus. W spisie z lat 1772–1773 jest 226 mieszkańców. Większość była luteranami, katolickich gospodarzy było czterech. [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) Działał jeszcze królewski [folwark](https://adamzorib.github.io/czarne/slownik.html#folwark). Zlikwidowano go w 1791 roku. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
 
 W 1789 roku urzędowy opis podaje 22 domy z kominami, kościół katolicki i osobno Nowy Młyn z tartakiem. [26](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168)
 
@@ -122,7 +122,7 @@ Kurs w Bukowie w późniejszej książce o szkołach. [30](https://www.digita
 
 ### Nauczyciel, który uciekł
 
-29 lat później landrat w Chojnicach szukał człowieka o tym samym nazwisku. August Müller, 36 lat, urodzony w Bukowie, był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
+W 1843 roku landrat w Chojnicach szukał człowieka, który też nazywał się Müller. August Müller, 36 lat, urodzony w Bukowie, był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
 List gończy opisuje jego ubranie. Stary surdut, podarte płócienne spodnie, stara kamizelka, stare długie buty, stara czapka z daszkiem. I dwie nowe koszule. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
@@ -140,7 +140,7 @@ W listopadzie 1868 roku właściciel dóbr J. M. Sieg dał ogłoszenie do dzie
 
 ### Karczma z widokiem na kolej
 
-30 listopada 1869 roku emerytowany sekretarz sądu Fuhrmann sprzedawał w Bukowie karczmę. Napisał, że stoi „całkiem blisko planowanego przystanku” kolei, którą właśnie budowano. [41](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up) Na przystanek trzeba było poczekać jeszcze prawie osiem lat.
+30 listopada 1869 roku emerytowany sekretarz sądu Fuhrmann sprzedawał w Bukowie karczmę. Napisał, że stoi „całkiem blisko planowanego przystanku” kolei, którą właśnie budowano. [41](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up) Na przystanek trzeba było poczekać jeszcze ponad siedem lat.
 
 ### Ostatni wieczór
 
@@ -260,7 +260,7 @@ Budynek stacji Bukowo Człuchowskie w lipcu 2009 roku. Zdjęcie: Marcinekk2, C
 
 ### Najpierw węgiel, potem reszta
 
-Przy torach, tuż koło stacji, leżał PGR Bukowo Człuchowskie. W roku 1964/65 stracił 670 tysięcy złotych. W grudniu 1964 roku kierownictwo objął Franciszek Skajewski. „Dyrektor ledwie przyszedł, już się zaczął starać o węgiel dla nas”, mówili w oborze robotnicy. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
+Przy torach, tuż koło stacji, leżał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) Bukowo Człuchowskie. W roku 1964/65 stracił 670 tysięcy złotych. W grudniu 1964 roku kierownictwo objął Franciszek Skajewski. „Dyrektor ledwie przyszedł, już się zaczął starać o węgiel dla nas”, mówili w oborze robotnicy. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
 Ułożono drogę, wyremontowano mieszkania, posadzono topole, żeby chroniły domy przed iskrami z parowozów. Dyrektor nie miał rolniczego wykształcenia. „Pracownika można przekonać tylko w polu i na podwórzu”, tłumaczył. A w oborze powiedziano o nim: „Jak dyrektor zwróci się do pracownika po ludzku, to pracownik tak samo”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
@@ -268,7 +268,7 @@ Ułożono drogę, wyremontowano mieszkania, posadzono topole, żeby chroniły do
 
 W marcu 1967 roku był już zysk, 488 tysięcy złotych. I nagroda dla jednego z trzech najlepszych gospodarstw w województwie. Ludzie pytali, po ile wypadnie na kieszeń. „Człowieku, co ci do głowy przychodzi? Ani grosza. Kupimy sprzęt do gabinetów”, odpowiadał mechanik Stefan Guzik. Chodziło o gabinety lekarskie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
-Łaźnię urządzono w starym chlewie. W baraku były klub, salka teatralna i biblioteka ze 175 książkami. Dzieci miały jedno zmartwienie i pytały o nie Jana Górnowicza. Huśtawka i karuzela leżały w magazynie, żeby im śnieg nie zaszkodził. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
+Łaźnię urządzono w starym chlewie. W baraku były klub, salka teatralna i biblioteka ze 175 książkami. Dzieci miały jedno zmartwienie i pytały o nie Jana Górnowicza, opiekuna świetlicy. Huśtawka i karuzela leżały w magazynie, żeby im śnieg nie zaszkodził. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
 Nie wszystko szło dobrze. Zepsuty czerwony traktor „sterczał pod oborą jak wyrzut sumienia”, bo brakowało części. Guzik mieszkał tu od 1949 roku i liczył na palcach dyrektorów. Skajewski był siódmy. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
@@ -282,7 +282,7 @@ Szkoła miała wtedy nowy budynek, z grudnia 1966 roku. [18](https://pl.wikipe
 
 ### Owies pana Zubki
 
-W niedzielę 15 sierpnia 1971 roku młodzież z ZMW poszła w pole. Ustawiała snopki owsa u Michała Zubki, który miał 75 lat. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+W niedzielę 15 sierpnia 1971 roku młodzież ze Związku Młodzieży Wiejskiej poszła w pole. Ustawiała snopki owsa u Michała Zubki, który miał 75 lat. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
 ### Kościół, remiza, kapela
 
@@ -294,7 +294,7 @@ W czerwcu 2002 roku wieś obchodziła rocznicę dokumentu Goswina. Prawie stu 
 
 ### Pościg po śladach
 
-W grudniu tego samego roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. Był wart pół miliona złotych. Policjanci pojechali po śladach na śniegu, a radio podawało komunikaty. Słuchacze dzwonili i mówili, którędy jedzie. Blokada stanęła dopiero koło Zapcenia, w powiecie bytowskim. Traktorzysta skręcił w pole, przejechał jeszcze dwa albo trzy kilometry i uciekł pieszo. Ciągnik wrócił. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
+W grudniu 2002 roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. Był wart pół miliona złotych. Policjanci pojechali po śladach na śniegu, a radio podawało komunikaty. Słuchacze dzwonili i mówili, którędy jedzie. Blokada stanęła dopiero koło Zapcenia, w powiecie bytowskim. Traktorzysta skręcił w pole, przejechał jeszcze dwa albo trzy kilometry i uciekł pieszo. Ciągnik wrócił. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
 
 ### Wieś dziś
 
@@ -334,7 +334,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1814** — Kurs dla osiemnastu nauczycieli. [30](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
 
-**1831** — Wygasa epidemia „gorączki nerwowej”. [31](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705)
+**1831** — Wygasa epidemia „gorączki nerwowej”, czyli tyfusu. [31](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705)
 
 **18 VII 1841** — Keilpflug wystawia na sprzedaż wolny majątek. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381)
 
@@ -520,7 +520,7 @@ Engilke stracił tu sąd. Stąd szedł też wózek z kaflami. [2](https://polon
 
 Zanim Martin Müller przyszedł do Bukowa, uczył tu cztery lata. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Kołdowo](https://adamzorib.github.io/koldowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Bukowie z mapy
 
