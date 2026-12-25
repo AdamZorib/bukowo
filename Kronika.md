@@ -124,6 +124,12 @@ W 1814 roku do Müllera przyjechali uczyć się dorośli. Pod jego kierunkiem 
 
 Kurs w Bukowie w późniejszej książce o szkołach. [30](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Buchholz”, najpewniej szkoła wiejska w Bukowie. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Dziewięć lat wcześniej w tej samej szkole uczyli się na kursie nauczyciele z okolicy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Nauczyciel, który uciekł
 
 W 1843 roku landrat w Chojnicach szukał człowieka, który też nazywał się Müller. August Müller, 36 lat, urodzony w Bukowie, był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
@@ -347,6 +353,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1805** — Szkołę obejmuje Martin Müller. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
 **1814** — Kurs dla osiemnastu nauczycieli. [30](https://www.digitale-sammlungen.de/de/view/bsb11575753?page=23)
+
+**1823** — Szkoła w Bukowie zamawia kronikę wydaną w Królewcu. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **1831** — Wygasa epidemia „gorączki nerwowej”, czyli tyfusu. [31](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705)
 
@@ -883,6 +891,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [Program progimnazjum w Debrznie (Pr. Friedland), 1905](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12) · DE  
    S. 13: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1904/05. — Odczyt ze skanu · XII 2026
+
+100. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu Buchholz”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
