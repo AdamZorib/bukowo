@@ -188,6 +188,8 @@ Rok później przy torach mieszkało szesnaście osób, sami kolejarze z rodzin
 
 Około 1887 roku wieś miała dwie szkoły. W ewangelickiej Friedrich Girod uczył sam 73 dzieci. W katolickiej Joseph Klopitzki uczył sam 88. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
 
+W grudniu 1893 roku urząd połączył obie szkoły w jedną. Pierwszym nauczycielem miał być ewangelik, a drugim katolik. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_305_246403/page/n2)
+
 ### Podziękowanie z pieczęcią
 
 W maju 1887 roku czytelnicy „Danziger Zeitung” znaleźli ogłoszenie „Mein Dank!”, moje podziękowanie. Gospodarz J. Hoppe z Bukowa zachwalał szwajcarskie pigułki aptekarza Brandta. Pomogły mu na hemoroidy, o czym teraz mogło przeczytać całe Pomorze. Prawdziwość podziękowania potwierdził przewodniczący gminy Abraham, jak należy, z miejscem na pieczęć. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
@@ -264,9 +266,9 @@ Skrót „Zollhs.” oznacza dom celny. Granica z Polską biegła rzeką po pra
 
 W 1925 roku Bukowo miało 812 mieszkańców i 80 domów. W żadnym innym znanym nam spisie nie było ich więcej. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) Do 1930 roku wieś szybko się rozwijała. Działały tu mleczarnia, sklep, restauracja, rymarz, kowal, krawiec, kołodziej i dwaj szewcy. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Gminą kierował Otto Janke, ten od numeru 13 albo ktoś z jego rodziny. [60](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [61](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/)
 
-### Jedna szkoła zamiast dwóch
+### Trzech nauczycieli
 
-W 1927 roku szkoła była już wspólna. Uczyło się w niej 109 dzieci, 66 ewangelickich i 43 katolickich. Nauczycieli było trzech, jeden ewangelik i dwaj katolicy. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+W 1927 roku do wspólnej szkoły chodziło 109 dzieci, 66 ewangelickich i 43 katolickich. Nauczycieli było trzech, jeden ewangelik i dwaj katolicy. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
 ![Jedna szkoła dla wszystkich](assets/szkola1927.webp)
 
@@ -346,7 +348,7 @@ W grudniu 2002 roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. By
 
 ### Wieś dziś
 
-W 2010 roku szkoła dostała ogrzewanie z wnętrza ziemi. Wywiercono dziewięć otworów, każdy na 116 metrów. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) W 2021 roku w samym Bukowie mieszkało 173 ludzi. Osadę przy stacji liczy się osobno. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+W 2010 roku szkoła dostała ogrzewanie z wnętrza ziemi. Wywiercono dziewięć otworów, każdy na 116 metrów. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) W 2021 roku w samym Bukowie mieszkały 173 osoby. Osadę przy stacji liczy się osobno. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 Jest tu też legenda o studni. Po wielkim pożarze miano ją obłożyć kamieniami ze spalonych domów. Wodę trzeba było czerpać z zamkniętymi oczami. To legenda, nie fakt, ale jej początek, pożar z 1837 roku, znają też opracowania. [24](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/)
 
@@ -413,6 +415,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2 VII 1891** — Płonie sześć domów. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
 **31 VII 1892** — Płonie chata ubogich i kowala. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1)
+
+**XII 1893** — Dwie szkoły łączą się w jedną. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_305_246403/page/n2)
 
 **VII 1899** — Grad niszczy prawie dojrzałe zboże. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
@@ -947,6 +951,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [„Amtsblatt” rejencji w Kwidzynie, rocznik 35, 1845, ogłoszenie z 21 czerwca](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433) · DE  
    Pochwała dla fabrykanta sikawek Zellera z Człuchowa za pożary w Ględowie i Bukowie w maju 1845 roku. — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 305, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_305_246403/page/n2) · DE  
+   Wiadomość z powiatu człuchowskiego z 28 grudnia: wspólna szkoła w Bukowie — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
