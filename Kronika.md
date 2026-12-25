@@ -6,6 +6,10 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Bukowo leży na południe od [Człuchowa](https://adamzorib.github.io/czluchow/). Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
+### Osiemnaście śladów
+
+Dokumenty zaczynają się w XIV wieku, ale ludzie byli tu wcześniej. W Bukowie zapisano osiemnaście śladów dawnych osad. Osiem jest z wczesnego średniowiecza, a co najmniej pięć jeszcze sprzed naszej ery. [88](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ### Komtur dotrzymuje słowa za kogoś innego
 
 21 kwietnia 1352 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake wystawił w Człuchowie dokument dla sołtysa Goswina. Napisał, że spełnia obietnicę swojego poprzednika, Günthera Snöze. Tamten już nie żył. „Niech jego dusza spoczywa w pokoju”, dodał po łacinie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -302,6 +306,8 @@ W 2010 roku szkoła dostała ogrzewanie z wnętrza ziemi. Wywiercono dziewię
 
 Jest tu też legenda o studni. Po wielkim pożarze miano ją obłożyć kamieniami ze spalonych domów. Wodę trzeba było czerpać z zamkniętymi oczami. To legenda, nie fakt, ale jej początek, pożar z 1837 roku, znają też opracowania. [24](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/)
 
+Po folwarku zostały domy, chlewy i budynki z lat 1900–1930. Są w wykazie zabytków gminy razem z dworskim parkiem i cmentarzem. [88](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ## Kalendarium
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
@@ -411,6 +417,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 2002 | 210 | Sama wieś, bez osady przy stacji. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) |
 | 2011 | 205 | Sama wieś. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
 | 2021 | 173 | Sama wieś. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) |
+| 2025 | 179 | Zameldowani na stałe, dane gminy. [89](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -832,6 +839,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Powojenny wykaz oddziałów roboczych Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/Kommandos1%20STALAG%20IIB%20Caen.jpg) · EN  
    „Buchholz, form. Krs. Schlochau”. Numer oddziału nieczytelny (1317 albo 1517). Wykaz miewa pomyłki w nazwach miejsc. — Odczyt ze skanu · XII 2026
+
+88. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+89. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
