@@ -240,7 +240,7 @@ Drugi rozkaz przyszedł nagle. W dwadzieścia minut siedzieli na wozach. Nastę
 
 ### 24 lutego 1945 roku
 
-20 lutego radziecka dywizja stanęła na linii Wierzchowo–Bukowo–Debrzno. Czwartego dnia, po prawie godzinie ostrzału, ruszył szturm. Generał Chariton Chudałow zapamiętał, że domy były tu murowane, o grubych ścianach, i przygotowane do obrony. Kazał więc podciągnąć ciężkie haubice. W czasie walki zaczął padać gęsty mokry śnieg. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemcy okopali się wzdłuż torów. Według artykułu na stronie wsi zginęło tu około 28 żołnierzy radzieckich, a rannych Niemców dobijano. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
+20 lutego radziecka dywizja stanęła na linii Wierzchowo–Bukowo–[Debrzno](https://adamzorib.github.io/debrzno/). Czwartego dnia, po prawie godzinie ostrzału, ruszył szturm. Generał Chariton Chudałow zapamiętał, że domy były tu murowane, o grubych ścianach, i przygotowane do obrony. Kazał więc podciągnąć ciężkie haubice. W czasie walki zaczął padać gęsty mokry śnieg. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemcy okopali się wzdłuż torów. Według artykułu na stronie wsi zginęło tu około 28 żołnierzy radzieckich, a rannych Niemców dobijano. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
 Wieś zajęto 24 lutego. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wsi byli jeszcze francuscy jeńcy, robotnice przymusowe i nieliczni mieszkańcy. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/) Niektóre opracowania podają 26 lutego, ale relacja dowódcy i polskie kalendarium są zgodne co do daty wcześniejszej.
 
