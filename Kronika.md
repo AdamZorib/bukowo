@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Obietnica zmarłego i pięć łanów więcej
 
-Bukowo leży na południe od Człuchowa. Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+Bukowo leży na południe od [Człuchowa](https://adamzorib.github.io/czluchow/). Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 ### Komtur dotrzymuje słowa za kogoś innego
 
@@ -520,7 +520,7 @@ Engilke stracił tu sąd. Stąd szedł też wózek z kaflami. [2](https://polon
 
 Zanim Martin Müller przyszedł do Bukowa, uczył tu cztery lata. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Bukowie z mapy
 
