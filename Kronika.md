@@ -248,6 +248,8 @@ Drugi rozkaz przyszedł nagle. W dwadzieścia minut siedzieli na wozach. Nastę
 
 Wieś zajęto 24 lutego. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wsi byli jeszcze francuscy jeńcy, robotnice przymusowe i nieliczni mieszkańcy. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/) Niektóre opracowania podają 26 lutego, ale relacja dowódcy i polskie kalendarium są zgodne co do daty wcześniejszej.
 
+Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej dwaj ludzie z Buchholz, najpewniej z naszej wsi. Na początku 1945 roku robotnik Karl Klawitter miał 46 lat, a rolnik Kurt Rahmel 49. Klawitter zaginął w 1945 roku w Człuchowie albo w pobliżu. Obaj służyli w Volkssturmie, czyli w oddziałach z cywilów, które powołano pod koniec wojny. [90](https://archive.org/details/vc-vermiss/page/n4)
+
 ## Od 1945 · Siódmy dyrektor i karuzela
 
 ### Pięćdziesiąt siedem rodzin
@@ -845,6 +847,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+90. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Karl Klawitter, ur. 18 XI 1898, i Kurt Rahmel, ur. 13 XI 1895, obaj z Buchholz. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
