@@ -196,6 +196,12 @@ W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem
 
 Wiadomość z Człuchowa w gazecie „Der Gesellige”. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
+### Kasjer w Hanowerze
+
+Carl Dobberstein z Bukowa zdał maturę w Chojnicach w 1867 roku i poszedł na pocztę. Dziewiętnaście lat później był kasjerem pocztowym w Hanowerze. Eduard Dobberstein zdał maturę w 1871 roku i pracował potem przy budowach. Gustav Janke zdał ją w 1876 roku, gdy miał osiemnaście lat. Umarł jeszcze jako student. [91](https://archive.org/details/kpbc.umk.pl.561_konitz_jahresbericht_1867_210212/page/n39) [92](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) [93](https://archive.org/details/kpbc.umk.pl.569_konitz_programm_1876_210145/page/n44) [94](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [95](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) [96](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
+
+Później było bliżej do szkoły w [Debrznie](https://adamzorib.github.io/debrzno/). Bruno i Richard Fenglerowie, urodzeni w Bukowie w 1878 i 1881 roku, obaj chcieli zostać kupcami. W 1905 roku progimnazjum skończyło dwóch Siegów stąd: Johannes i Hermann. [97](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661/page/n13) [98](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n10) [99](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12)
+
 ### Numer 13 u Otta Jankego
 
 W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna centrala. We wsi i na jej polach aparat mieli między innymi Adolphi, Paul Ellers i dwaj Jankowie, Karl i Otto. Otto miał numer 13. W Nowym Młynie dzwonił Rehbein. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
@@ -244,7 +250,7 @@ Drugi rozkaz przyszedł nagle. W dwadzieścia minut siedzieli na wozach. Nastę
 
 ### 24 lutego 1945 roku
 
-20 lutego radziecka dywizja stanęła na linii Wierzchowo–Bukowo–[Debrzno](https://adamzorib.github.io/debrzno/). Czwartego dnia, po prawie godzinie ostrzału, ruszył szturm. Generał Chariton Chudałow zapamiętał, że domy były tu murowane, o grubych ścianach, i przygotowane do obrony. Kazał więc podciągnąć ciężkie haubice. W czasie walki zaczął padać gęsty mokry śnieg. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemcy okopali się wzdłuż torów. Według artykułu na stronie wsi zginęło tu około 28 żołnierzy radzieckich, a rannych Niemców dobijano. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
+20 lutego radziecka dywizja stanęła na linii Wierzchowo–Bukowo–Debrzno. Czwartego dnia, po prawie godzinie ostrzału, ruszył szturm. Generał Chariton Chudałow zapamiętał, że domy były tu murowane, o grubych ścianach, i przygotowane do obrony. Kazał więc podciągnąć ciężkie haubice. W czasie walki zaczął padać gęsty mokry śnieg. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemcy okopali się wzdłuż torów. Według artykułu na stronie wsi zginęło tu około 28 żołnierzy radzieckich, a rannych Niemców dobijano. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
 Wieś zajęto 24 lutego. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) We wsi byli jeszcze francuscy jeńcy, robotnice przymusowe i nieliczni mieszkańcy. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/) Niektóre opracowania podają 26 lutego, ale relacja dowódcy i polskie kalendarium są zgodne co do daty wcześniejszej.
 
@@ -850,6 +856,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Karl Klawitter, ur. 18 XI 1898, i Kurt Rahmel, ur. 13 XI 1895, obaj z Buchholz. — Odczyt ze skanu · XII 2026
+
+91. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1867](https://archive.org/details/kpbc.umk.pl.561_konitz_jahresbericht_1867_210212/page/n39) · DE  
+   S. 36: maturzyści, 30 i 31 lipca 1867. — Odczyt ze skanu · XII 2026
+
+92. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1871](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) · DE  
+   S. 47: maturzyści, 30 marca i 10 lipca 1871. — Odczyt ze skanu · XII 2026
+
+93. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1876](https://archive.org/details/kpbc.umk.pl.569_konitz_programm_1876_210145/page/n44) · DE  
+   S. 45: maturzyści, marzec i 11 lipca 1876. — Odczyt ze skanu · XII 2026
+
+94. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) · DE  
+   S. 49: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+95. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) · DE  
+   S. 50: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+96. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1886](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45) · DE  
+   S. 51: spis dawnych maturzystów z zawodami, stan na 1886 rok. — Odczyt ze skanu · XII 2026
+
+97. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1900](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661/page/n13) · DE  
+   S. 14: maturzyści, 20 marca 1900. — Odczyt ze skanu · XII 2026
+
+98. [Program progimnazjum w Debrznie (Pr. Friedland), 1900](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n10) · DE  
+   S. 11: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1899/1900. — Odczyt ze skanu · XII 2026
+
+99. [Program progimnazjum w Debrznie (Pr. Friedland), 1905](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12) · DE  
+   S. 13: absolwenci ze świadectwem dojrzałości do obersekundy, rok szkolny 1904/05. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
