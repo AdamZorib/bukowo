@@ -22,7 +22,7 @@ Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). 
 
 Goswin mógł łowić ryby w stawie Dampnitz, ale tylko w wyznaczonej części. Żeby nikt się nie pomylił, usypano kopiec z ziemi. Dokument mówi wprost, że jest nowy. Środka nurtu nie wolno było zajmować ani zagradzać. Miał być wspólny dla wszystkich, którym komtur pozwolił tam łowić. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Staw należał do ludzi z Dampnitz, czyli z [Dębnicy](https://adamzorib.github.io/debnica/). Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty Płonicy, wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę [Mosin](https://adamzorib.github.io/mosiny/), aż do starej przegrody w wodzie. Tam połów się kończył i tam usypano kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Staw należał do ludzi z Dampnitz, czyli z [Dębnicy](https://adamzorib.github.io/debnica/). Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty [Płonicy](https://adamzorib.github.io/plonica/), wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę [Mosin](https://adamzorib.github.io/mosiny/), aż do starej przegrody w wodzie. Tam połów się kończył i tam usypano kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Człowiek, któremu przepadł sąd
 
@@ -520,7 +520,7 @@ Engilke stracił tu sąd. Stąd szedł też wózek z kaflami. [2](https://polon
 
 Zanim Martin Müller przyszedł do Bukowa, uczył tu cztery lata. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
 
-**Kroniki okolicy** [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [Człuchów](https://adamzorib.github.io/czluchow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Płonica](https://adamzorib.github.io/plonica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Ględowo](https://adamzorib.github.io/gledowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Bukowie z mapy
 
