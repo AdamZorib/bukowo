@@ -130,9 +130,21 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Siedemnaście lat i dwie koszule
+
+18 kwietnia 1841 roku z więzienia w Grudziądzu wyszedł Ludwig Rahmel. Miał siedemnaście lat, urodził się w [Przechlewie](https://adamzorib.github.io/przechlewo/), a przedtem mieszkał w Bukowie. Pracował jako chłopiec na służbie. Za kradzież z użyciem siły odsiedział rok. Miał iść do ojca, do Klonowa pod Tucholą. W sierpniu wciąż go tam nie było i landrat w Chojnicach poprosił urzędy, żeby go szukały. [103](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561)
+
+![Rysopis Ludwiga Rahmela](assets/u_list1841.webp)
+
+W pierwszym wierszu: urodzony w Prechlau, czyli w Przechlewie, wcześniej mieszkał w Buchholz, czyli w Bukowie. [103](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561)
+
+Urząd opisał go dokładnie: słabej budowy, jasne włosy, szare oczy, duża blizna na prawej ręce. Mówił po niemiecku i po polsku. Miał niebieski surdut, starą kurtkę, futrzaną czapkę, kolorową chustkę na szyję i dwie lniane koszule. [103](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561) Czy doszedł wtedy do ojca, nie wiemy.
+
+Sześć lat później ten sam urząd znów szukał człowieka o tym nazwisku. We wrześniu 1847 roku ogłosił, że George Ludwig Rahmel, który był pod dozorem policji, po cichu odszedł z Nowego Sumina. [104](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=730) Może to ten sam chłopak, już dorosły. Wieku ani rysopisu urząd nie podał.
+
 ### Nauczyciel, który uciekł
 
-W 1843 roku landrat w Chojnicach szukał człowieka, który też nazywał się Müller. August Müller, 36 lat, urodzony w Bukowie, był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
+W 1843 roku landrat w Chojnicach szukał Augusta Müllera. Miał on 36 lat, urodził się w Bukowie i był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
 List gończy opisuje jego ubranie. Stary surdut, podarte płócienne spodnie, stara kamizelka, stare długie buty, stara czapka z daszkiem. I dwie nowe koszule. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
@@ -140,7 +152,7 @@ August urodził się około 1807 roku, kiedy w Bukowie uczył Martin Müller. 
 
 ### Ogień i nowe pola
 
-Według opracowań w 1837 roku spłonęła duża część wsi razem z kościołem. Nowy zbudowano z belek i cegły. Jedno opracowanie podaje rok 1842, drugie 1860. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Zniszczony kościół rozebrano w 1949 roku. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [34](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58)
+Według opracowań w 1837 roku spłonęła duża część wsi razem z kościołem. Nowy zbudowano z belek i cegły. Jedno opracowanie podaje rok 1842, drugie 1860. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Zniszczony kościół rozebrano w 1949 roku. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [34](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58) Najpewniej był to pożar z 21 maja 1845 roku. Gasić pomagał Zeller z Człuchowa, który robił sikawki strażackie. Urząd publicznie go pochwalił, bo dobrze pokierował ludźmi tu i sześć dni wcześniej w [Ględowie](https://adamzorib.github.io/gledowo/#ospa). [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
 
 W tych samych latach dzielono wspólne grunty, żeby każdy miał swoje pole osobno. [32](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) W 1841 roku właściciel Keilpflug wystawił na sprzedaż wolny majątek: 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga), nowe budynki, dom z sześcioma pokojami i ogrody. Pół roku później wciąż szukał kupca. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) [36](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179)
 
@@ -194,6 +206,14 @@ Wiadomość o pożarze w gazecie z Elbląga. [51](https://archive.org/details
 
 Według opracowań po tym pożarze zaczęto budować z cegły. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
+### Chata ubogich i kowala
+
+31 lipca 1892 roku znów się paliło, trzynaście miesięcy po wielkim pożarze. Spłonęła wiejska chata, w której mieszkali miejscowi ubodzy i kowal. Od dawna nie padało i ogień mógł pójść dalej. Wieś ocaliło to, że prawie nie było wiatru. Zginęły dwie świnie i koza. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1) Gdzie potem zamieszkali ubodzy, gazeta nie napisała.
+
+![Pożar w Bukowie](assets/u_chata1892.webp)
+
+Wiadomość z 1 sierpnia 1892 roku. Na końcu mowa też o pryszczycy, chorobie zwierząt. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1)
+
 ### Grad w upale
 
 W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem. Zboże było prawie dojrzałe. Grad położył je całkowicie. Kule wielkości gołębich jaj leżały godzinami i nie topniały, chociaż po burzy dalej było gorąco. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
@@ -202,11 +222,21 @@ W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem
 
 Wiadomość z Człuchowa w gazecie „Der Gesellige”. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
+### Dwa strzały na torach
+
+W marcu 1900 roku dróżnik Jakobitz z Rosenberga znalazł pękniętą szynę. Było to na odcinku między Bukowem a Lipką, przy lesie miejskim [Debrzna](https://adamzorib.github.io/debrzno/). Szpara była szeroka, a pociąg miał zaraz nadjechać. Jakobitz wyszedł mu daleko naprzeciw i krzyczał. Maszynista go nie usłyszał. Wtedy dróżnik dwa razy strzelił na znak i pociąg stanął. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
+
+Wezwani robotnicy szybko naprawili to miejsce i pociąg powoli przejechał. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
+
+![Uwaga jednego człowieka](assets/u_szyna1900.webp)
+
+Wiadomość o dróżniku Jakobitzu i pękniętej szynie. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
+
 ### Kasjer w Hanowerze
 
 Carl Dobberstein z Bukowa zdał maturę w Chojnicach w 1867 roku i poszedł na pocztę. Dziewiętnaście lat później był kasjerem pocztowym w Hanowerze. Eduard Dobberstein zdał maturę w 1871 roku i pracował potem przy budowach. Gustav Janke zdał ją w 1876 roku, gdy miał osiemnaście lat. Umarł jeszcze jako student. [91](https://archive.org/details/kpbc.umk.pl.561_konitz_jahresbericht_1867_210212/page/n39) [92](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) [93](https://archive.org/details/kpbc.umk.pl.569_konitz_programm_1876_210145/page/n44) [94](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [95](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) [96](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
 
-Później było bliżej do szkoły w [Debrznie](https://adamzorib.github.io/debrzno/). Bruno i Richard Fenglerowie, urodzeni w Bukowie w 1878 i 1881 roku, obaj chcieli zostać kupcami. W 1905 roku progimnazjum skończyło dwóch Siegów stąd: Johannes i Hermann. [97](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661/page/n13) [98](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n10) [99](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12)
+Później było bliżej do szkoły w Debrznie. Bruno i Richard Fenglerowie, urodzeni w Bukowie w 1878 i 1881 roku, obaj chcieli zostać kupcami. W 1905 roku progimnazjum skończyło dwóch Siegów stąd: Johannes i Hermann. [97](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661/page/n13) [98](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n10) [99](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12)
 
 ### Numer 13 u Otta Jankego
 
@@ -358,9 +388,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1831** — Wygasa epidemia „gorączki nerwowej”, czyli tyfusu. [31](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705)
 
+**18 IV 1841** — Ludwig Rahmel wychodzi z więzienia i nie dociera do ojca. [103](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561)
+
 **18 VII 1841** — Keilpflug wystawia na sprzedaż wolny majątek. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381)
 
 **7 IX 1843** — List gończy za Augustem Müllerem. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
+
+**21 V 1845** — Pożar, przy którym pomaga Zeller z Człuchowa. [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
 
 **14 XI 1868** — Sieg szuka Antona Schulza przez gazetę. [39](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676)
 
@@ -378,7 +412,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 VII 1891** — Płonie sześć domów. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
+**31 VII 1892** — Płonie chata ubogich i kowala. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1)
+
 **VII 1899** — Grad niszczy prawie dojrzałe zboże. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+
+**III 1900** — Dróżnik strzałami zatrzymuje pociąg. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
 
 **15 IX 1914** — Pierwszy ranny ze wsi na liście strat. [59](https://doi.org/10.5281/zenodo.18330751)
 
@@ -894,6 +932,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Buchholz”. — Odczyt ze skanu · XII 2026
+
+101. [„Der Gesellige”, nr 68, 22 marca 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2) · DE  
+   Dróżnik Jakobitz znalazł pękniętą szynę na odcinku Bukowo – Lipka i zatrzymał pociąg strzałami. — Odczyt ze skanu · XII 2026
+
+102. [„Der Gesellige”, nr 179, 3 sierpnia 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1) · DE  
+   Pożar chaty, w której mieszkali wiejscy ubodzy i kowal. Pryszczyca w Bukowie. — Odczyt ze skanu · XII 2026
+
+103. [„Amtsblatt” rejencji w Kwidzynie, rocznik 31, 1841, s. 251–252](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561) · DE  
+   Landrat w Chojnicach szuka siedemnastoletniego Ludwiga Rahmela, który mieszkał w Bukowie. — Odczyt ze skanu · XII 2026
+
+104. [„Amtsblatt” rejencji w Kwidzynie, rocznik 37, 1847, ogłoszenia, s. 500](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=730) · DE  
+   Landrat w Chojnicach szuka George’a Ludwiga Rahmela, który odszedł z Nowego Sumina. — Odczyt ze skanu · XII 2026
+
+105. [„Amtsblatt” rejencji w Kwidzynie, rocznik 35, 1845, ogłoszenie z 21 czerwca](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433) · DE  
+   Pochwała dla fabrykanta sikawek Zellera z Człuchowa za pożary w Ględowie i Bukowie w maju 1845 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
