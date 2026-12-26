@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Obietnica zmarłego i pięć łanów więcej
 
-Bukowo leży na południe od [Człuchowa](https://adamzorib.github.io/czluchow/). Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
+Bukowo leży na południe od Człuchowa. Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 ### Osiemnaście śladów
 
@@ -26,7 +26,7 @@ Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). 
 
 Goswin mógł łowić ryby w stawie Dampnitz, ale tylko w wyznaczonej części. Żeby nikt się nie pomylił, usypano kopiec z ziemi. Dokument mówi wprost, że jest nowy. Środka nurtu nie wolno było zajmować ani zagradzać. Miał być wspólny dla wszystkich, którym komtur pozwolił tam łowić. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Staw należał do ludzi z Dampnitz, czyli z [Dębnicy](https://adamzorib.github.io/debnica/). Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty [Płonicy](https://adamzorib.github.io/plonica/), wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę [Mosin](https://adamzorib.github.io/mosiny/), aż do starej przegrody w wodzie. Tam połów się kończył i tam usypano kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Staw należał do ludzi z Dampnitz, czyli z [Dębnicy](https://adamzorib.github.io/debnica/). Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty Płonicy, wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę [Mosin](https://adamzorib.github.io/mosiny/), aż do starej przegrody w wodzie. Tam połów się kończył i tam usypano kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Człowiek, któremu przepadł sąd
 
@@ -130,6 +130,18 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Płonące gonty
+
+21 października 1838 roku o dziesiątej wieczorem zapaliło się w domu blisko kościoła. Wiała wichura. Najpierw zajęła się wieża, kryta drewnianymi gontami. Wiatr rozniósł płonące gonty daleko i zapalił nawet odległe budynki. W kilka godzin spłonął kościół, piętnaście domów i osiemnaście stodół i obór, pełnych zboża. Sto dwie osoby straciły dach nad głową. Życie stracił też stary człowiek, który miał udar. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7)
+
+Jeden z pogorzelców pochodził z Berlina. Był wdowcem z dwojgiem dzieci i dzierżawił duże gospodarstwo sołtysa. Mieszkał daleko od ognia i myślał, że nic mu nie grozi. Szedł już spać, prawie rozebrany, ale pobiegł ratować kościół. Tymczasem spłonęło jego gospodarstwo. Zostało mu najpotrzebniejsze ubranie. Kilka lat wcześniej, w innym miejscu, też stracił wszystko w pożarze. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) Nazwiska nie znamy.
+
+![Prośba o pomoc po pożarze](assets/u_pozar1838a.webp)
+
+Początek apelu dla pogorzelców z Bukowa w gazecie z 30 października 1838 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7)
+
+Trzy dni później o pomoc poprosili przez berlińską gazetę urzędnik Rhode z Człuchowa i pastor Grützmacher ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#pastor). Szkody ocenili na co najmniej piętnaście tysięcy talarów. Budynki były ubezpieczone nisko, a niektóre wcale. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7)
+
 ### Siedemnaście lat i dwie koszule
 
 18 kwietnia 1841 roku z więzienia w Grudziądzu wyszedł Ludwig Rahmel. Miał siedemnaście lat, urodził się w [Przechlewie](https://adamzorib.github.io/przechlewo/), a przedtem mieszkał w Bukowie. Pracował jako chłopiec na służbie. Za kradzież z użyciem siły odsiedział rok. Miał iść do ojca, do Klonowa pod Tucholą. W sierpniu wciąż go tam nie było i landrat w Chojnicach poprosił urzędy, żeby go szukały. [103](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561)
@@ -152,9 +164,13 @@ August urodził się około 1807 roku, kiedy w Bukowie uczył Martin Müller. 
 
 ### Ogień i nowe pola
 
-Według opracowań w 1837 roku spłonęła duża część wsi razem z kościołem. Nowy zbudowano z belek i cegły. Jedno opracowanie podaje rok 1842, drugie 1860. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Zniszczony kościół rozebrano w 1949 roku. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [34](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58) Najpewniej był to pożar z 21 maja 1845 roku. Gasić pomagał Zeller z Człuchowa, który robił sikawki strażackie. Urząd publicznie go pochwalił, bo dobrze pokierował ludźmi tu i sześć dni wcześniej w [Ględowie](https://adamzorib.github.io/gledowo/#ospa). [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
+W październiku 1838 roku spłonęła duża część wsi razem z kościołem. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) Późniejsze opracowania podają rok 1837. Nowy zbudowano z belek i cegły. Jedno opracowanie podaje rok 1842, drugie 1860. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Zniszczony kościół rozebrano w 1949 roku. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [34](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58) Najpewniej był to pożar z 21 maja 1845 roku. Gasić pomagał Zeller z Człuchowa, który robił sikawki strażackie. Urząd publicznie go pochwalił, bo dobrze pokierował ludźmi tu i sześć dni wcześniej w [Ględowie](https://adamzorib.github.io/gledowo/#ospa). [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
 
 W tych samych latach dzielono wspólne grunty, żeby każdy miał swoje pole osobno. [32](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) W 1841 roku właściciel Keilpflug wystawił na sprzedaż wolny majątek: 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga), nowe budynki, dom z sześcioma pokojami i ogrody. Pół roku później wciąż szukał kupca. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) [36](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179)
+
+### Siostra dziedzica
+
+W kwietniu 1861 roku właściciel ziemski Büttner z Bukowa napisał do Hoffa w Berlinie, który sprzedawał ekstrakt ze słodu jako lekarstwo. Chorej siostrze zrobiło się lepiej, więc prosił o następną przesyłkę. Miesiąc później Hoff wydrukował jego list w reklamie. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCSCGR65MCYNVEY6SDM3IME4HTAI3CTK?issuepage=8) Ćwierć wieku później w innej reklamie znalazł się gospodarz Hoppe, który chwalił pigułki.
 
 ### Kto widział Antona Schulza?
 
@@ -189,6 +205,10 @@ Rok później przy torach mieszkało szesnaście osób, sami kolejarze z rodzin
 Około 1887 roku wieś miała dwie szkoły. W ewangelickiej Friedrich Girod uczył sam 73 dzieci. W katolickiej Joseph Klopitzki uczył sam 88. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
 
 W grudniu 1893 roku urząd połączył obie szkoły w jedną. Pierwszym nauczycielem miał być ewangelik, a drugim katolik. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_305_246403/page/n2)
+
+### Döpke wśród przysięgłych
+
+29 lutego 1884 roku w Chojnicach wylosowano dwunastu przysięgłych do głośnego procesu. Jednym był Döpke, właściciel ziemski z „Buchholz”, najpewniej z Bukowa. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) Żydów ze Szczecinka oskarżono o udział w podpaleniu własnej synagogi. To nie była prawda. Na początku marca przysięgli uniewinnili wszystkich, choć prokurator chciał, żeby uznali winę. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) Jak głosował Döpke, nie wiemy. Całą sprawę opisuje [kronika Płonicy](https://adamzorib.github.io/plonica/#przysiegly1884).
 
 ### Podziękowanie z pieczęcią
 
@@ -254,11 +274,27 @@ Wiadomość o dróżniku Jakobitzu i pękniętej szynie. [101](https://archive
 
 Po polsku: przy stacji Bukowo. Pociąg uderzył w wóz gospodarza Abrahama. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
 
+### Kłamstwo z rannego pociągu
+
+W marcu 1900 roku w Chojnicach zamordowano ucznia. Antysemici oskarżyli o to Żydów. To było kłamstwo, a pisze o nim [kronika Człuchowa](https://adamzorib.github.io/czluchow/#zydzi). W maju gazety dodały do niego Bukowo. Budowniczy maszyn z Człuchowa opowiadał, że wsiadł tu do rannego pociągu i przed szóstą był w Chojnicach. Niedaleko cmentarza miał spotkać Żyda z podłużnym przedmiotem pod pachą. Tego dnia na cmentarzu znaleziono rękę zabitego. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YI73PQIN2D3U4C2KBS223BNL4KFZZWZW?issuepage=3) Taka opowieść niczego nie dowodziła, a gazeta podała ją bez sprawdzenia.
+
+17 lutego 1901 roku, w niedzielę o czwartej po południu, w sali Jankego w Bukowie miał przemawiać Wilhelm Bruhn z Berlina. Wydawał gazetę, która to kłamstwo szerzyła. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2WN22DBPAGBW6G64LINIWQQ4JMDBF3V?issuepage=8) Potem ta sama gazeta podała, że mówił o „wydarzeniach w Chojnicach”, ludzi było mnóstwo i bili brawo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) Chwaliła własnego wydawcę, więc nie wiemy, ilu naprawdę przyszło ani co o tym myśleli.
+
 ### Kasjer w Hanowerze
 
 Carl Dobberstein z Bukowa zdał maturę w Chojnicach w 1867 roku i poszedł na pocztę. Dziewiętnaście lat później był kasjerem pocztowym w Hanowerze. Eduard Dobberstein zdał maturę w 1871 roku i pracował potem przy budowach. Gustav Janke zdał ją w 1876 roku, gdy miał osiemnaście lat. Umarł jeszcze jako student. [91](https://archive.org/details/kpbc.umk.pl.561_konitz_jahresbericht_1867_210212/page/n39) [92](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) [93](https://archive.org/details/kpbc.umk.pl.569_konitz_programm_1876_210145/page/n44) [94](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [95](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) [96](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
 
 Później było bliżej do szkoły w Debrznie. Bruno i Richard Fenglerowie, urodzeni w Bukowie w 1878 i 1881 roku, obaj chcieli zostać kupcami. W 1905 roku progimnazjum skończyło dwóch Siegów stąd: Johannes i Hermann. [97](https://archive.org/details/kpbc.umk.pl.586_konitz_konigliches_1900_001_211661/page/n13) [98](https://archive.org/details/kpbc.umk.pl.1773_Preusich_Friedland_Konigliches_Progymnasium_zu_1900_001_243524/page/n10) [99](https://archive.org/details/kpbc.umk.pl.1777_Preusich_Friedland_Konigliches_Progymnasium_zu_1905_001_243528/page/n12)
+
+### Kartofle i szparagi na stacji
+
+W lutym 1906 roku Weise z Bukowa sprzedawał przez berlińską gazetę kartofle do sadzenia. Miał pięć odmian, przebranych ręcznie, po około dwie marki za centnar. Jedna, czerwona, dała u niego 142 centnary z morgi. To mniej więcej 28 ton z hektara. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDYLW5MQ736BZT6KFUUYZ74Z3JF2UHEZ?issuepage=15) W 1910 roku wystawił sześćset centnarów, z dostawą na stację w Bukowie. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWMOQKEBAJXUO6JHYGJ73TV62OFTVK6T?issuepage=11)
+
+![Kartofle do sadzenia](assets/u_kartofle1906.webp)
+
+Ogłoszenie Weisego z Bukowa w gazecie z 25 lutego 1906 roku. Pięć odmian i ceny za centnar, czyli 50 kilogramów. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDYLW5MQ736BZT6KFUUYZ74Z3JF2UHEZ?issuepage=15)
+
+Z tej samej stacji miały jechać skrzynki szparagów z dworu w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/#syn1910), po trzydzieści fenigów za funt. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
 
 ### Numer 13 u Otta Jankego
 
@@ -394,7 +430,7 @@ W grudniu 2002 roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. By
 
 W 2010 roku szkoła dostała ogrzewanie z wnętrza ziemi. Wywiercono dziewięć otworów, każdy na 116 metrów. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) W 2021 roku w samym Bukowie mieszkały 173 osoby. Osadę przy stacji liczy się osobno. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
-Jest tu też legenda o studni. Po wielkim pożarze miano ją obłożyć kamieniami ze spalonych domów. Wodę trzeba było czerpać z zamkniętymi oczami. To legenda, nie fakt, ale jej początek, pożar z 1837 roku, znają też opracowania. [24](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/)
+Jest tu też legenda o studni. Po wielkim pożarze miano ją obłożyć kamieniami ze spalonych domów. Wodę trzeba było czerpać z zamkniętymi oczami. To legenda, nie fakt. [24](https://www.bukowowies.pl/index.php/2019/04/29/legenda-o-studni-w-bukowie/) Sam wielki pożar był jednak naprawdę, w 1838 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7)
 
 Po folwarku zostały domy, chlewy i budynki z lat 1900–1930. Są w wykazie zabytków gminy razem z dworskim parkiem i cmentarzem. [88](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
@@ -434,6 +470,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1831** — Wygasa epidemia „gorączki nerwowej”, czyli tyfusu. [31](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705)
 
+**21 X 1838** — Wielki pożar. Płoną kościół i piętnaście domów. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7)
+
 **18 IV 1841** — Ludwig Rahmel wychodzi z więzienia i nie dociera do ojca. [103](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561)
 
 **18 VII 1841** — Keilpflug wystawia na sprzedaż wolny majątek. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381)
@@ -441,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **7 IX 1843** — List gończy za Augustem Müllerem. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
 
 **21 V 1845** — Pożar, przy którym pomaga Zeller z Człuchowa. [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
+
+**17 IV 1861** — Büttner zamawia dla siostry ekstrakt słodowy. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCSCGR65MCYNVEY6SDM3IME4HTAI3CTK?issuepage=8)
 
 **14 XI 1868** — Sieg szuka Antona Schulza przez gazetę. [39](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676)
 
@@ -451,6 +491,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1871** — Spis: 614 osób i 60 domów. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 **15 V 1877** — Otwarcie przystanku kolejowego. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
+
+**29 II 1884** — Döpke zostaje przysięgłym w Chojnicach. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2)
 
 **8 VIII 1886** — Otwarcie telegrafu na poczcie. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426)
 
@@ -468,7 +510,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1900** — Dróżnik strzałami zatrzymuje pociąg. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
 
+**V 1900** — Gazety łączą Bukowo z kłamstwem o Żydach z Chojnic. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YI73PQIN2D3U4C2KBS223BNL4KFZZWZW?issuepage=3)
+
 **27 XI 1900** — Pociąg rozbija wóz przy stacji. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
+
+**II 1906** — Weise sprzedaje pięć odmian kartofli do sadzenia. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDYLW5MQ736BZT6KFUUYZ74Z3JF2UHEZ?issuepage=15)
 
 **IX 1912** — Büttner sprzedaje majątek Fischerowi. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
 
@@ -566,6 +612,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Franz Bonin i Johann Sieg** — pogorzelcy sprzed 1850 roku
 
 **J. M. Sieg i Anton Schulz** — właściciel dóbr i zarządca gorzelni, 1868 rok
+
+**Döpke** — właściciel ziemski, przysięgły w 1884 roku
+
+**Weise** — sprzedawał kartofle do sadzenia, 1906–1910
 
 **Friedrich Girod i Joseph Klopitzki** — nauczyciele około 1887 roku
 
@@ -1050,6 +1100,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 117. [Głos Koszaliński, nr 350 z 17 XII 1970, s. 5](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670) · PL  
    Świetlica dla dzieci w PGR Bukowo — Tekst rozpoznany maszynowo · XII 2026
 
+118. [Berlinische Nachrichten von Staats- und gelehrten Sachen, 30 X 1838](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) · DE  
+   S. 7–8: apel o pomoc z 24 X, podpisany przez pastora Grützmachera i urzędnika Rhodego. — Odczyt ze skanu · XII 2026
+
+119. [National-Zeitung, 19 V 1861](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCSCGR65MCYNVEY6SDM3IME4HTAI3CTK?issuepage=8) · DE  
+   S. 8, reklama ekstraktu słodowego Hoffa z listem Büttnera z 17 IV. — Odczyt ze skanu · XII 2026
+
+120. [National-Zeitung, 1 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) · DE  
+   S. 2: początek procesu w Chojnicach i lista przysięgłych, wśród nich Döpke z „Buchholz”. — Odczyt ze skanu · XII 2026
+
+121. [Ruhrorter Zeitung, 8 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) · DE  
+   S. 2: prokurator żądał winy wszystkich, wszyscy są uniewinnieni. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Der Reichsbote, 3 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YI73PQIN2D3U4C2KBS223BNL4KFZZWZW?issuepage=3) · DE  
+   S. 3, za gazetą „Germania”: opowieść budowniczego maszyn z Człuchowa. Gazeta podaje ją bez sprawdzenia. — Odczyt ze skanu · XII 2026
+
+123. [Staatsbürger-Zeitung, 14 II 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2WN22DBPAGBW6G64LINIWQQ4JMDBF3V?issuepage=8) · DE  
+   S. 8, zapowiedź zebrań Wilhelma Bruhna. Gazeta antysemicka, której był wydawcą. — Odczyt ze skanu · XII 2026
+
+124. [Staatsbürger-Zeitung, 20 II 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) · DE  
+   S. 3: relacja z zebrań 17 i 18 II. Gazeta chwali własnego wydawcę. — Odczyt ze skanu · XII 2026
+
+125. [Deutsche Tageszeitung, 25 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDYLW5MQ736BZT6KFUUYZ74Z3JF2UHEZ?issuepage=15) · DE  
+   S. 15, ogłoszenie Weisego z Bukowa: sadzeniaki. — Odczyt ze skanu · XII 2026
+
+126. [Deutsche Tageszeitung, 4 III 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IWMOQKEBAJXUO6JHYGJ73TV62OFTVK6T?issuepage=11) · DE  
+   S. 11, ogłoszenie Weisego z Bukowa: 600 centnarów sadzeniaków. — Odczyt ze skanu · XII 2026
+
+127. [Deutsche Tageszeitung, 4 V 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14) · DE  
+   S. 14, ogłoszenie dworu Grunau: szparagi z dostawą na stację w Bukowie. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1762 znamy z wydań drukowanych, nie z oryginałów. Rok 1837, budowę dawnego kościoła, los dzwonu i relację Alfreda Wolfa znamy tylko z opracowań. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1762 znamy z wydań drukowanych, nie z oryginałów. Budowę dawnego kościoła, los dzwonu i relację Alfreda Wolfa znamy tylko z opracowań. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
