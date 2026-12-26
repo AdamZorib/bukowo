@@ -410,7 +410,7 @@ W 1970 roku Związek Młodzieży Wiejskiej i pismo „Plon” urządziły kon
 
 W styczniu 1973 roku gazeta podała, że Bukowo znów jest w czołówce. Tym razem zajęło trzecie miejsce w Polsce. Startowało ponad tysiąc zespołów. Nagroda wyniosła trzy tysiące złotych, a dwie osoby z zespołu zaproszono na obóz do Warszawy. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71391)
 
-W 1970 roku nagradzano też pegeer. W czerwcu jego świetlica dostała jedno z trzech równych pierwszych miejsc wśród świetlic i wiejskich domów kultury w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70519) W listopadzie młodzież z PGR Bukowo wygrała wojewódzki konkurs „Działamy na rzecz ludowej obronności”. Startowało prawie pięćset kół Związku Młodzieży Wiejskiej. Program obejmował między innymi historię wojny i naukę samoobrony. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680)
+W 1970 roku nagradzano też pegeer. W czerwcu jego świetlica dostała jedno z trzech równych pierwszych miejsc wśród świetlic i wiejskich domów kultury w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70519) W listopadzie młodzież z PGR Bukowo wygrała wojewódzki konkurs „Działamy na rzecz ludowej obronności”. Startowało prawie pięćset kół Związku Młodzieży Wiejskiej. Program obejmował między innymi historię wojny i naukę samoobrony. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680) Rok później w pierwszej dziesiątce było koło „Bukowo Wieś”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
 
 ### Owies pana Zubki
 
@@ -579,6 +579,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1970** — Gazeta chwali świetlicę dla dzieci w PGR. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670)
 
 **15 VIII 1971** — Młodzież ustawia owies u Michała Zubki. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+
+**X 1971** — Koło „Bukowo Wieś” w pierwszej dziesiątce konkursu o obronności. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
 
 **2 XI 1981** — Wichura odcina centralę telefoniczną, najpewniej w tym Bukowie. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
 
@@ -1197,6 +1199,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81587) · PL  
    S. 9: wyniki konkursu, „oddział w Bukowie SP Wierzchowo”. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Głos Koszaliński / Głos Słupski, 11 X 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272) · PL  
+   S. 2: wyniki wojewódzkiego konkursu kół Związku Młodzieży Wiejskiej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
