@@ -6,7 +6,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Bukowo leży na południe od Człuchowa. Sama wieś stoi kawałek od torów, a przy stacji wyrosła druga osada, Bukowo Człuchowskie. Po niemiecku wieś nazywała się Buchholz, czyli bukowy las. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
-### Osiemnaście śladów
+### Ślady dawnych osad
 
 Dokumenty zaczynają się w XIV wieku, ale ludzie byli tu wcześniej. W Bukowie zapisano osiemnaście śladów dawnych osad. Osiem jest z wczesnego średniowiecza, a co najmniej pięć jeszcze sprzed naszej ery. [88](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
@@ -26,7 +26,7 @@ Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). 
 
 Goswin mógł łowić ryby w stawie Dampnitz, ale tylko w wyznaczonej części. Żeby nikt się nie pomylił, usypano kopiec z ziemi. Dokument mówi wprost, że jest nowy. Środka nurtu nie wolno było zajmować ani zagradzać. Miał być wspólny dla wszystkich, którym komtur pozwolił tam łowić. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Staw należał do ludzi z Dampnitz, czyli z Dębnicy. Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty Płonicy, wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę Mosin, aż do starej przegrody w wodzie. Tam połów się kończył i tam usypano kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Staw należał do ludzi z Dampnitz, czyli z Dębnicy. Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty Płonicy, wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę Mosin, aż do starej przegrody w wodzie. Tam, przy kopcu, połów się kończył. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Człowiek, któremu przepadł sąd
 
@@ -54,6 +54,8 @@ Podobnie potraktował [Barkowo](https://adamzorib.github.io/barkowo/) i [Chrząs
 
 Według opracowań wieś złupiono 1 grudnia 1435 roku i wtedy przepadł jej dokument. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Źródła z tamtych czasów nie znaleźliśmy. Wiemy za to, że 6 lipca 1526 roku król Zygmunt Stary odnowił przywilej na sołectwo. Dostał go sołtys Jan, który nazywał się tak jak wieś, Bucholcz. Dokument mówi, że mieli go już jego przodkowie. Dawne liczby zostały: 74 łany, siedem dla sołtysa, cztery dla plebana. Został też połów ryb. [8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W niektórych opracowaniach jest rok 1524. W druku dokumentu jest wyraźnie 1526.
 
+### Spis z 1570 roku
+
 W 1570 roku pisarz podatkowy zapisał kościół, 74 łany, sześciu zagrodników, czterech rzemieślników i dwie karczmy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n236/mode/1up)
 
 ### Chłopak stąd albo z Chojnic
@@ -76,7 +78,7 @@ Do tego dochodziły zwykłe obowiązki młynarzy: karmić psy myśliwskie i utu
 
 Według strony internetowej wsi w 1624 roku młyn prowadził syn Szymona, Mateusz. Ta sama strona podaje, że młyn przestał działać w 1910 roku, a ostatnim właścicielem był baron Knigge. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
 
-### Trzech z osiemnastu
+### Trzech gospodarzy z osiemnastu
 
 W 1664 roku, po wojnie ze Szwedami, urzędnicy zapisali: „Gburow w tej wsi bywało 18, teraz tylko 3”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. Pozostałe gospodarstwa „pusto leżą”. W pustych chłopskich domach zamieszkało sześciu ogrodników. Z trzech karczem dwie stały puste. Był też kowal, „przychodzień”, który płacił zamkowi za węgiel. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
@@ -84,13 +86,13 @@ W 1664 roku, po wojnie ze Szwedami, urzędnicy zapisali: „Gburow w tej wsi 
 
 Wieś „Bucholt” w spisie dóbr królewskich. Druk z 1938 roku. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-### Jedna noc
+### Noc Wielkiego Elektora
 
 8 stycznia 1679 roku w Bukowie nocował Fryderyk Wilhelm, Wielki Elektor, władca Brandenburgii i Prus. Poprzednią noc spędził w Szczecinku, następną w Tucholi. [13](https://www.digitale-sammlungen.de/de/view/bsb10014611?page=25) Jechał więc szybko na wschód. W czyjej izbie spał, nikt nie zapisał.
 
 ### Zagroda po Jeskem
 
-Trwała długa wojna i zamek nie miał za co obsadzić pustych gospodarstw. Zagroda Michela Jeskego stała pusta od wielu lat. 19 maja 1714 roku wziął ją na trzy lata Michel Bohnin. Płacił dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) rocznie, podatki i meszne, czyli daninę dla księdza. Raz w roku musiał też pojechać dla zamku do Gdańska. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Na początku XVIII wieku trwała długa wojna i zamek nie miał za co obsadzić pustych gospodarstw. Zagroda Michela Jeskego stała pusta od wielu lat. 19 maja 1714 roku wziął ją na trzy lata Michel Bohnin. Płacił dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) rocznie, podatki i meszne, czyli daninę dla księdza. Raz w roku musiał też pojechać dla zamku do Gdańska. [14](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Zagroda po Michelu Jeskem](assets/dzierzawa1714.webp)
 
@@ -128,11 +130,15 @@ Kurs w Bukowie w późniejszej książce o szkołach. [30](https://www.digita
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Buchholz”, najpewniej szkoła wiejska w Bukowie. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Dziewięć lat wcześniej w tej samej szkole uczyli się na kursie nauczyciele z okolicy.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Buchholz”, najpewniej szkoła wiejska w Bukowie. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [100](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
-### Płonące gonty
+### Gorączka nerwowa
+
+W 1831 roku pruskie czasopismo podało, że w Bukowie wygasła epidemia „gorączki nerwowej”, czyli tyfusu. [31](https://www.digitale-sammlungen.de/de/view/bsb10013908?page=705) Kiedy się zaczęła i ilu ludzi zachorowało, nie wiemy.
+
+### Wielki pożar
 
 21 października 1838 roku o dziesiątej wieczorem zapaliło się w domu blisko kościoła. Wiała wichura. Najpierw zajęła się wieża, kryta drewnianymi gontami. Wiatr rozniósł płonące gonty daleko i zapalił nawet odległe budynki. W kilka godzin spłonął kościół, piętnaście domów i osiemnaście stodół i obór, pełnych zboża. Sto dwie osoby straciły dach nad głową. Życie stracił też stary człowiek, który miał udar. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7)
 
@@ -144,7 +150,9 @@ Początek apelu dla pogorzelców z Bukowa w gazecie z 30 października 1838 
 
 Trzy dni później o pomoc poprosili przez berlińską gazetę urzędnik Rhode z Człuchowa i pastor Grützmacher ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#pastor). Szkody ocenili na co najmniej piętnaście tysięcy talarów. Budynki były ubezpieczone nisko, a niektóre wcale. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7)
 
-### Siedemnaście lat i dwie koszule
+Późniejsze opracowania podają dla tego pożaru rok 1837. Nowy kościół zbudowano z belek i cegły, według jednego opracowania w 1842 roku, według drugiego w 1860. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) W 1949 roku zniszczony kościół rozebrano. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html)
+
+### Ludwig Rahmel w drodze do ojca
 
 18 kwietnia 1841 roku z więzienia w Grudziądzu wyszedł Ludwig Rahmel. Miał siedemnaście lat, urodził się w [Przechlewie](https://adamzorib.github.io/przechlewo/), a przedtem mieszkał w Bukowie. Pracował jako chłopiec na służbie. Za kradzież z użyciem siły odsiedział rok. Miał iść do ojca, do Klonowa pod Tucholą. W sierpniu wciąż go tam nie było i landrat w Chojnicach poprosił urzędy, żeby go szukały. [103](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=561)
 
@@ -156,6 +164,10 @@ Urząd opisał go dokładnie: słabej budowy, jasne włosy, szare oczy, duża bl
 
 Sześć lat później ten sam urząd znów szukał człowieka o tym nazwisku. We wrześniu 1847 roku ogłosił, że George Ludwig Rahmel, który był pod dozorem policji, po cichu odszedł z Nowego Sumina. [104](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=730) Może to ten sam chłopak, już dorosły. Wieku ani rysopisu urząd nie podał.
 
+### Podział gruntów i majątek na sprzedaż
+
+W 1837 roku Bukowo było na urzędowej liście wsi, w których dzielono wspólne grunty, żeby każdy miał swoje pole osobno. [32](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) W 1841 roku właściciel Keilpflug wystawił na sprzedaż wolny majątek: 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga), nowe budynki, dom z sześcioma pokojami i ogrody. Pół roku później wciąż szukał kupca. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) [36](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179)
+
 ### Nauczyciel, który uciekł
 
 W 1843 roku landrat w Chojnicach szukał Augusta Müllera. Miał on 36 lat, urodził się w Bukowie i był kiedyś nauczycielem. Ostatnio służył jako parobek od koni u dzierżawcy w Przyrowie. W nocy z 30 na 31 sierpnia 1843 roku zniknął. Razem z nim zniknęły duży łańcuch do drewna, klucz do wozu i kilka worków. [37](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=557)
@@ -164,11 +176,9 @@ List gończy opisuje jego ubranie. Stary surdut, podarte płócienne spodnie, st
 
 August urodził się około 1807 roku, kiedy w Bukowie uczył Martin Müller. Mógł być jego synem. Dokumentu, który by to potwierdził, nie mamy.
 
-### Ogień i nowe pola
+### Mniejsze pożary
 
-W październiku 1838 roku spłonęła duża część wsi razem z kościołem. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IC4BHWHTDRBIZBZIBV4HQZO2CYH2O5YK?issuepage=7) Późniejsze opracowania podają rok 1837. Nowy zbudowano z belek i cegły. Jedno opracowanie podaje rok 1842, drugie 1860. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Zniszczony kościół rozebrano w 1949 roku. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html) Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [34](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58) Najpewniej był to pożar z 21 maja 1845 roku. Gasić pomagał Zeller z Człuchowa, który robił sikawki strażackie. Urząd publicznie go pochwalił, bo dobrze pokierował ludźmi tu i sześć dni wcześniej w [Ględowie](https://adamzorib.github.io/gledowo/#ospa). [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
-
-W tych samych latach dzielono wspólne grunty, żeby każdy miał swoje pole osobno. [32](https://www.digitale-sammlungen.de/de/view/bsb10014909?page=381) W 1841 roku właściciel Keilpflug wystawił na sprzedaż wolny majątek: 600 [mórg](https://adamzorib.github.io/czarne/slownik.html#morga), nowe budynki, dom z sześcioma pokojami i ogrody. Pół roku później wciąż szukał kupca. [35](https://www.digitale-sammlungen.de/de/view/bsb10795751?page=381) [36](https://www.digitale-sammlungen.de/de/view/bsb10795752?page=179)
+Mniejsze pożary znamy z urzędowych wypłat. Franz Bonin dostał z kasy ogniowej 250 talarów za dom i stodołę, spalone w 1835 roku. Johann Sieg dostał 600 talarów za dom, stodołę i oborę, spalone w 1845 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=241) [34](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=58) Najpewniej był to pożar z 21 maja 1845 roku. Gasić pomagał Zeller z Człuchowa, który robił sikawki strażackie. Urząd publicznie go pochwalił, bo dobrze pokierował ludźmi tu i sześć dni wcześniej w [Ględowie](https://adamzorib.github.io/gledowo/#ospa). [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
 
 ### Siostra dziedzica
 
@@ -178,17 +188,17 @@ W kwietniu 1861 roku właściciel ziemski Büttner z Bukowa napisał do Hoffa
 
 W listopadzie 1868 roku właściciel dóbr J. M. Sieg dał ogłoszenie do dziennika urzędowego we Frankfurcie nad Odrą. Szukał Antona Schulza, zarządcy gorzelni. Wiedział, że Schulz przeniósł się w 1863 roku do Letschin, a w 1867 do miasta Forst. Dalej ślad się urywał. Tym razem nie chodziło o dług ani o kradzież. Schulz miał udział w spadku. [39](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676) Czy się znalazł, nie wiemy.
 
-### Karczma z widokiem na kolej
+### Karczma przy planowanym przystanku
 
 30 listopada 1869 roku emerytowany sekretarz sądu Fuhrmann sprzedawał w Bukowie karczmę. Napisał, że stoi „całkiem blisko planowanego przystanku” kolei, którą właśnie budowano. [41](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up) Na przystanek trzeba było poczekać jeszcze ponad siedem lat.
 
-### Ostatni wieczór
+### Śmierć od czadu
 
 Na początku stycznia 1870 roku gazeta z Torunia opisała śmierć siedemnastoletniej córki właściciela dóbr z Bukowa. Wieczorem zaprosiła przyjaciółki i bawiły się przez kilka godzin. Rano znaleziono ją martwą. Zabił ją czad. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up) Nazwiska gazeta nie podała.
 
 ## 1871–1918 · Dzwon na trwogę o wpół do trzeciej
 
-### 614 osób
+### Spis z 1871 roku
 
 Spis z 1871 roku podaje 614 mieszkańców i 60 domów. Ewangelików było 348, katolików 262, Żydów czterech. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Czternaście lat później mieszkało tu już 773 ludzi. [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172)
 
@@ -218,13 +228,13 @@ W grudniu 1893 roku urząd połączył obie szkoły w jedną. Pierwszym naucz
 
 ### Podziękowanie z pieczęcią
 
-W maju 1887 roku czytelnicy „Danziger Zeitung” znaleźli ogłoszenie „Mein Dank!”, moje podziękowanie. Gospodarz J. Hoppe z Bukowa zachwalał szwajcarskie pigułki aptekarza Brandta. Pomogły mu na hemoroidy, o czym teraz mogło przeczytać całe Pomorze. Prawdziwość podziękowania potwierdził przewodniczący gminy Abraham, jak należy, z miejscem na pieczęć. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
+W maju 1887 roku czytelnicy „Danziger Zeitung” znaleźli ogłoszenie „Mein Dank!”, moje podziękowanie. Gospodarz J. Hoppe z Bukowa zachwalał szwajcarskie pigułki aptekarza Brandta. Pomogły mu na hemoroidy. Prawdziwość podziękowania potwierdził przewodniczący gminy Abraham, z datą 6 listopada 1886 roku i miejscem na pieczęć. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
 
 ![„Mein Dank!”](assets/pigulki1887.webp)
 
 Ogłoszenie z podpisem gospodarza Hoppego w gdańskiej gazecie. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
 
-### 2 lipca 1891 roku
+### Pożar z 2 lipca 1891 roku
 
 „Wczoraj po południu o wpół do trzeciej odezwał się nagle dzwon na trwogę”. Zapalił się dom gospodarza Nesta. Dlaczego, nie wiedziano. Wiatr przeniósł ogień na sąsiednie zabudowania i w krótkim czasie spłonęło sześć domów i kilka budynków gospodarczych. Nikt nie zginął, ale jedna kobieta była ciężko poparzona. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
@@ -286,7 +296,7 @@ W marcu 1900 roku w Chojnicach zamordowano ucznia. Antysemici oskarżyli o t
 
 Po polsku: przy stacji Bukowo. Pociąg uderzył w wóz gospodarza Abrahama. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
 
-### Kasjer w Hanowerze
+### Maturzyści z Bukowa
 
 Carl Dobberstein z Bukowa zdał maturę w Chojnicach w 1867 roku i poszedł na pocztę. Dziewiętnaście lat później był kasjerem pocztowym w Hanowerze. Eduard Dobberstein zdał maturę w 1871 roku i pracował potem przy budowach. Gustav Janke zdał ją w 1876 roku, gdy miał osiemnaście lat. Umarł jeszcze jako student. [91](https://archive.org/details/kpbc.umk.pl.561_konitz_jahresbericht_1867_210212/page/n39) [92](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) [93](https://archive.org/details/kpbc.umk.pl.569_konitz_programm_1876_210145/page/n44) [94](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [95](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) [96](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
 
@@ -300,21 +310,21 @@ W lutym 1906 roku Weise z Bukowa sprzedawał przez berlińską gazetę kartof
 
 Ogłoszenie Weisego z Bukowa w gazecie z 25 lutego 1906 roku. Pięć odmian i ceny za centnar, czyli 50 kilogramów. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDYLW5MQ736BZT6KFUUYZ74Z3JF2UHEZ?issuepage=15)
 
-Z tej samej stacji miały jechać skrzynki szparagów z dworu w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/#syn1910), po trzydzieści fenigów za funt. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
+W maju 1909 roku ogłoszono, że z tej samej stacji mają jechać skrzynki szparagów z dworu w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/#szparagi1909), po trzydzieści fenigów za funt. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14)
 
-### Numer 13 u Otta Jankego
+### Manewry wojska
 
-W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna centrala. We wsi i na jej polach aparat mieli między innymi Adolphi, Paul Ellers i dwaj Jankowie, Karl i Otto. Otto miał numer 13. W Nowym Młynie dzwonił Rehbein. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+13 września 1912 roku, w czasie wielkich manewrów, „czerwoni” szli od strony Człuchowa, Dębnicy, Mosin i Bukowa. Odrzucili „niebieskich” aż za [Uniechów](https://adamzorib.github.io/uniechow/). [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Więcej o tym dniu jest w [kronice Biskupnicy](https://adamzorib.github.io/biskupnica/#manewry1912).
 
-![Cała centrala Bukowo](assets/telefon1914.webp)
+### Majątek Büttnera zmienia właścicieli
 
-Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Majątek miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Pod koniec października berlińska gazeta podała tę samą cenę, ale 500 mórg. Napisała, że kupił je Polak z powiatu wyrzyskiego. Ubolewała nad tym, bo Niemcy dawali prawie tyle samo. Dodała, że majątek od stu lat był w jednej rodzinie. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) Czy tym Polakiem był Fischer, nie wiemy.
 
-We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Pod koniec października berlińska gazeta podała tę samą cenę, ale 500 mórg. Napisała, że kupił je Polak z powiatu wyrzyskiego. Ubolewała nad tym, bo Niemcy dawali prawie tyle samo. Dodała, że majątek od stu lat był w jednej rodzinie. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) Czy tym Polakiem był Fischer, nie wiemy. W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. W listopadzie 1913 roku majątek w Bukowie przeszedł od Bohna do kupca Jacoba z Piły za 300 000 marek. Tym razem gazeta podała 500 mórg. Ziemię miano podzielić. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem. Nazwano go wtedy właścicielem dóbr z Bukowa. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78) Dlaczego, skoro w 1913 roku przepisał majątek na Jacoba, nie wiemy.
+W grudniu gazeta z Torunia, która wcześniej pisała o Fischerze, podała innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. W listopadzie 1913 roku majątek w Bukowie przeszedł od Bohna do kupca Jacoba z Piły za 300 000 marek. Tym razem gazeta podała 500 mórg. Ziemię miano podzielić. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
 
-W grudniu 1914 roku gmina dostała 200 marek na nową sikawkę. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2)
+Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem. Nazwano go wtedy właścicielem dóbr z Bukowa. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78) Dlaczego, skoro w 1913 roku przepisał majątek na Jacoba, nie wiemy.
 
-### Sokół wędrowny
+### Balon „Sokół wędrowny”
 
 7 lipca 1913 roku o jedenastej przed południem w Toruniu wystartował wojskowy balon. Nazywał się „Wanderfalk”, czyli „Sokół wędrowny”. Lecieli nim porucznik Martiny, podporucznik Afheldt i podoficer Mianowski. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
 
@@ -324,11 +334,19 @@ Po siedmiu godzinach wylądowali koło Bukowa, „bardzo gładko”. Gazeta doda
 
 Po polsku: lot balonu „Sokół wędrowny”. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
 
-Rok wcześniej pod wsią ćwiczyli żołnierze. 13 września 1912 roku, w czasie wielkich manewrów, „czerwoni” szli od strony Człuchowa, Dębnicy, Mosin i Bukowa. Odrzucili „niebieskich” aż za [Uniechów](https://adamzorib.github.io/uniechow/). [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Więcej o tym dniu jest w [kronice Biskupnicy](https://adamzorib.github.io/biskupnica/#manewry1912).
+### Telefony w 1914 roku
 
-### Wojna
+W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna centrala. We wsi i na jej polach aparat mieli między innymi Adolphi, Paul Ellers i dwaj Jankowie, Karl i Otto. Otto miał numer 13. W Nowym Młynie dzwonił Rehbein. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+![Cała centrala Bukowo](assets/telefon1914.webp)
+
+Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+### Pierwsza wojna światowa
 
 Pierwszym ze wsi na listach strat był Hermann Doepke, ranny już w pierwszych tygodniach wojny. Lista ukazała się 15 września 1914 roku. Nazwisko Otto Milbrandt jest w 1915 roku na listach rannych trzy razy. Na liście z 4 października 1916 roku jest wśród poległych. Podano trzy różne pułki, więc nie wiemy, czy to zawsze ten sam człowiek. [59](https://doi.org/10.5281/zenodo.18330751) Według opracowań na wojnie zginęło 23 mieszkańców. W latach dwudziestych postawiono im pomnik, dziś jest to kapliczka. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
+
+W grudniu 1914 roku gmina dostała 200 marek na nową sikawkę. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2)
 
 W domu też było ciężko. Zboża na chleb nie wolno było dawać zwierzętom. Emil Bohn, właściciel dóbr z Bukowa, zrobił to i sąd w Chojnicach skazał go na tysiąc marek grzywny. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78)
 
@@ -344,7 +362,7 @@ Po 1920 roku za wschodnimi polami wsi zaczynała się Polska. Granica szła rze
 
 Skrót „Zollhs.” oznacza dom celny. Granica z Polską biegła rzeką po prawej stronie. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-W 1925 roku Bukowo miało 812 mieszkańców i 80 domów. W żadnym innym znanym nam spisie nie było ich więcej. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) Do 1930 roku wieś szybko się rozwijała. Działały tu mleczarnia, sklep, restauracja, rymarz, kowal, krawiec, kołodziej i dwaj szewcy. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Gminą kierował Otto Janke, ten od numeru 13 albo ktoś z jego rodziny. [60](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [61](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/)
+W 1925 roku Bukowo miało 812 mieszkańców i 80 domów. W żadnym innym znanym nam spisie nie było ich więcej. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) Do 1930 roku wieś szybko się rozwijała. Działały tu mleczarnia, sklep, restauracja, rymarz, kowal, krawiec, kołodziej i dwaj szewcy. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Na przełomie lat dwudziestych i trzydziestych gminą kierował Otto Janke, może ten sam, który w 1914 roku miał telefon numer 13. [60](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [61](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/)
 
 ### Mleko i jajka
 
@@ -362,7 +380,7 @@ Bukowo ma w tej tabeli numer 57: 109 dzieci i trzech nauczycieli. [62](https:/
 
 ### Dzwon, który pojechał daleko
 
-W czasie wojny z kościoła zabrano dzwon. Polskie opracowania piszą, że odnalazł się w porcie w Hamburgu, na „cmentarzysku dzwonów”. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) Dziś ma wisieć na wieży kościoła w Dransfeld koło Getyngi. To samo podaje opracowanie niemieckie. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Niemiecka Wikipedia zna w Dransfeld tylko dzwon z innej wsi, Schönfeld w powiecie złotowskim. [21](https://de.wikipedia.org/wiki/Dransfeld) Rozstrzygnąć mogłaby tylko tamtejsza parafia.
+W czasie drugiej wojny światowej z kościoła zabrano dzwon. Polskie opracowania piszą, że odnalazł się w porcie w Hamburgu, na „cmentarzysku dzwonów”. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) Dziś ma wisieć na wieży kościoła w Dransfeld koło Getyngi. To samo podaje opracowanie niemieckie. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [20](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/schlochau) Niemiecka Wikipedia zna w Dransfeld tylko dzwon z innej wsi, Schönfeld w powiecie złotowskim. [21](https://de.wikipedia.org/wiki/Dransfeld) Rozstrzygnąć mogłaby tylko tamtejsza parafia.
 
 ### Cztery wozy Wolfów
 
@@ -372,7 +390,7 @@ Jeńców przysłał najpewniej [obóz w Czarnem](https://adamzorib.github.io/cz
 
 Drugi rozkaz przyszedł nagle. W dwadzieścia minut siedzieli na wozach. Następnego dnia zobaczyli z daleka łunę. „Bukowo się pali”, powiedział dziadek. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
-### 24 lutego 1945 roku
+### Walka o wieś, 24 lutego 1945 roku
 
 20 lutego radziecka dywizja stanęła na linii Wierzchowo–Bukowo–Debrzno. Czwartego dnia, po prawie godzinie ostrzału, ruszył szturm. Generał Chariton Chudałow zapamiętał, że domy były tu murowane, o grubych ścianach, i przygotowane do obrony. Kazał więc podciągnąć ciężkie haubice. W czasie walki zaczął padać gęsty mokry śnieg. [65](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemcy okopali się wzdłuż torów. Według artykułu na stronie wsi zginęło tu około 28 żołnierzy radzieckich, a rannych Niemców dobijano. [23](https://www.bukowowies.pl/index.php/2018/05/28/wyzwolenie-bukowa-1945/)
 
@@ -382,25 +400,25 @@ Niemiecki Czerwony Krzyż wydał po wojnie listę zaginionych. Są na niej dwaj 
 
 ## Od 1945 · Siódmy dyrektor i karuzela
 
-### Pięćdziesiąt siedem rodzin
+### Nowi mieszkańcy
 
 We wrześniu 1947 roku mieszkały tu 53 rodziny polskie i cztery ukraińskie. [68](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Nazwa Bukowo nie była wymyślona po wojnie. Podawał ją już polski skorowidz z 1920 roku, obok formy Bukolc. [67](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
 
 ### Kafle w dziecięcym wózku
 
-W drugiej połowie grudnia 1947 roku drogą ze Starego Gronowa szedł starszy człowiek. Pchał dziecięcy wózek z walizką. Witold Wojtkiewicz wiózł na stację w Bukowie pierwsze kafle ze swojej kaflarni. Miał do przejścia około pięciu kilometrów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) Wózek zostawił przy stacji. Całą tę historię opowiada [kronika Starego Gronowa](https://adamzorib.github.io/stare-gronowo/).
+W drugiej połowie grudnia 1947 roku drogą ze Starego Gronowa szedł starszy człowiek. Pchał dziecięcy wózek z walizką. Witold Wojtkiewicz wiózł na stację w Bukowie pierwsze kafle ze swojej kaflarni. Miał do przejścia około pięciu kilometrów. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717) Wózek zostawił przy stacji. Całą tę historię opowiada [kronika Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#walizka).
 
 ![Stacja, na którą dojechał wózek z kaflami](assets/dworzec.webp)
 
 Budynek stacji Bukowo Człuchowskie w lipcu 2009 roku. Zdjęcie: Marcinekk2, CC BY-SA 4.0, Wikimedia Commons, pomniejszone. [83](https://commons.wikimedia.org/wiki/File:Bukowo_Cz%C5%82uchowkie_pkp.JPG)
 
-### Najpierw węgiel, potem reszta
+### Nowy dyrektor pegeeru
 
 Przy torach, tuż koło stacji, leżał [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) Bukowo Człuchowskie. W roku 1964/65 stracił 670 tysięcy złotych. W grudniu 1964 roku kierownictwo objął Franciszek Skajewski. „Dyrektor ledwie przyszedł, już się zaczął starać o węgiel dla nas”, mówili w oborze robotnicy. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
 Ułożono drogę, wyremontowano mieszkania, posadzono topole, żeby chroniły domy przed iskrami z parowozów. Dyrektor nie miał rolniczego wykształcenia. „Pracownika można przekonać tylko w polu i na podwórzu”, tłumaczył. A w oborze powiedziano o nim: „Jak dyrektor zwróci się do pracownika po ludzku, to pracownik tak samo”. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
 
-### „Kiedy będzie huśtawka?”
+### Karuzela w magazynie
 
 W marcu 1967 roku był już zysk, 488 tysięcy złotych. I nagroda dla jednego z trzech najlepszych gospodarstw w województwie. Ludzie pytali, po ile wypadnie na kieszeń. „Człowieku, co ci do głowy przychodzi? Ani grosza. Kupimy sprzęt do gabinetów”, odpowiadał mechanik Stefan Guzik. Chodziło o gabinety lekarskie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
@@ -414,7 +432,13 @@ Oborowy Leks przyjechał do Płonicy w 1954 roku aż z Nowej Huty. Inni z te
 
 Zimą 1969 roku dzieci z PGR w Płonicy jeździły do szkoły krytym wozem, który chronił od deszczu i śniegu. Wszyscy uczniowie w Bukowie nazywali go dyliżansem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
-Szkoła miała wtedy nowy budynek, z grudnia 1966 roku. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) W sierpniu 1970 roku skończono w nim malowanie. Reporter zapisał: „Wnętrze szkoły schludne, ale… dachy przeciekają”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577)
+### Nowa szkoła
+
+W grudniu 1966 roku szkoła w Bukowie dostała nowy budynek. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) W sierpniu 1970 roku skończono w nim malowanie. Reporter zapisał: „Wnętrze szkoły schludne, ale… dachy przeciekają”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577)
+
+### Świetlica w pegeerze
+
+W czerwcu 1970 roku świetlica PGR dostała jedno z trzech równych pierwszych miejsc wśród świetlic i wiejskich domów kultury w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70519)
 
 W grudniu 1970 roku gazeta pochwaliła PGR w Bukowie. Już drugi rok działała tam świetlica dla dzieci po lekcjach, otwarta codziennie od piętnastej. Przychodziło około pięćdziesięciu dzieci. W takich świetlicach nauczyciele pomagali odrabiać lekcje. Każde dziecko dostawało mleko i bułki. Zapłacono za to z pieniędzy, które załoga miała na premie. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670)
 
@@ -422,15 +446,15 @@ W grudniu 1970 roku gazeta pochwaliła PGR w Bukowie. Już drugi rok działa�
 
 W 1970 roku Związek Młodzieży Wiejskiej i pismo „Plon” urządziły konkurs dla zespołów młodych rolników. W województwie koszalińskim zgłosiło się 138 zespołów, ponad tysiąc osób. Zespół z Bukowa dostał drugą nagrodę w kraju, pięć tysięcy złotych. Miał dwunastu członków. Według gazety był jednym z najstarszych w województwie i wyróżniał się w uprawie i nawożeniu nowych odmian zbóż. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70684)
 
-W styczniu 1973 roku gazeta podała, że Bukowo znów jest w czołówce. Tym razem zajęło trzecie miejsce w Polsce. Startowało ponad tysiąc zespołów. Nagroda wyniosła trzy tysiące złotych, a dwie osoby z zespołu zaproszono na obóz do Warszawy. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71391)
+W listopadzie 1970 roku młodzież z PGR Bukowo wygrała wojewódzki konkurs „Działamy na rzecz ludowej obronności”. Startowało prawie pięćset kół Związku Młodzieży Wiejskiej. Program obejmował między innymi historię wojny i naukę samoobrony. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680) Rok później w pierwszej dziesiątce było koło „Bukowo Wieś”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
 
-W 1970 roku nagradzano też pegeer. W czerwcu jego świetlica dostała jedno z trzech równych pierwszych miejsc wśród świetlic i wiejskich domów kultury w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70519) W listopadzie młodzież z PGR Bukowo wygrała wojewódzki konkurs „Działamy na rzecz ludowej obronności”. Startowało prawie pięćset kół Związku Młodzieży Wiejskiej. Program obejmował między innymi historię wojny i naukę samoobrony. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680) Rok później w pierwszej dziesiątce było koło „Bukowo Wieś”. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
+W styczniu 1973 roku gazeta podała, że Bukowo znów jest w czołówce konkursu młodych rolników. Tym razem zajęło trzecie miejsce w Polsce. Startowało ponad tysiąc zespołów. Nagroda wyniosła trzy tysiące złotych, a dwie osoby z zespołu zaproszono na obóz do Warszawy. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71391)
 
 ### Owies pana Zubki
 
 W niedzielę 15 sierpnia 1971 roku młodzież ze Związku Młodzieży Wiejskiej poszła w pole. Ustawiała snopki owsa u Michała Zubki, który miał 75 lat. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
-### Centrala bez połączenia
+### Wichura z 1981 roku
 
 W poniedziałek 2 listopada 1981 roku nad województwem przeszła wichura. Gazeta podała, że odcięła wiejską centralę telefoniczną w Bukowie. Zerwała też linię między Człuchowem a [Debrznem](https://adamzorib.github.io/debrzno/). Debrzno łączyło się ze Słupskiem przez Złotów. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622) Gminy gazeta nie dopisała. Wymieniła obok Człuchów i Debrzno, więc to najpewniej nasze Bukowo.
 
@@ -456,7 +480,7 @@ W styczniu 2001 roku gazeta opisała koło gospodyń w Bukowie, które niedaw
 
 W sobotę 28 lipca na wiejskim festynie przekazano mieszkańcom nowe boisko. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Drużyna Tęcza grała przedtem dwa kilometry dalej, na terenie Bukowa Stacji Kolejowej. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
 
-### 650 lat
+### Jubileusz 650 lat wsi
 
 W czerwcu 2002 roku wieś obchodziła rocznicę dokumentu Goswina. Prawie stu ludzi pobiegło na dwa kilometry, był pokaz karate i pokaz strażaków. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402) Marian Fryda napisał na tę okazję książkę o Bukowie i Mosinach. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
 
@@ -464,17 +488,23 @@ W czerwcu 2002 roku wieś obchodziła rocznicę dokumentu Goswina. Prawie stu 
 
 W listopadzie 2002 roku gazeta odwiedziła szkołę w Bukowie. Uczyło się w niej 130 dzieci, także z [Płonicy](https://adamzorib.github.io/plonica/), [Mosin](https://adamzorib.github.io/mosiny/), [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Dębnicy](https://adamzorib.github.io/debnica/). Jako jedyną w powiecie wyróżniono ją w ogólnopolskim konkursie za program „Zieleń wokół nas”. Za dwa tysiące złotych nagrody miał powstać ogródek skalny. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435)
 
-Uczniowie dali nauczycielom własne Oskary. „Mikrofon roku” dostała nauczycielka, którą było słychać wszędzie. „Szwajcarski zegarek” przyznano za punktualność. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W styczniu 2005 roku gmina planowała, że szkoła zostanie filią podstawówki w Wierzchowie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) W czerwcu 2006 roku gazeta nazwała ją już „oddział w Bukowie”. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81587)
+Uczniowie dali nauczycielom własne Oskary. „Mikrofon roku” dostała nauczycielka, którą było słychać wszędzie. „Szwajcarski zegarek” przyznano za punktualność. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435)
 
 ### Pościg po śladach
 
 W grudniu 2002 roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. Był wart pół miliona złotych. Policjanci pojechali po śladach na śniegu, a radio podawało komunikaty. Słuchacze dzwonili i mówili, którędy jedzie. Blokada stanęła dopiero koło Zapcenia, w powiecie bytowskim. Traktorzysta skręcił w pole, przejechał jeszcze dwa albo trzy kilometry i uciekł pieszo. Ciągnik wrócił. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
+
+### Szkoła filią Wierzchowa
+
+W styczniu 2005 roku gmina planowała, że szkoła w Bukowie zostanie filią podstawówki w Wierzchowie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) W czerwcu 2006 roku gazeta nazwała ją już „oddział w Bukowie”. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81587)
 
 ### Kulig za kasztany
 
 Jesienią 2005 roku uczniowie z Bukowa i [Wierzchowa](https://adamzorib.github.io/wierzchowo/#zoledzie2005) już trzeci raz zbierali kasztany i żołędzie dla leśnych zwierząt. Uzbierali prawie 2,4 tony. Klasa IV b z Bukowa przyniosła 220 kilogramów. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) Myśliwi z koła „Szarak” dodawali je do karmy w paśnikach. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) Dwie klasy, które zebrały najwięcej, miały w nagrodę jechać na kulig. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) W 2006 roku klasa VI b z Bukowa przyniosła 291 kilogramów i zajęła drugie miejsce. Miała więc zimą jechać na kulig. Szkoły dostały dwa rowery, jeden dla Wierzchowa, drugi dla Bukowa. Dzieci miały na nich ćwiczyć przed egzaminem na kartę rowerową. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
 
 Po zbiórce z 2007 roku kuligu nie było, bo zabrakło śniegu. Myśliwi zrobili zamiast niego lekcję przyrody i ognisko. W październiku 2008 roku zebrano już ponad tonę, a zbiórka jeszcze trwała. Kasztany same spadały wtedy na ziemię. Wcześniej trzeba je było strącać. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
+
+### Koło myśliwych „Szarak”
 
 Koło „Szarak” założono 6 lipca 1948 roku. Na pierwszym zebraniu było dziewiętnastu myśliwych. Przedtem, jak mówił prezes koła, myśliwi polowali w całym powiecie człuchowskim. Nazwę „Szarak” zarejestrowano w 1960 roku. W 2008 roku było to najstarsze koło w okręgu słupskim. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
 
@@ -512,6 +542,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 XII 1762** — Jan i Ewa Prybowie nie muszą już chodzić na szarwark. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
+**1772–1773** — Pierwszy pruski spis: 226 mieszkańców. [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html)
+
 **1789** — 22 domy z kominami, folwark i kościół. [26](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=168)
 
 **1805** — Szkołę obejmuje Martin Müller. [29](https://www.digitale-sammlungen.de/de/view/bsb11575738?page=194)
@@ -532,12 +564,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 V 1845** — Pożar, przy którym pomaga Zeller z Człuchowa. [105](https://www.digitale-sammlungen.de/de/view/bsb10014917?page=433)
 
-**17 IV 1861** — Büttner zamawia dla siostry ekstrakt słodowy. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HCSCGR65MCYNVEY6SDM3IME4HTAI3CTK?issuepage=8)
-
-**14 XI 1868** — Sieg szuka Antona Schulza przez gazetę. [39](https://www.digitale-sammlungen.de/de/view/bsb10000679?page=1676)
-
-**30 XI 1869** — Na sprzedaż karczma przy planowanym przystanku. [41](https://archive.org/details/pbc.gda.pl.Nr_051_2_75474/page/n7/mode/1up)
-
 **I 1870** — Gazeta opisuje śmierć siedemnastolatki od czadu. [42](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77284367/page/n2/mode/1up)
 
 **1 XII 1871** — Spis: 614 osób i 60 domów. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
@@ -549,8 +575,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **29 II 1884** — Döpke zostaje przysięgłym w Chojnicach. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2)
 
 **8 VIII 1886** — Otwarcie telegrafu na poczcie. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426)
-
-**15 V 1887** — Hoppe dziękuje w gazecie za pigułki. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up)
 
 **2 VII 1891** — Płonie sześć domów. [51](https://archive.org/details/dlibra.bibliotekaelblaska.pl.155.11238533/page/n1/mode/1up)
 
@@ -568,15 +592,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 XI 1900** — Pociąg rozbija wóz przy stacji. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
 
-**II 1906** — Weise sprzedaje pięć odmian kartofli do sadzenia. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDYLW5MQ736BZT6KFUUYZ74Z3JF2UHEZ?issuepage=15)
-
 **13 IX 1912** — Manewry wojska koło Bukowa. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
-**IX 1912** — Gazeta: Büttner sprzedaje majątek Fischerowi za 260 000 marek. W grudniu podaje już innego kupca. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
-
-**29 X 1912** — Gazeta: majątek kupił Polak z powiatu wyrzyskiego. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4)
-
-**XII 1912** — Gazeta podaje innego kupca, Bohna. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
+**IX 1912** — Gazeta: Büttner sprzedaje majątek Fischerowi. W grudniu podaje już innego kupca, Bohna. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
 
 **7 VII 1913** — Koło wsi ląduje balon wojskowy z Torunia. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
 
@@ -598,7 +616,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1947** — Pierwsze kafle ze Starego Gronowa jadą na stację. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65717)
 
+**1949** — Rozbiórka zniszczonego kościoła. [17](http://archiwum.ugczluchow.pl/rys-historyczny-bukowo.html)
+
 **XII 1964** — PGR przejmuje Franciszek Skajewski. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66196)
+
+**XII 1966** — Nowy budynek szkoły. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
 **III 1967** — Gazeta opisuje łaźnię, klub i karuzelę. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
@@ -608,23 +630,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1970** — Młodzi rolnicy z Bukowa z drugą nagrodą w kraju. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70684)
 
-**9 XI 1970** — Gazeta podaje, że koło młodzieży z PGR wygrało wojewódzki konkurs. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680)
-
 **XII 1970** — Gazeta chwali świetlicę dla dzieci w PGR. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670)
-
-**15 VIII 1971** — Młodzież ustawia owies u Michała Zubki. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
-
-**X 1971** — Koło „Bukowo Wieś” w pierwszej dziesiątce konkursu o obronności. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272)
-
-**2 XI 1981** — Wichura odcina centralę telefoniczną, najpewniej w tym Bukowie. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
 
 **24 VI 1986** — Poświęcenie nowego kościoła. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
-**20 II 2000** — Spóźniony święty Mikołaj rozdaje paczki. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59844)
-
 **X 2000** — Gazeta opisuje osadę Mirogniew. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59936)
-
-**I 2001** — Koło gospodyń ma klub fitness w świetlicy. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
 
 **28 VII 2001** — Nowe boisko. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
 
@@ -634,7 +644,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 2002** — Pościg za skradzionym ciągnikiem. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
 
-**XI 2005** — Gazeta: uczniowie zebrali prawie 2,4 tony kasztanów i żołędzi. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
+**I 2005** — Gmina planuje, że szkoła zostanie filią podstawówki w Wierzchowie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767)
 
 **2010** — Szkoła dostaje pompę ciepła. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
