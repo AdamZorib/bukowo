@@ -1184,7 +1184,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2: początek procesu w Chojnicach i lista przysięgłych, wśród nich Döpke z „Buchholz”. — Odczyt ze skanu · XII 2026
 
 121. [Ruhrorter Zeitung, 8 III 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) · DE  
-   S. 2: prokurator żądał winy wszystkich, wszyscy są uniewinnieni. — Tekst rozpoznany maszynowo · XII 2026
+   S. 2: prokurator żądał winy wszystkich, wszyscy są uniewinnieni. — Odczyt ze skanu · XII 2026
 
 122. [Der Reichsbote, 3 V 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YI73PQIN2D3U4C2KBS223BNL4KFZZWZW?issuepage=3) · DE  
    S. 3, za gazetą „Germania”: opowieść budowniczego maszyn z Człuchowa. Gazeta podaje ją bez sprawdzenia. — Odczyt ze skanu · XII 2026
