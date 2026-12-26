@@ -74,6 +74,8 @@ Starosta Bartłomiej Tylicki i młynarz Szymon Jeska. Druk z 1935 roku. [10](
 
 Do tego dochodziły zwykłe obowiązki młynarzy: karmić psy myśliwskie i utuczyć wieprza. Jeska miał jednak zabezpieczenie. Na budowę zapisano mu 200 florenów i dopóki ktoś mu ich nie odda, nie wolno mu zabrać młyna. Rok później potwierdził to w Wilnie król Zygmunt III. [10](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Tak zaczął się Nowy Młyn, po niemiecku Neumühl. Najpewniej to on spłonął w latach dwudziestych XVIII wieku, a stał już w nim także folusz, czyli maszyna do ubijania sukna. [15](https://polona.pl/preview/2a4d8dfa-6443-4eb0-b336-eebccde3c317)
 
+Według strony internetowej wsi w 1624 roku młyn prowadził syn Szymona, Mateusz. Ta sama strona podaje, że młyn przestał działać w 1910 roku, a ostatnim właścicielem był baron Knigge. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
+
 ### Trzech z osiemnastu
 
 W 1664 roku, po wojnie ze Szwedami, urzędnicy zapisali: „Gburow w tej wsi bywało 18, teraz tylko 3”. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był gospodarz na dużym polu. Pozostałe gospodarstwa „pusto leżą”. W pustych chłopskich domach zamieszkało sześciu ogrodników. Z trzech karczem dwie stały puste. Był też kowal, „przychodzień”, który płacił zamkowi za węgiel. [12](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
@@ -199,6 +201,10 @@ Spis z 1871 roku podaje 614 mieszkańców i 60 domów. Ewangelików było 348
 Urząd kolejowy Rzeszy ogłasza otwarcie przystanku Buchholz. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
 Rok później przy torach mieszkało szesnaście osób, sami kolejarze z rodzinami. Pocztowy podręcznik dodaje, że ziemia jest tam ciężka i zimna. [45](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914) W 1886 roku na poczcie przy przystanku założono telegraf. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426) Rok wcześniej powiat dostał dopłatę na szosę z Mosin do stacji. Miała 3519 metrów, a dopłata wynosiła pięć marek za metr. [54](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
+
+### Siedem łąk z listy
+
+W maju 1878 roku urzędowa gazeta wydrukowała statut związku łąkowego z [Dębnicy](https://adamzorib.github.io/debnica/#laki1878). Gospodarze z kilku wsi chcieli osuszyć łąki nad Kamionką. Na liście jest też siedem działek z Bukowa. Należały do Alberta Dobbersteina, Hoppego, Klepsa, wdowy Bonnin, Stranza, Kujohta i Fedtkego. [142](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0) Może to ten sam Hoppe, który dziewięć lat później dziękował za pigułki.
 
 ### Döpke wśród przysięgłych
 
@@ -340,7 +346,7 @@ W 1925 roku Bukowo miało 812 mieszkańców i 80 domów. W żadnym innym zna
 
 ### Mleko i jajka
 
-27 lutego 1923 roku rolnicy z Bukowa podpisali statut spółdzielni mleczarskiej. W zarządzie byli właściciele gospodarstw: Otto Janke, Dietrich Adolphi i Eilers, najpewniej ten sam, którego spis telefonów nazywa Ellersem. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) Spółdzielnia zajmowała się też jajkami. Wiemy to stąd, że w statucie z 16 maja 1936 roku to zadanie skreślono. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YL4ZXCAOR3JU55P7R5LR76IKF7A7XXBL?issuepage=17)
+27 lutego 1923 roku rolnicy z Bukowa podpisali statut spółdzielni mleczarskiej. W zarządzie byli właściciele gospodarstw: Otto Janke, Dietrich Adolphi i Eilers, najpewniej ten sam, którego spis telefonów nazywa Ellersem. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) Janke odszedł właśnie z zarządu innej mleczarni, przy dworcu w [Wierzchowie](https://adamzorib.github.io/wierzchowo/). Sąd zapisał to 6 marca. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGSSMEY6QNMQFPEQ7G7VXQXMUQZ2YIXC?issuepage=28) Spółdzielnia zajmowała się też jajkami. Wiemy to stąd, że w statucie z 16 maja 1936 roku to zadanie skreślono. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YL4ZXCAOR3JU55P7R5LR76IKF7A7XXBL?issuepage=17)
 
 W sierpniu i we wrześniu 1938 roku członkowie na dwóch zebraniach postanowili spółdzielnię rozwiązać. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDQM2LRGAKAW6Y7SNYNCJJKCC3TH6TCL?issuepage=16) Dlaczego i dokąd woziło się potem mleko, nie wiemy.
 
@@ -522,6 +528,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 V 1877** — Otwarcie przystanku kolejowego. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
+**V 1878** — Statut związku łąkowego, na liście siedem działek z Bukowa. [142](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0)
+
 **29 II 1884** — Döpke zostaje przysięgłym w Chojnicach. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2)
 
 **8 VIII 1886** — Otwarcie telegrafu na poczcie. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426)
@@ -546,9 +554,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1906** — Weise sprzedaje pięć odmian kartofli do sadzenia. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDYLW5MQ736BZT6KFUUYZ74Z3JF2UHEZ?issuepage=15)
 
-**IX 1912** — Büttner sprzedaje majątek Fischerowi. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
-
 **13 IX 1912** — Manewry wojska koło Bukowa. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+**IX 1912** — Büttner sprzedaje majątek Fischerowi za 260 000 marek. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
 
 **XII 1912** — Gazeta podaje innego kupca, Bohna. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
 
@@ -1219,6 +1227,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [Deutscher Reichsanzeiger, 25 X 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDQM2LRGAKAW6Y7SNYNCJJKCC3TH6TCL?issuepage=16) · DE  
    S. 16: spółdzielnia rozwiązana uchwałami z 26 sierpnia i 24 września. — Odczyt ze skanu · XII 2026
+
+142. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 22, 29 V 1878](https://archive.org/details/pbc.gda.pl.Nr_22_74370/page/n0) · DE  
+   S. 129–130: statut związku łąkowego z Dębnicy z 13 IV 1878, na liście siedem działek z Buchholz z nazwiskami. Dwa nazwiska ze skanu, pięć z tekstu maszynowego. — Tekst rozpoznany maszynowo · XII 2026
+
+143. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGSSMEY6QNMQFPEQ7G7VXQXMUQZ2YIXC?issuepage=28) · DE  
+   S. 28, rejestr spółdzielni, nr 38: Otto Janke z Buchholz odszedł z zarządu mleczarni „Dworzec Firchau”, wpis z 6 III 1923. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
