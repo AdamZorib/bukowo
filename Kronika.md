@@ -626,7 +626,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 226 | Pierwszy pruski spis. [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) |
 | 1818 | 275 | 43 domy z kominami. [28](https://www.digitale-sammlungen.de/de/view/bsb10000945?page=209) [19](https://poewangelicku.pl/przewodnik/dziedzictwo/bukowo-cmentarz.html) |
-| przed 1867 | 524 | 53 domy. 279 ewangelików, 235 katolików. Druk z 1868 roku. [40](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1864 | 524 | 53 domy. 279 ewangelików, 235 katolików. Druk z 1868 roku. [40](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
 | 1867 | 575 | Spis powszechny. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 614 | 60 domów. 348 ewangelików, 262 katolików, 4 Żydów. [43](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 773 | 69 domów. 409 ewangelików, 364 katolików. [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
