@@ -338,6 +338,12 @@ Skrót „Zollhs.” oznacza dom celny. Granica z Polską biegła rzeką po pra
 
 W 1925 roku Bukowo miało 812 mieszkańców i 80 domów. W żadnym innym znanym nam spisie nie było ich więcej. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/) Do 1930 roku wieś szybko się rozwijała. Działały tu mleczarnia, sklep, restauracja, rymarz, kowal, krawiec, kołodziej i dwaj szewcy. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) Gminą kierował Otto Janke, ten od numeru 13 albo ktoś z jego rodziny. [60](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1928/165/) [61](https://www.digitale-bibliothek-mv.de/viewer/image/PPN823396088_1931/170/)
 
+### Mleko i jajka
+
+27 lutego 1923 roku rolnicy z Bukowa podpisali statut spółdzielni mleczarskiej. W zarządzie byli właściciele gospodarstw: Otto Janke, Dietrich Adolphi i Eilers, najpewniej ten sam, którego spis telefonów nazywa Ellersem. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) Spółdzielnia zajmowała się też jajkami. Wiemy to stąd, że w statucie z 16 maja 1936 roku to zadanie skreślono. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YL4ZXCAOR3JU55P7R5LR76IKF7A7XXBL?issuepage=17)
+
+W sierpniu i we wrześniu 1938 roku członkowie na dwóch zebraniach postanowili spółdzielnię rozwiązać. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDQM2LRGAKAW6Y7SNYNCJJKCC3TH6TCL?issuepage=16) Dlaczego i dokąd woziło się potem mleko, nie wiemy.
+
 ### Trzech nauczycieli
 
 W 1927 roku do wspólnej szkoły chodziło 109 dzieci, 66 ewangelickich i 43 katolickich. Nauczycieli było trzech, jeden ewangelik i dwaj katolicy. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
@@ -553,6 +559,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 IX 1914** — Pierwszy ranny ze wsi na liście strat. [59](https://doi.org/10.5281/zenodo.18330751)
 
 **1917** — Druk podaje karę dla Emila Bohna za karmienie zwierząt zbożem. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78)
+
+**27 II 1923** — Statut spółdzielni mleczarskiej. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38)
 
 **1925** — 812 mieszkańców, najwięcej ze znanych nam spisów. [63](http://web.archive.org/web/2016/http://gemeinde.buchholz.kreis-schlochau.de/)
 
@@ -1202,6 +1210,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Głos Koszaliński / Głos Słupski, 11 X 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71272) · PL  
    S. 2: wyniki wojewódzkiego konkursu kół Związku Młodzieży Wiejskiej. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Deutscher Reichsanzeiger, 22 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7MZAZUYBSW45DWSH2BLI35TTXIHBRORD?issuepage=38) · DE  
+   S. 38: wpis spółdzielni mleczarskiej w Bukowie, zasady i zarząd. — Odczyt ze skanu · XII 2026
+
+140. [Deutscher Reichsanzeiger, 30 IX 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YL4ZXCAOR3JU55P7R5LR76IKF7A7XXBL?issuepage=17) · DE  
+   S. 17: nowy statut i nazwa, spółdzielnia nie zajmuje się już jajami. — Odczyt ze skanu · XII 2026
+
+141. [Deutscher Reichsanzeiger, 25 X 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KDQM2LRGAKAW6Y7SNYNCJJKCC3TH6TCL?issuepage=16) · DE  
+   S. 16: spółdzielnia rozwiązana uchwałami z 26 sierpnia i 24 września. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
