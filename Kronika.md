@@ -268,7 +268,7 @@ W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna cent
 
 Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
-We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem.
+We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. W listopadzie 1913 roku majątek w Bukowie przeszedł od Bohna do kupca Jacoba z Piły za 300 000 marek. Tym razem gazeta podała 500 mórg. Ziemię miano podzielić. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem. Nazwano go wtedy właścicielem dóbr z Bukowa. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78) Dlaczego, skoro w 1913 roku przepisał majątek na Jacoba, nie wiemy.
 
 W grudniu 1914 roku gmina dostała 200 marek na nową sikawkę. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2)
 
@@ -281,6 +281,8 @@ Po siedmiu godzinach wylądowali koło Bukowa, „bardzo gładko”. Gazeta doda
 ![„Freifahrt des Ballons »Wanderfalk«”](assets/u_balon1913.webp)
 
 Po polsku: lot balonu „Sokół wędrowny”. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
+
+Rok wcześniej pod wsią ćwiczyli żołnierze. 13 września 1912 roku, w czasie wielkich manewrów, „czerwoni” szli od strony Człuchowa, Dębnicy, Mosin i Bukowa. Odrzucili „niebieskich” aż za [Uniechów](https://adamzorib.github.io/uniechow/). [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) Więcej o tym dniu jest w [kronice Biskupnicy](https://adamzorib.github.io/biskupnica/#manewry1912).
 
 ### Wojna
 
@@ -363,6 +365,8 @@ Oborowy Leks przyjechał do Płonicy w 1954 roku aż z Nowej Huty. Inni z te
 Zimą 1969 roku dzieci z PGR w Płonicy jeździły do szkoły krytym wozem, który chronił od deszczu i śniegu. Wszyscy uczniowie w Bukowie nazywali go dyliżansem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
 Szkoła miała wtedy nowy budynek, z grudnia 1966 roku. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) W sierpniu 1970 roku skończono w nim malowanie. Reporter zapisał: „Wnętrze szkoły schludne, ale… dachy przeciekają”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577)
+
+W grudniu 1970 roku gazeta pochwaliła PGR w Bukowie. Już drugi rok działała tam świetlica dla dzieci po lekcjach, otwarta codziennie od piętnastej. Przychodziło około pięćdziesięciu dzieci. W takich świetlicach nauczyciele pomagali odrabiać lekcje. Każde dziecko dostawało mleko i bułki. Zapłacono za to z pieniędzy, które załoga miała na premie. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670)
 
 ### Dwunastu młodych rolników
 
@@ -468,9 +472,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1912** — Büttner sprzedaje majątek Fischerowi. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
 
+**13 IX 1912** — Manewry wojska koło Bukowa. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
 **XII 1912** — Gazeta podaje innego kupca, Bohna. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
 
 **7 VII 1913** — Koło wsi ląduje balon wojskowy z Torunia. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
+
+**XI 1913** — Bohn przepisuje majątek na kupca Jacoba z Piły. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5)
 
 **15 IX 1914** — Pierwszy ranny ze wsi na liście strat. [59](https://doi.org/10.5281/zenodo.18330751)
 
@@ -493,6 +501,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1969** — Dzieci z Płonicy jeżdżą „dyliżansem”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
 **XI 1970** — Młodzi rolnicy z Bukowa z drugą nagrodą w kraju. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70684)
+
+**XII 1970** — Gazeta chwali świetlicę dla dzieci w PGR. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670)
 
 **15 VIII 1971** — Młodzież ustawia owies u Michała Zubki. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
@@ -1030,6 +1040,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [Głos Słupski, nr 3 z 3 I 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71391) · PL  
    Konkurs młodych rolników: III miejsce w kraju dla zespołu z Bukowa w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+115. [„Die Presse”, Toruń, nr 219, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) · DE  
+   Opis manewrów z 13 września: „czerwoni” idą od Człuchowa, Dębnicy, Mosin i Bukowa — Odczyt ze skanu · XII 2026
+
+116. [„Die Presse”, Toruń, nr 269, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) · DE  
+   Wiadomości z powiatu z 13 listopada: Bohn przepisuje majątek w Bukowie na kupca Jacoba z Piły — Odczyt ze skanu · XII 2026
+
+117. [Głos Koszaliński, nr 350 z 17 XII 1970, s. 5](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670) · PL  
+   Świetlica dla dzieci w PGR Bukowo — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
