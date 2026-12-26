@@ -476,6 +476,8 @@ Jesienią 2005 roku uczniowie z Bukowa i [Wierzchowa](https://adamzorib.github
 
 Po zbiórce z 2007 roku kuligu nie było, bo zabrakło śniegu. Myśliwi zrobili zamiast niego lekcję przyrody i ognisko. W październiku 2008 roku zebrano już ponad tonę, a zbiórka jeszcze trwała. Kasztany same spadały wtedy na ziemię. Wcześniej trzeba je było strącać. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
 
+Koło „Szarak” założono 6 lipca 1948 roku. Na pierwszym zebraniu było dziewiętnastu myśliwych. Przedtem, jak mówił prezes koła, myśliwi polowali w całym powiecie człuchowskim. Nazwę „Szarak” zarejestrowano w 1960 roku. W 2008 roku było to najstarsze koło w okręgu słupskim. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576)
+
 ### Wieś dziś
 
 W 2010 roku szkoła dostała ogrzewanie z wnętrza ziemi. Wywiercono dziewięć otworów, każdy na 116 metrów. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) W 2021 roku w samym Bukowie mieszkały 173 osoby. Osadę przy stacji liczy się osobno. [25](https://www.citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w_gm_w_/0742747__bukowo/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
@@ -1271,6 +1273,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 149. [„Die Presse”, Toruń, nr 238, X 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_238_170231/page/n7) · DE  
    Terminy przymusowych licytacji w Prusach Zachodnich w październiku 1917 roku. — Odczyt ze skanu · XII 2026
+
+150. [„Dziennik Człuchowski”, 12 IX 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82576) · PL  
+   S. 8: sześćdziesiąt lat koła łowieckiego „Szarak”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
