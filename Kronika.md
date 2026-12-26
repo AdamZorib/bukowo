@@ -26,7 +26,7 @@ Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). 
 
 Goswin mógł łowić ryby w stawie Dampnitz, ale tylko w wyznaczonej części. Żeby nikt się nie pomylił, usypano kopiec z ziemi. Dokument mówi wprost, że jest nowy. Środka nurtu nie wolno było zajmować ani zagradzać. Miał być wspólny dla wszystkich, którym komtur pozwolił tam łowić. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Staw należał do ludzi z Dampnitz, czyli z [Dębnicy](https://adamzorib.github.io/debnica/). Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty Płonicy, wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę [Mosin](https://adamzorib.github.io/mosiny/), aż do starej przegrody w wodzie. Tam połów się kończył i tam usypano kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Staw należał do ludzi z Dampnitz, czyli z Dębnicy. Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty Płonicy, wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę Mosin, aż do starej przegrody w wodzie. Tam połów się kończył i tam usypano kopiec. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Człowiek, któremu przepadł sąd
 
@@ -192,7 +192,7 @@ Spis z 1871 roku podaje 614 mieszkańców i 60 domów. Ewangelików było 348
 
 ### Przystanek
 
-15 maja 1877 roku otwarto przystanek Buchholz, między Lipką a [Wierzchowem](https://adamzorib.github.io/wierzchowo/). Zatrzymywały się tu pociągi osobowe. Towar można było nadać tylko całymi wagonami. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
+15 maja 1877 roku otwarto przystanek Buchholz, między Lipką a Wierzchowem. Zatrzymywały się tu pociągi osobowe. Towar można było nadać tylko całymi wagonami. [44](https://www.digitale-sammlungen.de/de/view/bsb11352353?page=300)
 
 ![Trzy wiersze o kolei](assets/przystanek1877.webp)
 
@@ -258,7 +258,7 @@ Wiadomość z Człuchowa w gazecie „Der Gesellige”. [53](https://archive.o
 
 ### Dwa strzały na torach
 
-W marcu 1900 roku dróżnik Jakobitz z Rosenberga znalazł pękniętą szynę. Było to na odcinku między Bukowem a Lipką, przy lesie miejskim [Debrzna](https://adamzorib.github.io/debrzno/). Szpara była szeroka, a pociąg miał zaraz nadjechać. Jakobitz wyszedł mu daleko naprzeciw i krzyczał. Maszynista go nie usłyszał. Wtedy dróżnik dwa razy strzelił na znak i pociąg stanął. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
+W marcu 1900 roku dróżnik Jakobitz z Rosenberga znalazł pękniętą szynę. Było to na odcinku między Bukowem a Lipką, przy lesie miejskim Debrzna. Szpara była szeroka, a pociąg miał zaraz nadjechać. Jakobitz wyszedł mu daleko naprzeciw i krzyczał. Maszynista go nie usłyszał. Wtedy dróżnik dwa razy strzelił na znak i pociąg stanął. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
 
 Wezwani robotnicy szybko naprawili to miejsce i pociąg powoli przejechał. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
 
@@ -410,17 +410,41 @@ W 1970 roku Związek Młodzieży Wiejskiej i pismo „Plon” urządziły kon
 
 W styczniu 1973 roku gazeta podała, że Bukowo znów jest w czołówce. Tym razem zajęło trzecie miejsce w Polsce. Startowało ponad tysiąc zespołów. Nagroda wyniosła trzy tysiące złotych, a dwie osoby z zespołu zaproszono na obóz do Warszawy. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71391)
 
+W 1970 roku nagradzano też pegeer. W czerwcu jego świetlica dostała jedno z trzech równych pierwszych miejsc wśród świetlic i wiejskich domów kultury w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70519) W listopadzie młodzież z PGR Bukowo wygrała wojewódzki konkurs „Działamy na rzecz ludowej obronności”. Startowało prawie pięćset kół Związku Młodzieży Wiejskiej. Program obejmował między innymi historię wojny i naukę samoobrony. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680)
+
 ### Owies pana Zubki
 
 W niedzielę 15 sierpnia 1971 roku młodzież ze Związku Młodzieży Wiejskiej poszła w pole. Ustawiała snopki owsa u Michała Zubki, który miał 75 lat. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
+
+### Centrala bez połączenia
+
+W poniedziałek 2 listopada 1981 roku nad województwem przeszła wichura. Gazeta podała, że odcięła wiejską centralę telefoniczną w Bukowie. Zerwała też linię między Człuchowem a [Debrznem](https://adamzorib.github.io/debrzno/). Debrzno łączyło się ze Słupskiem przez Złotów. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622) Gminy gazeta nie dopisała. Wymieniła obok Człuchów i Debrzno, więc to najpewniej nasze Bukowo.
 
 ### Kościół, remiza, kapela
 
 Strażacy jeździli najpierw do pożarów samochodem marki Dodge. Remizę otwarto w 1959 roku. W 1980 roku miejscowi strażacy dostali sztandar dla najlepszej jednostki w województwie słupskim. We wsi grała też Kapela Olszaków. Dzisiejszy kościół budowano od 1983 roku i poświęcono w czerwcu 1986 roku. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
+### Mirogniew, gdzie to jest?
+
+Do sołectwa Bukowo należy osada Mirogniew. W październiku 2000 roku mieszkały w niej 72 osoby. Dawniej w papierach pisano „wybudowanie Bukowo”. Nowej nazwy mało kto używał. Kierowca pogotowia pracował tu od lat. „Nigdy tej nazwy nie słyszałem”, powiedział. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59936)
+
+Do osady prowadziła polna droga bez tablicy z nazwą. Dzieci chodziły nią dwa kilometry do szkoły w Bukowie. Gdy samochód listonosza nie mógł przejechać, listy zostawały w szkole. Dzieci nosiły je rodzicom i sąsiadom. Mieszkańcy sami zasypywali dziury kamieniami z pól. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59936)
+
+### Gospodynie i boisko
+
+W styczniu 2001 roku gazeta opisała koło gospodyń w Bukowie, które niedawno wznowiło działalność. Na spotkanie założycielskie przyszło 35 kobiet. W wiejskiej świetlicy urządziły klub fitness. Miały bieżnię i rower treningowy. Wcześniej zorganizowały święto ziemniaka, andrzejki i sylwestra. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
+
+W sobotę 28 lipca na wiejskim festynie przekazano mieszkańcom nowe boisko. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) Drużyna Tęcza grała przedtem dwa kilometry dalej, na terenie Bukowa Stacji Kolejowej. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
 ### 650 lat
 
 W czerwcu 2002 roku wieś obchodziła rocznicę dokumentu Goswina. Prawie stu ludzi pobiegło na dwa kilometry, był pokaz karate i pokaz strażaków. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402) Marian Fryda napisał na tę okazję książkę o Bukowie i Mosinach. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
+
+### Oskary dla nauczycieli
+
+W listopadzie 2002 roku gazeta odwiedziła szkołę w Bukowie. Uczyło się w niej 130 dzieci, także z [Płonicy](https://adamzorib.github.io/plonica/), [Mosin](https://adamzorib.github.io/mosiny/), [Wierzchowa](https://adamzorib.github.io/wierzchowo/) i [Dębnicy](https://adamzorib.github.io/debnica/). Jako jedyną w powiecie wyróżniono ją w ogólnopolskim konkursie za program „Zieleń wokół nas”. Za dwa tysiące złotych nagrody miał powstać ogródek skalny. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435)
+
+Uczniowie dali nauczycielom własne Oskary. „Mikrofon roku” dostała nauczycielka, którą było słychać wszędzie. „Szwajcarski zegarek” przyznano za punktualność. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) W styczniu 2005 roku gmina planowała, że szkoła zostanie filią podstawówki w Wierzchowie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) W czerwcu 2006 roku gazeta nazwała ją już „oddział w Bukowie”. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81587)
 
 ### Pościg po śladach
 
@@ -546,15 +570,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1969** — Dzieci z Płonicy jeżdżą „dyliżansem”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
+**VI 1970** — Świetlica PGR z jednym z trzech pierwszych miejsc w województwie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70519)
+
 **XI 1970** — Młodzi rolnicy z Bukowa z drugą nagrodą w kraju. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70684)
+
+**9 XI 1970** — Gazeta podaje, że koło młodzieży z PGR wygrało wojewódzki konkurs. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680)
 
 **XII 1970** — Gazeta chwali świetlicę dla dzieci w PGR. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70670)
 
 **15 VIII 1971** — Młodzież ustawia owies u Michała Zubki. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
+**2 XI 1981** — Wichura odcina centralę telefoniczną, najpewniej w tym Bukowie. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
+
 **24 VI 1986** — Poświęcenie nowego kościoła. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
+**X 2000** — Gazeta opisuje osadę Mirogniew. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59936)
+
+**I 2001** — Koło gospodyń ma klub fitness w świetlicy. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
+
+**28 VII 2001** — Nowe boisko. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603)
+
 **VI 2002** — Wieś świętuje 650 lat. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67402)
+
+**XI 2002** — Gazeta pisze o wyróżnieniu szkoły za program o zieleni. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435)
 
 **XII 2002** — Pościg za skradzionym ciągnikiem. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
 
@@ -1129,6 +1167,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [Deutsche Tageszeitung, 4 V 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GD7XACNBO7LB46ZJCI3DOWLJE3AV5NAW?issuepage=14) · DE  
    S. 14, ogłoszenie dworu Grunau: szparagi z dostawą na stację w Bukowie. — Odczyt ze skanu · XII 2026
+
+128. [Głos Koszaliński / Głos Słupski, 4 VI 1970, nr 154 (5547)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70519) · PL  
+   S. 3: wyniki współzawodnictwa placówek kultury, świetlica PGR Bukowo, powiat człuchowski, jedno z trzech pierwszych miejsc w grupie świetlic i wiejskich domów kultury. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Głos Koszaliński / Głos Słupski, 9 XI 1970, nr 312 (5705)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70680) · PL  
+   S. 1 i 2: „Najlepsi w konkursie”, prawie 500 kół ZMW, pierwsze miejsce koło w PGR Bukowo, trzecie koło w Dębnicy, powiat człuchowski. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [Głos Pomorza, 3 XI 1981, nr 219 (9210)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622) · PL  
+   S. 4: skutki wichury, „odcięcie wiejskiej centrali w Bukowie”. — Tekst rozpoznany maszynowo · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 X 2000, nr 43 (104)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59936) · PL  
+   S. 5: „Mirogniew, gmina Człuchów – gdzie to jest?”. W tekście maszynowym polskie litery są zepsute. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) · PL  
+   S. 5: „Gospodynie XXI wieku”, koło gospodyń w Bukowie i sprzęt do ćwiczeń. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 VII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67601) · PL  
+   S. 10: zapowiedź poświęcenia boiska, turnieju i festynu w Bukowie w sobotę. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VIII 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67603) · PL  
+   S. 9: „Będą grać na nowym”, przekazanie boiska w Bukowie. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) · PL  
+   S. 7: „Uczniowie przyznali Oskary”, opis szkoły w Bukowie. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 I 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81767) · PL  
+   S. 3: plan przekształcenia szkoły w Bukowie w filię szkoły w Wierzchowie. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81587) · PL  
+   S. 9: wyniki konkursu, „oddział w Bukowie SP Wierzchowo”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
