@@ -436,6 +436,12 @@ W poniedziałek 2 listopada 1981 roku nad województwem przeszła wichura. Gaz
 
 Strażacy jeździli najpierw do pożarów samochodem marki Dodge. Remizę otwarto w 1959 roku. W 1980 roku miejscowi strażacy dostali sztandar dla najlepszej jednostki w województwie słupskim. We wsi grała też Kapela Olszaków. Dzisiejszy kościół budowano od 1983 roku i poświęcono w czerwcu 1986 roku. [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/) [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
+### Mikołaj w lutym
+
+Święty Mikołaj przyszedł do Bukowa dopiero w niedzielę 20 lutego 2000 roku. Gazeta żartowała, że zatrzymał go brak śniegu. Sołtys tłumaczył to inaczej: wcześniej nie miał kto dać pieniędzy na paczki. Teraz pomogły między innymi spółdzielnia kółek rolniczych, hurtownia i małżeństwo z Bukowa. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59844)
+
+Paczkę dostało każde dziecko. Niektóre bały się gościa. Dzieci tańczyły z balonami i na gazecie, skakały też przez skakankę. Najbardziej podobało się owijanie drugiej osoby papierem toaletowym. Zabawa trwała cztery godziny. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59844)
+
 ### Mirogniew, gdzie to jest?
 
 Do sołectwa Bukowo należy osada Mirogniew. W październiku 2000 roku mieszkały w niej 72 osoby. Dawniej w papierach pisano „wybudowanie Bukowo”. Nowej nazwy mało kto używał. Kierowca pogotowia pracował tu od lat. „Nigdy tej nazwy nie słyszałem”, powiedział. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59936)
@@ -461,6 +467,12 @@ Uczniowie dali nauczycielom własne Oskary. „Mikrofon roku” dostała nauczyc
 ### Pościg po śladach
 
 W grudniu 2002 roku ktoś ukradł z zakładu rolnego ciągnik z pługiem. Był wart pół miliona złotych. Policjanci pojechali po śladach na śniegu, a radio podawało komunikaty. Słuchacze dzwonili i mówili, którędy jedzie. Blokada stanęła dopiero koło Zapcenia, w powiecie bytowskim. Traktorzysta skręcił w pole, przejechał jeszcze dwa albo trzy kilometry i uciekł pieszo. Ciągnik wrócił. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
+
+### Kulig za kasztany
+
+Jesienią 2005 roku uczniowie z Bukowa i [Wierzchowa](https://adamzorib.github.io/wierzchowo/#zoledzie2005) już trzeci raz zbierali kasztany i żołędzie dla leśnych zwierząt. Uzbierali prawie 2,4 tony. Klasa IV b z Bukowa przyniosła 220 kilogramów. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) Myśliwi z koła „Szarak” dodawali je do karmy w paśnikach. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) Dwie klasy, które zebrały najwięcej, miały w nagrodę jechać na kulig. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) W 2006 roku klasa VI b z Bukowa przyniosła 291 kilogramów i zajęła drugie miejsce. Miała więc zimą jechać na kulig. Szkoły dostały dwa rowery, jeden dla Wierzchowa, drugi dla Bukowa. Dzieci miały na nich ćwiczyć przed egzaminem na kartę rowerową. [147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643)
+
+Po zbiórce z 2007 roku kuligu nie było, bo zabrakło śniegu. Myśliwi zrobili zamiast niego lekcję przyrody i ognisko. W październiku 2008 roku zebrano już ponad tonę, a zbiórka jeszcze trwała. Kasztany same spadały wtedy na ziemię. Wcześniej trzeba je było strącać. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580)
 
 ### Wieś dziś
 
@@ -604,6 +616,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 VI 1986** — Poświęcenie nowego kościoła. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski))
 
+**20 II 2000** — Spóźniony święty Mikołaj rozdaje paczki. [145](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59844)
+
 **X 2000** — Gazeta opisuje osadę Mirogniew. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59936)
 
 **I 2001** — Koło gospodyń ma klub fitness w świetlicy. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569)
@@ -615,6 +629,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 2002** — Gazeta pisze o wyróżnieniu szkoły za program o zieleni. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435)
 
 **XII 2002** — Pościg za skradzionym ciągnikiem. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67447)
+
+**XI 2005** — Gazeta: uczniowie zebrali prawie 2,4 tony kasztanów i żołędzi. [146](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966)
 
 **2010** — Szkoła dostaje pompę ciepła. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621)
 
@@ -1238,6 +1254,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [Berliner Börsen-Zeitung, 29 X 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) · DE  
    S. 4: Büttner sprzedaje majątek Buchholz Polakowi z powiatu wyrzyskiego. — Odczyt ze skanu · XII 2026
+
+145. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 II 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59844) · PL  
+   S. 6: „Zabawa dla dzieci”, spóźniony święty Mikołaj w Bukowie. — Tekst rozpoznany maszynowo · XII 2026
+
+146. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 XI 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81966) · PL  
+   S. 7: „Nazbierali tony kasztanów i żołędzi”, uczniowie z Wierzchowa i Bukowa. — Tekst rozpoznany maszynowo · XII 2026
+
+147. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81643) · PL  
+   S. 12: „Zbierali żołędzie, kasztany, a potem...”, wyniki zbiórki w Wierzchowie i Bukowie. — Tekst rozpoznany maszynowo · XII 2026
+
+148. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
+   S. 2: „Zapasy na zimę”, zbiórka w Wierzchowie i Bukowie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
