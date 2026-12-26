@@ -248,6 +248,10 @@ W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna cent
 
 Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
+We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem.
+
+W grudniu 1914 roku gmina dostała 200 marek na nową sikawkę. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2)
+
 ### Wojna
 
 Pierwszym ze wsi na listach strat był Hermann Doepke, ranny już w pierwszych tygodniach wojny. Lista ukazała się 15 września 1914 roku. Nazwisko Otto Milbrandt jest w 1915 roku na listach rannych trzy razy. Na liście z 4 października 1916 roku jest wśród poległych. Podano trzy różne pułki, więc nie wiemy, czy to zawsze ten sam człowiek. [59](https://doi.org/10.5281/zenodo.18330751) Według opracowań na wojnie zginęło 23 mieszkańców. W latach dwudziestych postawiono im pomnik, dziś jest to kapliczka. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
@@ -421,6 +425,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1899** — Grad niszczy prawie dojrzałe zboże. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 **III 1900** — Dróżnik strzałami zatrzymuje pociąg. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
+
+**IX 1912** — Büttner sprzedaje majątek Fischerowi. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
+
+**XII 1912** — Gazeta podaje innego kupca, Bohna. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
 
 **15 IX 1914** — Pierwszy ranny ze wsi na liście strat. [59](https://doi.org/10.5281/zenodo.18330751)
 
@@ -954,6 +962,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 106. [„Der Gesellige”, Grudziądz, nr 305, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_305_246403/page/n2) · DE  
    Wiadomość z powiatu człuchowskiego z 28 grudnia: wspólna szkoła w Bukowie — Odczyt ze skanu · XII 2026
+
+107. [„Die Presse”, Toruń, nr 228, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) · DE  
+   Wiadomość z 26 września: Büttner sprzedaje majątek w Bukowie — Odczyt ze skanu · XII 2026
+
+108. [„Die Presse”, Toruń, nr 286, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2) · DE  
+   Pieniądze dla gminy Bukowo na sikawkę — Odczyt ze skanu · XII 2026
+
+109. [„Die Presse”, Toruń, nr 285, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) · DE  
+   Wiadomość z 3 grudnia: majątek Büttnera kupuje Bohn — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
