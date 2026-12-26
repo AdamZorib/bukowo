@@ -216,6 +216,18 @@ Według opracowań po tym pożarze zaczęto budować z cegły. [18](https://pl.
 
 Wiadomość z 1 sierpnia 1892 roku. Na końcu mowa też o pryszczycy, chorobie zwierząt. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1)
 
+### Siedemnaście końskich ogonów
+
+W kwietniu 1897 roku, najpewniej w noc z Wielkiego Piątku na Wielką Sobotę, ktoś obszedł stajnie czterech gospodarzy w Bukowie. Siedemnastu koniom obciął włosie z ogonów, tuż przy samej nasadzie. Parobkom zabrał ze stajni ubrania, które zdjęli na noc. Zginęły też trzy zegarki kieszonkowe. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_093_264455/page/n1)
+
+Jednego z podejrzanych zatrzymano w Malborku. Zajechał tam pociągiem. Podał fałszywe nazwisko i miał papiery na nazwisko Dräger. Przywieziono go do Bukowa. Poznano go, bo osiem czy dziewięć lat wcześniej mieszkał we wsi z rodzicami. Według gazety nazywał się August Gast albo August Braun. Gast to było nazwisko jego ojczyma. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_093_264455/page/n1)
+
+![„17 Pferden die Schwanzhaare”](assets/u_ogony1897.webp)
+
+Po polsku: siedemnastu koniom włosie z ogonów. Wiadomość z 20 kwietnia. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_093_264455/page/n1)
+
+Gazeta pytała, czy to nie on obcinał też ogony koniom w innej wsi, koło Wałcza. Napisała też, że wpadnięto na trop jego pomocników. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_093_264455/page/n1) Jak skończyła się sprawa, nie wiemy. O podobnej kradzieży opowiada [kronika Sieroczyna](https://adamzorib.github.io/sieroczyn/#ogon).
+
 ### Grad w upale
 
 W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem. Zboże było prawie dojrzałe. Grad położył je całkowicie. Kule wielkości gołębich jaj leżały godzinami i nie topniały, chociaż po burzy dalej było gorąco. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
@@ -234,6 +246,14 @@ Wezwani robotnicy szybko naprawili to miejsce i pociąg powoli przejechał. [10
 
 Wiadomość o dróżniku Jakobitzu i pękniętej szynie. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
 
+### Wóz gospodarza Abrahama
+
+27 listopada 1900 roku przy stacji w Bukowie pociąg osobowy z Piły do Chojnic uderzył w wóz gospodarza Abrahama ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#krause1899). Powoził syn gospodarza. Wóz był zniszczony, a synowi i koniowi nic się nie stało. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2) Powiatu gazeta nie podała, ale na naszą stację wskazują linia z Piły do Chojnic i Stare Gronowo.
+
+![„Bei der Station Buchholz”](assets/u_wozabrahama1900.webp)
+
+Po polsku: przy stacji Bukowo. Pociąg uderzył w wóz gospodarza Abrahama. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
+
 ### Kasjer w Hanowerze
 
 Carl Dobberstein z Bukowa zdał maturę w Chojnicach w 1867 roku i poszedł na pocztę. Dziewiętnaście lat później był kasjerem pocztowym w Hanowerze. Eduard Dobberstein zdał maturę w 1871 roku i pracował potem przy budowach. Gustav Janke zdał ją w 1876 roku, gdy miał osiemnaście lat. Umarł jeszcze jako student. [91](https://archive.org/details/kpbc.umk.pl.561_konitz_jahresbericht_1867_210212/page/n39) [92](https://archive.org/details/kpbc.umk.pl.564_Konitz_Jachresberich_1871_001_217370/page/n46) [93](https://archive.org/details/kpbc.umk.pl.569_konitz_programm_1876_210145/page/n44) [94](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n43) [95](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n44) [96](https://archive.org/details/kpbc.umk.pl.573_Konitz_Konigliches_1886_001_217379/page/n45)
@@ -248,9 +268,19 @@ W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna cent
 
 Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
-We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem.
+We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem.
 
 W grudniu 1914 roku gmina dostała 200 marek na nową sikawkę. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2)
+
+### Sokół wędrowny
+
+7 lipca 1913 roku o jedenastej przed południem w Toruniu wystartował wojskowy balon. Nazywał się „Wanderfalk”, czyli „Sokół wędrowny”. Lecieli nim porucznik Martiny, podporucznik Afheldt i podoficer Mianowski. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
+
+Po siedmiu godzinach wylądowali koło Bukowa, „bardzo gładko”. Gazeta dodała, że to miejsce leży na południe od Człuchowa. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
+
+![„Freifahrt des Ballons »Wanderfalk«”](assets/u_balon1913.webp)
+
+Po polsku: lot balonu „Sokół wędrowny”. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
 
 ### Wojna
 
@@ -333,6 +363,12 @@ Oborowy Leks przyjechał do Płonicy w 1954 roku aż z Nowej Huty. Inni z te
 Zimą 1969 roku dzieci z PGR w Płonicy jeździły do szkoły krytym wozem, który chronił od deszczu i śniegu. Wszyscy uczniowie w Bukowie nazywali go dyliżansem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
 
 Szkoła miała wtedy nowy budynek, z grudnia 1966 roku. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) W sierpniu 1970 roku skończono w nim malowanie. Reporter zapisał: „Wnętrze szkoły schludne, ale… dachy przeciekają”. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70577)
+
+### Dwunastu młodych rolników
+
+W 1970 roku Związek Młodzieży Wiejskiej i pismo „Plon” urządziły konkurs dla zespołów młodych rolników. W województwie koszalińskim zgłosiło się 138 zespołów, ponad tysiąc osób. Zespół z Bukowa dostał drugą nagrodę w kraju, pięć tysięcy złotych. Miał dwunastu członków. Według gazety był jednym z najstarszych w województwie i wyróżniał się w uprawie i nawożeniu nowych odmian zbóż. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70684)
+
+W styczniu 1973 roku gazeta podała, że Bukowo znów jest w czołówce. Tym razem zajęło trzecie miejsce w Polsce. Startowało ponad tysiąc zespołów. Nagroda wyniosła trzy tysiące złotych, a dwie osoby z zespołu zaproszono na obóz do Warszawy. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71391)
 
 ### Owies pana Zubki
 
@@ -422,13 +458,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1893** — Dwie szkoły łączą się w jedną. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_305_246403/page/n2)
 
+**IV 1897** — Nocna kradzież końskiego włosia u czterech gospodarzy. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_093_264455/page/n1)
+
 **VII 1899** — Grad niszczy prawie dojrzałe zboże. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 **III 1900** — Dróżnik strzałami zatrzymuje pociąg. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
 
+**27 XI 1900** — Pociąg rozbija wóz przy stacji. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
+
 **IX 1912** — Büttner sprzedaje majątek Fischerowi. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
 
 **XII 1912** — Gazeta podaje innego kupca, Bohna. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
+
+**7 VII 1913** — Koło wsi ląduje balon wojskowy z Torunia. [112](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9)
 
 **15 IX 1914** — Pierwszy ranny ze wsi na liście strat. [59](https://doi.org/10.5281/zenodo.18330751)
 
@@ -449,6 +491,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1967** — Gazeta opisuje łaźnię, klub i karuzelę. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66383)
 
 **II 1969** — Dzieci z Płonicy jeżdżą „dyliżansem”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69662)
+
+**XI 1970** — Młodzi rolnicy z Bukowa z drugą nagrodą w kraju. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70684)
 
 **15 VIII 1971** — Młodzież ustawia owies u Michała Zubki. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71105)
 
@@ -880,7 +924,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Pościg za skradzionym ciągnikiem z pługiem: ślady na śniegu, pomoc słuchaczy radia. — Tekst rozpoznany maszynowo · XII 2026
 
 79. [Dziennik Bałtycki, IV 2010: pompa ciepła w szkole](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82621) · PL  
-   Dziewięć odwiertów po 116 m, 384 000 zł. — Tekst rozpoznany maszynowo · XII 2026
+   Dziewięć odwiertów po 116 m, 384 000 zł. — Tekst rozpoznany maszynowo · XII 2026
 
 80. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 124](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 137: komtur Konrad von Wallenrode zostawia chłopom z Barkowa nadwyżkę ziemi, 7 I 1379. — Odczyt ze skanu · XII 2026
@@ -971,6 +1015,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [„Die Presse”, Toruń, nr 285, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) · DE  
    Wiadomość z 3 grudnia: majątek Büttnera kupuje Bohn — Odczyt ze skanu · XII 2026
+
+110. [„Der Gesellige”, Grudziądz, nr 93, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_093_264455/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 20 kwietnia: kradzież końskiego włosia, ubrań i zegarków w Bukowie — Odczyt ze skanu · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 280, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2) · DE  
+   Wiadomość z Chojnic z 28 listopada: pociąg rozbija wóz przy stacji Buchholz — Odczyt ze skanu · XII 2026
+
+112. [„Die Presse”, Toruń, nr 158, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_158_168404/page/n9) · DE  
+   Wiadomości miejscowe z 8 lipca: balon „Wanderfalk” ląduje pod Bukowem, „bei Buchholz, südlich Schlochau” — Odczyt ze skanu · XII 2026
+
+113. [Głos Słupski, nr 315 z 12 XI 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70684) · PL  
+   Konkurs młodych rolników: II nagroda dla zespołu z Bukowa w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Głos Słupski, nr 3 z 3 I 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71391) · PL  
+   Konkurs młodych rolników: III miejsce w kraju dla zespołu z Bukowa w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
