@@ -332,6 +332,8 @@ Pierwszym ze wsi na listach strat był Hermann Doepke, ranny już w pierwszych 
 
 W domu też było ciężko. Zboża na chleb nie wolno było dawać zwierzętom. Emil Bohn, właściciel dóbr z Bukowa, zrobił to i sąd w Chojnicach skazał go na tysiąc marek grzywny. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78)
 
+W połowie października 1917 roku sąd w Człuchowie miał sprzedać na przymusowej licytacji gospodarstwo W. Abrahama z Bukowa. Miało 34 i pół hektara. [149](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_238_170231/page/n7) Trzydzieści lat wcześniej jakiś Abraham był tu przewodniczącym gminy. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81689372/page/n2/mode/1up) Czy to ta sama rodzina i czy ziemię sprzedano, nie wiemy.
+
 ## 1918–1945 · Dom celny i napalone pokoje
 
 ### Rzeka staje się granicą
@@ -1266,6 +1268,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82580) · PL  
    S. 2: „Zapasy na zimę”, zbiórka w Wierzchowie i Bukowie. — Tekst rozpoznany maszynowo · XII 2026
+
+149. [„Die Presse”, Toruń, nr 238, X 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_238_170231/page/n7) · DE  
+   Terminy przymusowych licytacji w Prusach Zachodnich w październiku 1917 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
