@@ -272,6 +272,12 @@ Wezwani robotnicy szybko naprawili to miejsce i pociąg powoli przejechał. [10
 
 Wiadomość o dróżniku Jakobitzu i pękniętej szynie. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_068_260167/page/n2)
 
+### Kłamstwo z rannego pociągu
+
+W marcu 1900 roku w Chojnicach zamordowano ucznia. Antysemici oskarżyli o to Żydów. To było kłamstwo, a pisze o nim [kronika Człuchowa](https://adamzorib.github.io/czluchow/#zydzi). W maju gazety dodały do niego Bukowo. Budowniczy maszyn z Człuchowa opowiadał, że wsiadł tu do rannego pociągu i przed szóstą był w Chojnicach. Niedaleko cmentarza miał spotkać Żyda z podłużnym przedmiotem pod pachą. Tego dnia na cmentarzu znaleziono rękę zabitego. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YI73PQIN2D3U4C2KBS223BNL4KFZZWZW?issuepage=3) Taka opowieść niczego nie dowodziła, a gazeta podała ją bez sprawdzenia.
+
+17 lutego 1901 roku, w niedzielę o czwartej po południu, w sali Jankego w Bukowie miał przemawiać Wilhelm Bruhn z Berlina. Wydawał gazetę, która to kłamstwo szerzyła. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2WN22DBPAGBW6G64LINIWQQ4JMDBF3V?issuepage=8) Potem ta sama gazeta podała, że mówił o „wydarzeniach w Chojnicach”, ludzi było mnóstwo i bili brawo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) Chwaliła własnego wydawcę, więc nie wiemy, ilu naprawdę przyszło ani co o tym myśleli.
+
 ### Wóz gospodarza Abrahama
 
 27 listopada 1900 roku przy stacji w Bukowie pociąg osobowy z Piły do Chojnic uderzył w wóz gospodarza Abrahama ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#krause1899). Powoził syn gospodarza. Wóz był zniszczony, a synowi i koniowi nic się nie stało. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2) Powiatu gazeta nie podała, ale na naszą stację wskazują linia z Piły do Chojnic i Stare Gronowo.
@@ -279,12 +285,6 @@ Wiadomość o dróżniku Jakobitzu i pękniętej szynie. [101](https://archive
 ![„Bei der Station Buchholz”](assets/u_wozabrahama1900.webp)
 
 Po polsku: przy stacji Bukowo. Pociąg uderzył w wóz gospodarza Abrahama. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_280_260971/page/n2)
-
-### Kłamstwo z rannego pociągu
-
-W marcu 1900 roku w Chojnicach zamordowano ucznia. Antysemici oskarżyli o to Żydów. To było kłamstwo, a pisze o nim [kronika Człuchowa](https://adamzorib.github.io/czluchow/#zydzi). W maju gazety dodały do niego Bukowo. Budowniczy maszyn z Człuchowa opowiadał, że wsiadł tu do rannego pociągu i przed szóstą był w Chojnicach. Niedaleko cmentarza miał spotkać Żyda z podłużnym przedmiotem pod pachą. Tego dnia na cmentarzu znaleziono rękę zabitego. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YI73PQIN2D3U4C2KBS223BNL4KFZZWZW?issuepage=3) Taka opowieść niczego nie dowodziła, a gazeta podała ją bez sprawdzenia.
-
-17 lutego 1901 roku, w niedzielę o czwartej po południu, w sali Jankego w Bukowie miał przemawiać Wilhelm Bruhn z Berlina. Wydawał gazetę, która to kłamstwo szerzyła. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A2WN22DBPAGBW6G64LINIWQQ4JMDBF3V?issuepage=8) Potem ta sama gazeta podała, że mówił o „wydarzeniach w Chojnicach”, ludzi było mnóstwo i bili brawo. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5W3QEXGYCRBMMTXBFBJX245PHXMRACXF?issuepage=3) Chwaliła własnego wydawcę, więc nie wiemy, ilu naprawdę przyszło ani co o tym myśleli.
 
 ### Kasjer w Hanowerze
 
