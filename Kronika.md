@@ -200,15 +200,15 @@ Urząd kolejowy Rzeszy ogłasza otwarcie przystanku Buchholz. [44](https://www.d
 
 Rok później przy torach mieszkało szesnaście osób, sami kolejarze z rodzinami. Pocztowy podręcznik dodaje, że ziemia jest tam ciężka i zimna. [45](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=914) W 1886 roku na poczcie przy przystanku założono telegraf. [49](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=426) Rok wcześniej powiat dostał dopłatę na szosę z Mosin do stacji. Miała 3519 metrów, a dopłata wynosiła pięć marek za metr. [54](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
 
+### Döpke wśród przysięgłych
+
+29 lutego 1884 roku w Chojnicach wylosowano dwunastu przysięgłych do głośnego procesu. Jednym był Döpke, właściciel ziemski z „Buchholz”, najpewniej z Bukowa. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) Żydów ze Szczecinka oskarżono o udział w podpaleniu własnej synagogi. To nie była prawda. Na początku marca przysięgli uniewinnili wszystkich, choć prokurator chciał, żeby uznali winę. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) Jak głosował Döpke, nie wiemy. Całą sprawę opisuje [kronika Płonicy](https://adamzorib.github.io/plonica/#przysiegly1884).
+
 ### Dwie szkoły, dwaj nauczyciele
 
 Około 1887 roku wieś miała dwie szkoły. W ewangelickiej Friedrich Girod uczył sam 73 dzieci. W katolickiej Joseph Klopitzki uczył sam 88. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
 
 W grudniu 1893 roku urząd połączył obie szkoły w jedną. Pierwszym nauczycielem miał być ewangelik, a drugim katolik. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_305_246403/page/n2)
-
-### Döpke wśród przysięgłych
-
-29 lutego 1884 roku w Chojnicach wylosowano dwunastu przysięgłych do głośnego procesu. Jednym był Döpke, właściciel ziemski z „Buchholz”, najpewniej z Bukowa. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OA2IZHQODKVTPWI23F5BS5H7AFTPSCWZ?issuepage=2) Żydów ze Szczecinka oskarżono o udział w podpaleniu własnej synagogi. To nie była prawda. Na początku marca przysięgli uniewinnili wszystkich, choć prokurator chciał, żeby uznali winę. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4CKV3ZTXETGSNBSUIG3U2I6OHVHZWZXA?issuepage=2) Jak głosował Döpke, nie wiemy. Całą sprawę opisuje [kronika Płonicy](https://adamzorib.github.io/plonica/#przysiegly1884).
 
 ### Podziękowanie z pieczęcią
 
