@@ -310,7 +310,7 @@ W 1914 roku telefony z Bukowa, Mosin i Starego Gronowa łączyła jedna cent
 
 Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
-We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. W listopadzie 1913 roku majątek w Bukowie przeszedł od Bohna do kupca Jacoba z Piły za 300 000 marek. Tym razem gazeta podała 500 mórg. Ziemię miano podzielić. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem. Nazwano go wtedy właścicielem dóbr z Bukowa. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78) Dlaczego, skoro w 1913 roku przepisał majątek na Jacoba, nie wiemy.
+We wrześniu 1912 roku Wilhelm Büttner sprzedał majątek w Bukowie Fischerowi za 260 000 marek. Miał 400 mórg, czyli około stu hektarów. Fischer dostał też zwierzęta, wozy i narzędzia. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) Pod koniec października berlińska gazeta podała tę samą cenę, ale 500 mórg. Napisała, że kupił je Polak z powiatu wyrzyskiego. Ubolewała nad tym, bo Niemcy dawali prawie tyle samo. Dodała, że majątek od stu lat był w jednej rodzinie. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) Czy tym Polakiem był Fischer, nie wiemy. W grudniu ta sama gazeta podała jednak innego kupca. Był nim Bohn z Więcborka, a cena wynosiła już tylko 200 000 marek. Büttner przenosił się do majątku w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/). [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1) Co się stało z umową z Fischerem, nie wiemy. W listopadzie 1913 roku majątek w Bukowie przeszedł od Bohna do kupca Jacoba z Piły za 300 000 marek. Tym razem gazeta podała 500 mórg. Ziemię miano podzielić. [116](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_269_168515/page/n5) Bohn to najpewniej ten sam Emil Bohn, którego w czasie wojny skazano za karmienie zwierząt zbożem. Nazwano go wtedy właścicielem dóbr z Bukowa. [58](https://www.digitale-sammlungen.de/de/view/bsb00000926?page=78) Dlaczego, skoro w 1913 roku przepisał majątek na Jacoba, nie wiemy.
 
 W grudniu 1914 roku gmina dostała 200 marek na nową sikawkę. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2)
 
@@ -556,7 +556,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **13 IX 1912** — Manewry wojska koło Bukowa. [115](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
-**IX 1912** — Büttner sprzedaje majątek Fischerowi za 260 000 marek. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1)
+**IX 1912** — Gazeta: Büttner sprzedaje majątek Fischerowi za 260 000 marek. W grudniu podaje już innego kupca. [107](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_228_166726/page/n1) [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
+
+**29 X 1912** — Gazeta: majątek kupił Polak z powiatu wyrzyskiego. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4)
 
 **XII 1912** — Gazeta podaje innego kupca, Bohna. [109](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_285_166784/page/n1)
 
@@ -1233,6 +1235,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 15 III 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BGSSMEY6QNMQFPEQ7G7VXQXMUQZ2YIXC?issuepage=28) · DE  
    S. 28, rejestr spółdzielni, nr 38: Otto Janke z Buchholz odszedł z zarządu mleczarni „Dworzec Firchau”, wpis z 6 III 1923. — Odczyt ze skanu · XII 2026
+
+144. [Berliner Börsen-Zeitung, 29 X 1912](https://www.deutsche-digitale-bibliothek.de/newspaper/item/52BQUKTFNLR3OVGHNVHZS7I7QQUDGHIT?issuepage=4) · DE  
+   S. 4: Büttner sprzedaje majątek Buchholz Polakowi z powiatu wyrzyskiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
