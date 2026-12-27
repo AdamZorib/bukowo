@@ -14,13 +14,15 @@ Dokumenty zaczynają się w XIV wieku, ale ludzie byli tu wcześniej. W Bukowi
 
 21 kwietnia 1352 roku [komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Ludolf Hake wystawił w Człuchowie dokument dla sołtysa Goswina. Napisał, że spełnia obietnicę swojego poprzednika, Günthera Snöze. Tamten już nie żył. „Niech jego dusza spoczywa w pokoju”, dodał po łacinie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-37)
+
 Snöze był komturem od 1332 roku. Historyk zalicza Bukowo do czterech wsi, które założył. [6](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) Wieś jest więc najpewniej starsza od swojego dokumentu. Goswin czekał na papier co najmniej kilkanaście lat. Od 1338 roku komturem był już ktoś inny, Johann von Barkenfelde, i dopiero po nim przyszedł Hake. [6](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379)
 
 ![„Naszemu wiernemu i uczciwemu sołtysowi Goswinowi”](assets/przywilej1352.webp)
 
 Początek najstarszego dokumentu wsi. Druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Siedem z nich, bez czynszu, należało do sołtysa, cztery do plebana. Z pozostałych chłopi oddawali na świętego Marcina żyto, jęczmień i owies, a do tego dwie kury z łanu. Przez trzy dni pracowali też przy sianie. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Siedem z nich, bez czynszu, należało do sołtysa, cztery do plebana. Z pozostałych chłopi oddawali na świętego Marcina żyto, jęczmień i owies, a do tego dwie kury z łanu. Przez trzy dni pracowali też przy sianie. Każda karczma miała płacić półtorej grzywny czynszu. Połowę brał sołtys, połowę zamek. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Świeży kopiec
 
@@ -32,6 +34,8 @@ Staw należał do ludzi z Dampnitz, czyli z Dębnicy. Goswin mógł łowić od
 
 W 1358 roku dokument wymienia w Bukowie Engilkego. Stracił sąd w Starym Gronowie, czyli urząd i dochód. Wydawca dokumentów przypuszczał, że Gronowo przypadło wtedy Polsce. Komtur dał mu za to dwa wolne łany w Bukowie. Z dwóch innych jego łanów zdjął obowiązek pracy dla zamku, „żeby mu szkodę tym lepiej wynagrodzić”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-67)
+
 ### Pleban, który pisał za komtura
 
 W 1372 roku plebanem był tu Rudiger z Lessin. Komtur nazywa go „naszym wiernym pisarzem”. Dwa lata później Rudiger znów występuje jako świadek i znów ma oba zajęcia, pisarza i plebana. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nie wiemy, kiedy bywał w Bukowie, a kiedy na zamku.
@@ -39,6 +43,8 @@ W 1372 roku plebanem był tu Rudiger z Lessin. Komtur nazywa go „naszym wie
 ### Pięć łanów więcej
 
 W 1381 roku komtur Konrad von Wallenrode kazał zmierzyć wieś od nowa. Mierzono razem z mieszkańcami. Wyszło pięć łanów więcej, niż było w dokumentach. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-133)
 
 ![„Übermaß”, czyli nadwyżka](assets/pomiar1381.webp)
 
@@ -344,7 +350,7 @@ Na jednej liście są też telefony z Mosin i Starego Gronowa. [57](https://ar
 
 ### Pierwsza wojna światowa
 
-Pierwszym ze wsi na listach strat był Hermann Doepke, ranny już w pierwszych tygodniach wojny. Lista ukazała się 15 września 1914 roku. Nazwisko Otto Milbrandt jest w 1915 roku na listach rannych trzy razy. Na liście z 4 października 1916 roku jest wśród poległych. Podano trzy różne pułki, więc nie wiemy, czy to zawsze ten sam człowiek. [59](https://doi.org/10.5281/zenodo.18330751) Według opracowań na wojnie zginęło 23 mieszkańców. W latach dwudziestych postawiono im pomnik, dziś jest to kapliczka. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
+Pierwszym ze wsi na listach strat był Hermann Doepke, ranny już w pierwszych tygodniach wojny. Lista ukazała się 15 września 1914 roku. Nazwisko Otto Milbrandt jest w 1915 roku na listach rannych trzy razy. Na liście z 4 października 1916 roku jest wśród poległych. Podano trzy różne pułki, więc nie wiemy, czy to zawsze ten sam człowiek. [59](https://doi.org/10.5281/zenodo.18330751) W indeksie list strat jest około stu wpisów z Bukowa. To osiemdziesiąt osób, jeśli liczyć nazwisko z imieniem. Przy 23 stoi słowo „tot”, czyli „nie żyje”. [59](https://doi.org/10.5281/zenodo.18330751) Tyle samo zabitych podają opracowania. W latach dwudziestych postawiono im pomnik, dziś jest to kapliczka. [18](https://pl.wikipedia.org/wiki/Bukowo_(powiat_cz%C5%82uchowski)) [22](https://www.bukowowies.pl/index.php/2018/05/28/rys-historyczny/)
 
 W grudniu 1914 roku gmina dostała 200 marek na nową sikawkę. [108](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_286_168845/page/n2)
 
@@ -1289,4 +1295,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1762 znamy z wydań drukowanych, nie z oryginałów. Budowę dawnego kościoła, los dzwonu i relację Alfreda Wolfa znamy tylko z opracowań. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1762 znamy z wydań drukowanych, nie z oryginałów. Budowę dawnego kościoła, los dzwonu i relację Alfreda Wolfa znamy tylko z opracowań. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Bukowa, w: Ziemia Czarne, https://adamzorib.github.io/bukowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
