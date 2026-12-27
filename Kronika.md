@@ -16,7 +16,7 @@ Dokumenty zaczynają się w XIV wieku, ale ludzie byli tu wcześniej. W Bukowi
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-37)
 
-Snöze był komturem od 1332 roku. Historyk zalicza Bukowo do czterech wsi, które założył. [6](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) Wieś jest więc najpewniej starsza od swojego dokumentu. Goswin czekał na papier co najmniej kilkanaście lat. Od 1338 roku komturem był już ktoś inny, Johann von Barkenfelde, i dopiero po nim przyszedł Hake. [6](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379)
+Snöze był komturem od 1332 roku. Historyk zalicza Bukowo do czterech wsi, które założył. [6](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379) Wieś jest więc najpewniej starsza od swojego dokumentu. Sołtys czekał na papier co najmniej kilkanaście lat. Czy przez cały ten czas był nim Goswin, nie wiemy. Od 1338 roku komturem był już ktoś inny, Johann von Barkenfelde, i dopiero po nim przyszedł Hake. [6](https://www.digitale-sammlungen.de/de/view/bsb00054711?page=379)
 
 ![„Naszemu wiernemu i uczciwemu sołtysowi Goswinowi”](assets/przywilej1352.webp)
 
@@ -26,7 +26,7 @@ Wieś dostała 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). 
 
 ### Świeży kopiec
 
-Goswin mógł łowić ryby w stawie Dampnitz, ale tylko w wyznaczonej części. Żeby nikt się nie pomylił, usypano kopiec z ziemi. Dokument mówi wprost, że jest nowy. Środka nurtu nie wolno było zajmować ani zagradzać. Miał być wspólny dla wszystkich, którym komtur pozwolił tam łowić. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Goswin mógł łowić ryby w stawie Dampnitz, ale tylko w wyznaczonej części. Żeby nikt się nie pomylił, usypano kopiec z ziemi. Dokument mówi, że to miejsce oznaczono na nowo. Środka nurtu nie wolno było zajmować ani zagradzać. Miał być wspólny dla wszystkich, którym komtur pozwolił tam łowić. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Staw należał do ludzi z Dampnitz, czyli z Dębnicy. Goswin mógł łowić od miejsca, w którym do wody dochodziły grunty Płonicy, wtedy nazywanej Platendienst. Dalej szedł brzegiem w stronę Mosin, aż do starej przegrody w wodzie. Tam, przy kopcu, połów się kończył. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
