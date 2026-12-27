@@ -266,7 +266,7 @@ Gazeta pytała, czy to nie on obcinał też ogony koniom w innej wsi, koło Wa�
 
 ### Grad w upale
 
-W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem. Zboże było prawie dojrzałe. Grad położył je całkowicie. Kule wielkości gołębich jaj leżały godzinami i nie topniały, chociaż po burzy dalej było gorąco. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+17 i 18 lipca 1899 roku nad Płonicą, Mosinami i Bukowem przeszły burze z gradem. Zboże było prawie dojrzałe. Grad położył je całkowicie. Kule wielkości gołębich jaj leżały godzinami i nie topniały, chociaż po burzy dalej było gorąco. [53](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 ![Grad jak gołębie jaja](assets/grad1899.webp)
 
